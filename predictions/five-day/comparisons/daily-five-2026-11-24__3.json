@@ -1,0 +1,9 @@
+{
+  "forecastId": "daily-five-2026-11-24",
+  "horizon": 3,
+  "targetDate": "2026-11-27",
+  "actualPrice": 59804.1151065809,
+  "actualObservedAt": "2026-11-28T21:48:06.986Z",
+  "actualSourceFetchedAt": "2026-11-28T21:48:06.976Z",
+  "status": "settled"
+}

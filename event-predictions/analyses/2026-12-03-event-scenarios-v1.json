@@ -1,0 +1,323 @@
+{
+  "id": "2026-12-03-event-scenarios-v1",
+  "author": "Codex agent · 纽约 12 月 3 日事件复核",
+  "cutoffAt": "2026-12-04T02:44:07.962Z",
+  "summary": "12 月 3 日 UTC 完整日线收于 52,984.74 美元，单日下跌 10.06%；纽约 21:00 结束的最新小时价为 52,438.30。AHR999 约 0.213、RSI 约 17.02，MVRV 约 1.011，显示估值回落与明显超卖，但不构成底部确认。加密技术安全担忧叠加偏紧利率预期；ETF 12 月 2 日净流入 1.902 亿美元，但最近五个完整交易日仍净流出 13.897 亿美元。当前反弹先看 53,500—54,200 与 54,700—55,000 压力，支撑观察 50,700—51,100 及 50,000 整数位。基准仍偏谨慎，保留超卖反弹与继续下探两种情景。",
+  "conditions": {
+    "base": "12 月 9 日加息 25 个基点是市场预期，尚非已公布决定；若结果符合预期且没有更强的连续加息信号，不机械再扣一次跌幅。价格先观察 50,700—51,100 附近承接，反弹需收复 53,500—54,200；ETF 单日流入尚不足以确认趋势逆转。",
+    "weak": "加息 25 个基点同时释放更鹰派路径，或加息 50 个基点超出主要预期；安全担忧持续、ETF 流出扩大，价格再次跌破 50,700 及 50,000。49,600 附近仅是按当前波动率计算的两倍日波动压力测试参考，不是已验证买盘支撑；尾部风险可能超出本页情景范围。",
+    "strong": "加息符合预期且后续路径较温和，安全不确定性缓解、ETF 连续回流；价格站稳 53,500—54,200 并突破日内反弹高点 54,700—55,000，再观察此前 58,500—60,400 整理区。"
+  },
+  "coverageGaps": [
+    "纽约日期为 12 月 3 日，实际签发已是 12 月 4 日 UTC。日线截至 12 月 3 日，获取于 02:40:17 UTC；小时行情截至 02:00 UTC，来自 Kraken BTC/USD。目标日沿用 UTC，未回填错过的签发日。",
+    "12 月 3 日 ETF 尚缺 IBIT、BRRR；已报部分净流出 2.952 亿美元，不视为全市场最终值。最近五个完整交易日为 11 月 25、27、30 日及 12 月 1、2 日；感恩节休市和周末不补零。",
+    "美联储已公布会议日程，尚未公布 12 月决议。25 个基点等于 0.25 个百分点，若实施，目标区间由 3.75%—4.00% 升至 4.00%—4.25%。ABN AMRO 的 25 基点判断是机构预测；本轮未取得 CME 官方实时概率数值，不给出伪精确概率。",
+    "ONCD、NSA、CISA 明确表示近期技术进展尚不构成立即且广泛的威胁；未核实到 Bitcoin 签名体系已被实用攻破的证据。该事件为风险担忧，不写成已经发生的 Bitcoin 攻击。没有同类历史案例，安全渠道数值贡献为零，不代表风险为零。",
+    "54,000 美元旧支撑已被本次日收盘跌破；Glassnode 12 月 1 日的判断以该区间守住为条件，不能沿用为今天仍有效的看多结论，也不能把日线跌破直接写成周线确认。",
+    "技术区间由已完成小时的低点、反弹高点、24 小时 VWAP 与此前日收盘整理区判断；并非订单簿、全市场筹码集中区或守住概率。50,000 是整数观察位，49,600 是波动压力测试值，不是已验证支撑。",
+    "现有四个事后精选案例、宏观和资金流类别各一个可比案例，不能识别“加息 25 基点导致 BTC 跌多少”的因果系数。事件参数保持既有保守评分，模型公式不变，主要数值仍受价格趋势和历史波动驱动。",
+    "小时数据已纳入本期冻结输入和 agent 研判，但尚无训练得到的小时系数；五日预测使用同一研判及日线，不伪称另行训练了分时模型。最新 24 小时分时实现波动约 9.37%，明显高于平滑日线估计，尾部可能被低估。",
+    "截至本次核算有五个七日事件目标到期，绝对误差约 16.71%、15.88%、2.86%、0.32%、2.02%；平均约 7.56%，样本少且重叠。旧预测、原 Ridge 14 份留档及实际首次记录均保留。偏强、偏弱范围不是置信区间。"
+  ],
+  "events": [
+    {
+      "id": "cryptography-risk-2026-12-02",
+      "title": "加密技术安全担忧与放量急跌，尚无 BTC 已被攻破证据",
+      "category": "security",
+      "kind": "cryptography-risk",
+      "eventDate": "2026-12-02",
+      "publishedAt": "2026-12-04T02:44:07.962Z",
+      "verifiedAt": "2026-12-04T02:44:07.962Z",
+      "publicationTimeNote": "官方页面标示 12 月 2 日，未给可核实分钟和时区；以本轮实际核查时刻作为系统首次可用时间，原事件日期单独保留，不回填过去预测。",
+      "sourceName": "ONCD / NSA / CISA 联合声明",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "additionalSources": [
+        {
+          "title": "Kraken 已完成小时行情",
+          "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+        },
+        {
+          "title": "Glassnode 12 月 1 日条件性支撑分析",
+          "url": "https://research.glassnode.com/the-week-onchain-week-48-2026/"
+        }
+      ],
+      "fact": "官方确认 AI 企业披露了影响部分现有密码系统安全的发现，并推动安全迁移；同时明确当前评估为尚无立即、广泛威胁。Kraken 最近 24 小时价格跌约 11.80%，低点 50,731.90，成交量为此前七日平均日量的 5.26 倍；午后反弹曾触及 55,000，随后回落。",
+      "inference": "安全不确定性可能放大抛售和去风险，但没有反事实证据把全部跌幅归因于该公告。放量、超卖和反弹并存，当前仍需观察低点是否守住、价格能否收复成交均价。",
+      "direction": -1,
+      "similarity": 0,
+      "confidence": 0.7,
+      "novelty": 0.6,
+      "rationale": "新型系统性密码风险与交易所单点安全事件不同，不强行借用不相似案例。历史匹配为待积累，量化修正为零；通过情景条件明确风险，而非捏造加密安全价格系数。",
+      "observations": {
+        "observedAt": "2026-12-04T02:44:07.962Z",
+        "hourlyThrough": "2026-12-04T02:00:00.000Z",
+        "hourlySourceFetchedAt": "2026-12-04T02:40:17.495Z",
+        "hourlyFeatures": {
+          "through": "2026-12-04T02:00:00.000Z",
+          "price": 52438.3,
+          "return1hPct": -0.6479690339009081,
+          "return6hPct": 2.2679491530051443,
+          "return24hPct": -11.795319483202038,
+          "realizedVolatility24hPct": 9.365313790775321,
+          "low24h": 50731.9,
+          "high24h": 59557.2,
+          "belowHigh24hPct": -11.953046818856484,
+          "vwap24h": 53717.27846390125,
+          "volume24hBTC": 21866.798210489997,
+          "volumeRatio": 5.259016530945161,
+          "continuousHours": 994
+        },
+        "indicators": {
+          "date": "2026-12-03",
+          "ahr999": 0.21298733870770267,
+          "rsi": 17.01553994498819,
+          "mvrv": 1.0106494025130808,
+          "nupl": 0.010537187759276367,
+          "puell": 0.6701808840370143,
+          "mayer": 0.7444333422511801,
+          "realizedPrice": 52426.4269865861
+        },
+        "technicalZones": {
+          "status": "agent-interpretation-not-order-book",
+          "currency": "USD",
+          "support": [
+            {
+              "low": 50700,
+              "high": 51100,
+              "basis": "已完成小时低点 50,731.90、51,083.90、51,149.30"
+            },
+            {
+              "low": 50000,
+              "high": 50000,
+              "basis": "整数观察位，尚无买盘确认"
+            }
+          ],
+          "resistance": [
+            {
+              "low": 53500,
+              "high": 54200,
+              "basis": "24 小时 VWAP 53,717.28 与反弹小时高点附近"
+            },
+            {
+              "low": 54700,
+              "high": 55000,
+              "basis": "反弹高点 54,729.60、54,741.60、55,000"
+            },
+            {
+              "low": 58500,
+              "high": 60400,
+              "basis": "此前日收盘整理区"
+            }
+          ]
+        },
+        "securityBreachConfirmed": false
+      }
+    },
+    {
+      "id": "fed-rates-2026-12-03",
+      "title": "议息在 12 月 9 日，25 基点是预期而非正式决定",
+      "category": "macro",
+      "kind": "monetary-tightening",
+      "eventDate": "2026-12-03",
+      "publishedAt": "2026-12-03T21:15:00Z",
+      "verifiedAt": "2026-12-04T02:44:07.962Z",
+      "sourceName": "Federal Reserve · H.15 与会议日程",
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "additionalSources": [
+        {
+          "title": "12 月官方会议日程",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        },
+        {
+          "title": "10 月 28 日现行利率决议",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+        },
+        {
+          "title": "ABN AMRO 12 月 2 日会议前瞻（机构预测）",
+          "url": "https://assets.ctfassets.net/1u811bvgvthc/QxjZ2waJuxgLDlxZ7qt0x/8a2d2ff7e576f0851bb0b8c5aa3d4bf1/2026_12_02_FOMC_Preview_ENG.pdf"
+        }
+      ],
+      "fact": "12 月 8—9 日召开 FOMC，9 日纽约 14:00 发布决议、14:30 发布会；当前利率区间仍为 3.75%—4.00%。ABN AMRO 12 月 2 日预测本次加息 25 个基点至 4.00%—4.25%。12 月 3 日 H.15 发布的 12 月 2 日观测：两年国债 4.86%、十年国债 5.07%、十年实际收益率 2.91%。",
+      "inference": "较高名义和实际收益率仍约束风险资产；25 基点已是主要预期，边际冲击取决于实际结果和未来路径相对预期的差异。不能在已下跌价格上再机械扣除一次“加息跌幅”。",
+      "direction": -1,
+      "similarity": 0.35,
+      "confidence": 0.6,
+      "novelty": 0.2,
+      "rationale": "沿用上一期宏观评分，替换为最新已发布利率观测；不对尚未发生的 FOMC 结果提前打成已发生事件。相似度和新颖度保持低值，宏观渠道内部取平均避免重复计数。",
+      "observations": {
+        "ratesAsOf": "2026-12-02",
+        "ratesPublishedAt": "2026-12-03T21:15:00Z",
+        "unit": "percent",
+        "effectiveFederalFunds": 3.89,
+        "treasury2y": 4.86,
+        "treasury10y": 5.07,
+        "realTreasury10y": 2.91,
+        "currentTarget": [
+          3.75,
+          4
+        ],
+        "meetingDecisionAt": "2026-12-09T19:00:00Z",
+        "pressConferenceAt": "2026-12-09T19:30:00Z",
+        "expectedChangeBasisPoints": 25,
+        "expectationType": "institutional-forecast-not-FOMC-announcement",
+        "officialRealtimeProbability": null,
+        "expectedTargetIfImplemented": [
+          4,
+          4.25
+        ],
+        "stressTest": {
+          "label": "volatility-sensitivity-not-causal-rate-estimate",
+          "dailyLogReturnSigma": 0.027653477332530832,
+          "referenceAt": "2026-12-04T02:00:00.000Z",
+          "formula": "P * exp(+/- n * dailyLogReturnSigma)",
+          "values": [
+            {
+              "dailySigmaUnits": 1,
+              "referencePrice": 52438.3,
+              "down": 51008.06528355985,
+              "up": 53908.637616496046,
+              "downPct": -2.7274620200123834,
+              "upPct": 2.803938374234183
+            },
+            {
+              "dailySigmaUnits": 2,
+              "referencePrice": 52438.3,
+              "down": 49616.839675807634,
+              "up": 55420.20259365181,
+              "downPct": -5.380533549318667,
+              "upPct": 5.686497452533379
+            }
+          ],
+          "limitation": "无加息冲击回归或概率校准；不是 25 基点对应的价格效应，事件冲击可能超过两倍历史日波动。"
+        }
+      }
+    },
+    {
+      "id": "pce-2026-11-25",
+      "title": "正式 PCE 数据显示通胀仍高于目标",
+      "category": "macro",
+      "kind": "monetary-tightening",
+      "eventDate": "2026-11-25",
+      "publishedAt": "2026-11-25T13:30:00Z",
+      "verifiedAt": "2026-12-04T02:44:07.962Z",
+      "sourceName": "BEA",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "fact": "11 月 25 日正式发布的 10 月 PCE 价格指数环比上涨 0.3%、同比上涨 3.8%；核心 PCE 环比上涨 0.3%、同比上涨 3.3%。",
+      "inference": "通胀仍高于 2% 目标，支持政策维持偏紧的判断；未取得一致预期，不标为超预期，也不把它当成今天新公布的数据。",
+      "direction": -1,
+      "similarity": 0.4,
+      "confidence": 0.5,
+      "novelty": 0.3,
+      "rationale": "以正式 PCE 替换已老化的 PPI 条目，保留同一通胀渠道的保守评分并按原始发布时间衰减，与利率条目组内取平均。"
+    },
+    {
+      "id": "etf-2026-12-02",
+      "title": "ETF 单日回流，五个完整交易日仍净流出",
+      "category": "flows",
+      "kind": "fund-outflow",
+      "eventDate": "2026-12-02",
+      "publishedAt": "2026-12-04T02:44:07.962Z",
+      "verifiedAt": "2026-12-04T02:44:07.962Z",
+      "sourceName": "Farside Investors · 资金流汇总",
+      "url": "https://farside.co.uk/btc/",
+      "publicationTimeNote": "动态表未提供每行首次公开时刻；本轮核查时间作为系统可用时间，交易日期另存。缺报为未知，不计为零。",
+      "fact": "12 月 2 日美国现货 BTC ETF 净流入 1.902 亿美元，结束此前连续流出；最近五个完整交易日累计仍净流出 13.897 亿美元。12 月 3 日已报部分净流出 2.952 亿美元，尚缺 IBIT 与 BRRR，不计入完整汇总。",
+      "inference": "单日流入是改善信号，但尚不足以判定持续资金需求已经逆转。ETF 流出也可能含套利平仓，不能等同所有机构一致看空或认定资金流领先价格。",
+      "direction": -1,
+      "similarity": 0.75,
+      "confidence": 0.6,
+      "novelty": 0.4,
+      "rationale": "沿用先前资金流评分，按完整五日窗口负值保持谨慎，同时明确记录 12 月 2 日流入这一反证。历史参考为广义投资产品赎回，和美国现货 ETF 的口径不完全相同。",
+      "observations": {
+        "unit": "USD million",
+        "observedAt": "2026-12-04T02:44:07.962Z",
+        "originalPublishedAt": null,
+        "completeTotals": [
+          [
+            "2026-11-16",
+            7.9
+          ],
+          [
+            "2026-11-17",
+            -239.9
+          ],
+          [
+            "2026-11-18",
+            -306.5
+          ],
+          [
+            "2026-11-19",
+            -582.3
+          ],
+          [
+            "2026-11-20",
+            -669.2
+          ],
+          [
+            "2026-11-23",
+            -569.7
+          ],
+          [
+            "2026-11-24",
+            -231.4
+          ],
+          [
+            "2026-11-25",
+            -453
+          ],
+          [
+            "2026-11-27",
+            -389
+          ],
+          [
+            "2026-11-30",
+            -423.5
+          ],
+          [
+            "2026-12-01",
+            -314.4
+          ],
+          [
+            "2026-12-02",
+            190.2
+          ]
+        ],
+        "lastFiveCompleteSum": -1389.7,
+        "completeDay": "2026-12-02",
+        "completeDayFunds": {
+          "IBIT": 221.5,
+          "FBTC": -16.9,
+          "BITB": -6.5,
+          "ARKB": 0,
+          "BTCO": 0,
+          "EZBC": 0,
+          "BRRR": 0,
+          "HODL": 0,
+          "BTCW": 0,
+          "MSBT": 0,
+          "GBTC": 0,
+          "BTC": -7.9
+        },
+        "partialDay": "2026-12-03",
+        "partialReportedTotal": -295.2,
+        "partialReportedFunds": {
+          "FBTC": -203.6,
+          "BITB": -17.8,
+          "ARKB": -4.8,
+          "BTCO": 0,
+          "EZBC": -3,
+          "HODL": 0,
+          "BTCW": 0,
+          "MSBT": 4.5,
+          "GBTC": -59.4,
+          "BTC": -11.1
+        },
+        "missingFunds": [
+          "IBIT",
+          "BRRR"
+        ],
+        "partialUsedAsDailyTotal": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1684 @@
+{
+  "schema": 1,
+  "id": "daily-five-2026-12-06",
+  "mode": "live",
+  "issuedAt": "2026-12-06T21:57:51.752Z",
+  "agentSource": {
+    "id": "2026-12-03-event-scenarios-v1",
+    "issuedAt": "2026-12-04T02:44:07.962Z",
+    "analysisCutoffAt": "2026-12-04T02:44:07.962Z",
+    "summary": "12 月 3 日 UTC 完整日线收于 52,984.74 美元，单日下跌 10.06%；纽约 21:00 结束的最新小时价为 52,438.30。AHR999 约 0.213、RSI 约 17.02，MVRV 约 1.011，显示估值回落与明显超卖，但不构成底部确认。加密技术安全担忧叠加偏紧利率预期；ETF 12 月 2 日净流入 1.902 亿美元，但最近五个完整交易日仍净流出 13.897 亿美元。当前反弹先看 53,500—54,200 与 54,700—55,000 压力，支撑观察 50,700—51,100 及 50,000 整数位。基准仍偏谨慎，保留超卖反弹与继续下探两种情景。"
+  },
+  "updateMode": "daily-market-with-frozen-agent-analysis",
+  "analysis": {
+    "id": "daily-five-2026-12-06",
+    "cutoffAt": "2026-12-06T21:57:51.752Z",
+    "author": "Codex agent · 纽约 12 月 3 日事件复核",
+    "summary": "每日行情更新，沿用最近一次已核查 agent 判断",
+    "coverageGaps": [
+      "纽约日期为 12 月 3 日，实际签发已是 12 月 4 日 UTC。日线截至 12 月 3 日，获取于 02:40:17 UTC；小时行情截至 02:00 UTC，来自 Kraken BTC/USD。目标日沿用 UTC，未回填错过的签发日。",
+      "12 月 3 日 ETF 尚缺 IBIT、BRRR；已报部分净流出 2.952 亿美元，不视为全市场最终值。最近五个完整交易日为 11 月 25、27、30 日及 12 月 1、2 日；感恩节休市和周末不补零。",
+      "美联储已公布会议日程，尚未公布 12 月决议。25 个基点等于 0.25 个百分点，若实施，目标区间由 3.75%—4.00% 升至 4.00%—4.25%。ABN AMRO 的 25 基点判断是机构预测；本轮未取得 CME 官方实时概率数值，不给出伪精确概率。",
+      "ONCD、NSA、CISA 明确表示近期技术进展尚不构成立即且广泛的威胁；未核实到 Bitcoin 签名体系已被实用攻破的证据。该事件为风险担忧，不写成已经发生的 Bitcoin 攻击。没有同类历史案例，安全渠道数值贡献为零，不代表风险为零。",
+      "54,000 美元旧支撑已被本次日收盘跌破；Glassnode 12 月 1 日的判断以该区间守住为条件，不能沿用为今天仍有效的看多结论，也不能把日线跌破直接写成周线确认。",
+      "技术区间由已完成小时的低点、反弹高点、24 小时 VWAP 与此前日收盘整理区判断；并非订单簿、全市场筹码集中区或守住概率。50,000 是整数观察位，49,600 是波动压力测试值，不是已验证支撑。",
+      "现有四个事后精选案例、宏观和资金流类别各一个可比案例，不能识别“加息 25 基点导致 BTC 跌多少”的因果系数。事件参数保持既有保守评分，模型公式不变，主要数值仍受价格趋势和历史波动驱动。",
+      "小时数据已纳入本期冻结输入和 agent 研判，但尚无训练得到的小时系数；五日预测使用同一研判及日线，不伪称另行训练了分时模型。最新 24 小时分时实现波动约 9.37%，明显高于平滑日线估计，尾部可能被低估。",
+      "截至本次核算有五个七日事件目标到期，绝对误差约 16.71%、15.88%、2.86%、0.32%、2.02%；平均约 7.56%，样本少且重叠。旧预测、原 Ridge 14 份留档及实际首次记录均保留。偏强、偏弱范围不是置信区间。"
+    ],
+    "events": [
+      {
+        "id": "cryptography-risk-2026-12-02",
+        "title": "加密技术安全担忧与放量急跌，尚无 BTC 已被攻破证据",
+        "category": "security",
+        "kind": "cryptography-risk",
+        "eventDate": "2026-12-02",
+        "publishedAt": "2026-12-04T02:44:07.962Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "publicationTimeNote": "官方页面标示 12 月 2 日，未给可核实分钟和时区；以本轮实际核查时刻作为系统首次可用时间，原事件日期单独保留，不回填过去预测。",
+        "sourceName": "ONCD / NSA / CISA 联合声明",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "additionalSources": [
+          {
+            "title": "Kraken 已完成小时行情",
+            "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+          },
+          {
+            "title": "Glassnode 12 月 1 日条件性支撑分析",
+            "url": "https://research.glassnode.com/the-week-onchain-week-48-2026/"
+          }
+        ],
+        "fact": "官方确认 AI 企业披露了影响部分现有密码系统安全的发现，并推动安全迁移；同时明确当前评估为尚无立即、广泛威胁。Kraken 最近 24 小时价格跌约 11.80%，低点 50,731.90，成交量为此前七日平均日量的 5.26 倍；午后反弹曾触及 55,000，随后回落。",
+        "inference": "安全不确定性可能放大抛售和去风险，但没有反事实证据把全部跌幅归因于该公告。放量、超卖和反弹并存，当前仍需观察低点是否守住、价格能否收复成交均价。",
+        "direction": -1,
+        "similarity": 0,
+        "confidence": 0.7,
+        "novelty": 0.6,
+        "rationale": "新型系统性密码风险与交易所单点安全事件不同，不强行借用不相似案例。历史匹配为待积累，量化修正为零；通过情景条件明确风险，而非捏造加密安全价格系数。",
+        "observations": {
+          "observedAt": "2026-12-04T02:44:07.962Z",
+          "hourlyThrough": "2026-12-04T02:00:00.000Z",
+          "hourlySourceFetchedAt": "2026-12-04T02:40:17.495Z",
+          "hourlyFeatures": {
+            "through": "2026-12-04T02:00:00.000Z",
+            "price": 52438.3,
+            "return1hPct": -0.6479690339009081,
+            "return6hPct": 2.2679491530051443,
+            "return24hPct": -11.795319483202038,
+            "realizedVolatility24hPct": 9.365313790775321,
+            "low24h": 50731.9,
+            "high24h": 59557.2,
+            "belowHigh24hPct": -11.953046818856484,
+            "vwap24h": 53717.27846390125,
+            "volume24hBTC": 21866.798210489997,
+            "volumeRatio": 5.259016530945161,
+            "continuousHours": 994
+          },
+          "indicators": {
+            "date": "2026-12-03",
+            "ahr999": 0.21298733870770267,
+            "rsi": 17.01553994498819,
+            "mvrv": 1.0106494025130808,
+            "nupl": 0.010537187759276367,
+            "puell": 0.6701808840370143,
+            "mayer": 0.7444333422511801,
+            "realizedPrice": 52426.4269865861
+          },
+          "technicalZones": {
+            "status": "agent-interpretation-not-order-book",
+            "currency": "USD",
+            "support": [
+              {
+                "low": 50700,
+                "high": 51100,
+                "basis": "已完成小时低点 50,731.90、51,083.90、51,149.30"
+              },
+              {
+                "low": 50000,
+                "high": 50000,
+                "basis": "整数观察位，尚无买盘确认"
+              }
+            ],
+            "resistance": [
+              {
+                "low": 53500,
+                "high": 54200,
+                "basis": "24 小时 VWAP 53,717.28 与反弹小时高点附近"
+              },
+              {
+                "low": 54700,
+                "high": 55000,
+                "basis": "反弹高点 54,729.60、54,741.60、55,000"
+              },
+              {
+                "low": 58500,
+                "high": 60400,
+                "basis": "此前日收盘整理区"
+              }
+            ]
+          },
+          "securityBreachConfirmed": false
+        }
+      },
+      {
+        "id": "fed-rates-2026-12-03",
+        "title": "议息在 12 月 9 日，25 基点是预期而非正式决定",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "eventDate": "2026-12-03",
+        "publishedAt": "2026-12-03T21:15:00Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "sourceName": "Federal Reserve · H.15 与会议日程",
+        "url": "https://www.federalreserve.gov/releases/h15/",
+        "additionalSources": [
+          {
+            "title": "12 月官方会议日程",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          },
+          {
+            "title": "10 月 28 日现行利率决议",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+          },
+          {
+            "title": "ABN AMRO 12 月 2 日会议前瞻（机构预测）",
+            "url": "https://assets.ctfassets.net/1u811bvgvthc/QxjZ2waJuxgLDlxZ7qt0x/8a2d2ff7e576f0851bb0b8c5aa3d4bf1/2026_12_02_FOMC_Preview_ENG.pdf"
+          }
+        ],
+        "fact": "12 月 8—9 日召开 FOMC，9 日纽约 14:00 发布决议、14:30 发布会；当前利率区间仍为 3.75%—4.00%。ABN AMRO 12 月 2 日预测本次加息 25 个基点至 4.00%—4.25%。12 月 3 日 H.15 发布的 12 月 2 日观测：两年国债 4.86%、十年国债 5.07%、十年实际收益率 2.91%。",
+        "inference": "较高名义和实际收益率仍约束风险资产；25 基点已是主要预期，边际冲击取决于实际结果和未来路径相对预期的差异。不能在已下跌价格上再机械扣除一次“加息跌幅”。",
+        "direction": -1,
+        "similarity": 0.35,
+        "confidence": 0.6,
+        "novelty": 0.2,
+        "rationale": "沿用上一期宏观评分，替换为最新已发布利率观测；不对尚未发生的 FOMC 结果提前打成已发生事件。相似度和新颖度保持低值，宏观渠道内部取平均避免重复计数。",
+        "observations": {
+          "ratesAsOf": "2026-12-02",
+          "ratesPublishedAt": "2026-12-03T21:15:00Z",
+          "unit": "percent",
+          "effectiveFederalFunds": 3.89,
+          "treasury2y": 4.86,
+          "treasury10y": 5.07,
+          "realTreasury10y": 2.91,
+          "currentTarget": [
+            3.75,
+            4
+          ],
+          "meetingDecisionAt": "2026-12-09T19:00:00Z",
+          "pressConferenceAt": "2026-12-09T19:30:00Z",
+          "expectedChangeBasisPoints": 25,
+          "expectationType": "institutional-forecast-not-FOMC-announcement",
+          "officialRealtimeProbability": null,
+          "expectedTargetIfImplemented": [
+            4,
+            4.25
+          ],
+          "stressTest": {
+            "label": "volatility-sensitivity-not-causal-rate-estimate",
+            "dailyLogReturnSigma": 0.027653477332530832,
+            "referenceAt": "2026-12-04T02:00:00.000Z",
+            "formula": "P * exp(+/- n * dailyLogReturnSigma)",
+            "values": [
+              {
+                "dailySigmaUnits": 1,
+                "referencePrice": 52438.3,
+                "down": 51008.06528355985,
+                "up": 53908.637616496046,
+                "downPct": -2.7274620200123834,
+                "upPct": 2.803938374234183
+              },
+              {
+                "dailySigmaUnits": 2,
+                "referencePrice": 52438.3,
+                "down": 49616.839675807634,
+                "up": 55420.20259365181,
+                "downPct": -5.380533549318667,
+                "upPct": 5.686497452533379
+              }
+            ],
+            "limitation": "无加息冲击回归或概率校准；不是 25 基点对应的价格效应，事件冲击可能超过两倍历史日波动。"
+          }
+        }
+      },
+      {
+        "id": "pce-2026-11-25",
+        "title": "正式 PCE 数据显示通胀仍高于目标",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "eventDate": "2026-11-25",
+        "publishedAt": "2026-11-25T13:30:00Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "sourceName": "BEA",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "fact": "11 月 25 日正式发布的 10 月 PCE 价格指数环比上涨 0.3%、同比上涨 3.8%；核心 PCE 环比上涨 0.3%、同比上涨 3.3%。",
+        "inference": "通胀仍高于 2% 目标，支持政策维持偏紧的判断；未取得一致预期，不标为超预期，也不把它当成今天新公布的数据。",
+        "direction": -1,
+        "similarity": 0.4,
+        "confidence": 0.5,
+        "novelty": 0.3,
+        "rationale": "以正式 PCE 替换已老化的 PPI 条目，保留同一通胀渠道的保守评分并按原始发布时间衰减，与利率条目组内取平均。"
+      },
+      {
+        "id": "etf-2026-12-02",
+        "title": "ETF 单日回流，五个完整交易日仍净流出",
+        "category": "flows",
+        "kind": "fund-outflow",
+        "eventDate": "2026-12-02",
+        "publishedAt": "2026-12-04T02:44:07.962Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "sourceName": "Farside Investors · 资金流汇总",
+        "url": "https://farside.co.uk/btc/",
+        "publicationTimeNote": "动态表未提供每行首次公开时刻；本轮核查时间作为系统可用时间，交易日期另存。缺报为未知，不计为零。",
+        "fact": "12 月 2 日美国现货 BTC ETF 净流入 1.902 亿美元，结束此前连续流出；最近五个完整交易日累计仍净流出 13.897 亿美元。12 月 3 日已报部分净流出 2.952 亿美元，尚缺 IBIT 与 BRRR，不计入完整汇总。",
+        "inference": "单日流入是改善信号，但尚不足以判定持续资金需求已经逆转。ETF 流出也可能含套利平仓，不能等同所有机构一致看空或认定资金流领先价格。",
+        "direction": -1,
+        "similarity": 0.75,
+        "confidence": 0.6,
+        "novelty": 0.4,
+        "rationale": "沿用先前资金流评分，按完整五日窗口负值保持谨慎，同时明确记录 12 月 2 日流入这一反证。历史参考为广义投资产品赎回，和美国现货 ETF 的口径不完全相同。",
+        "observations": {
+          "unit": "USD million",
+          "observedAt": "2026-12-04T02:44:07.962Z",
+          "originalPublishedAt": null,
+          "completeTotals": [
+            [
+              "2026-11-16",
+              7.9
+            ],
+            [
+              "2026-11-17",
+              -239.9
+            ],
+            [
+              "2026-11-18",
+              -306.5
+            ],
+            [
+              "2026-11-19",
+              -582.3
+            ],
+            [
+              "2026-11-20",
+              -669.2
+            ],
+            [
+              "2026-11-23",
+              -569.7
+            ],
+            [
+              "2026-11-24",
+              -231.4
+            ],
+            [
+              "2026-11-25",
+              -453
+            ],
+            [
+              "2026-11-27",
+              -389
+            ],
+            [
+              "2026-11-30",
+              -423.5
+            ],
+            [
+              "2026-12-01",
+              -314.4
+            ],
+            [
+              "2026-12-02",
+              190.2
+            ]
+          ],
+          "lastFiveCompleteSum": -1389.7,
+          "completeDay": "2026-12-02",
+          "completeDayFunds": {
+            "IBIT": 221.5,
+            "FBTC": -16.9,
+            "BITB": -6.5,
+            "ARKB": 0,
+            "BTCO": 0,
+            "EZBC": 0,
+            "BRRR": 0,
+            "HODL": 0,
+            "BTCW": 0,
+            "MSBT": 0,
+            "GBTC": 0,
+            "BTC": -7.9
+          },
+          "partialDay": "2026-12-03",
+          "partialReportedTotal": -295.2,
+          "partialReportedFunds": {
+            "FBTC": -203.6,
+            "BITB": -17.8,
+            "ARKB": -4.8,
+            "BTCO": 0,
+            "EZBC": -3,
+            "HODL": 0,
+            "BTCW": 0,
+            "MSBT": 4.5,
+            "GBTC": -59.4,
+            "BTC": -11.1
+          },
+          "missingFunds": [
+            "IBIT",
+            "BRRR"
+          ],
+          "partialUsedAsDailyTotal": false
+        }
+      }
+    ]
+  },
+  "inputs": {
+    "version": 1,
+    "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+    "fetchedAt": "2026-12-06T21:57:51.188Z",
+    "rows": [
+      {
+        "date": "2026-10-06",
+        "price": 85523.2317733255
+      },
+      {
+        "date": "2026-10-07",
+        "price": 83273.7243755582
+      },
+      {
+        "date": "2026-10-08",
+        "price": 81731.8801367154
+      },
+      {
+        "date": "2026-10-09",
+        "price": 82562.555254436
+      },
+      {
+        "date": "2026-10-10",
+        "price": 82948.8590383986
+      },
+      {
+        "date": "2026-10-11",
+        "price": 83636.6057580362
+      },
+      {
+        "date": "2026-10-12",
+        "price": 81805.1583513559
+      },
+      {
+        "date": "2026-10-13",
+        "price": 83141.4223052017
+      },
+      {
+        "date": "2026-10-14",
+        "price": 81498.5160066511
+      },
+      {
+        "date": "2026-10-15",
+        "price": 82116.2331746055
+      },
+      {
+        "date": "2026-10-16",
+        "price": 81538.2951464407
+      },
+      {
+        "date": "2026-10-17",
+        "price": 81268.9431190474
+      },
+      {
+        "date": "2026-10-18",
+        "price": 81935.1692647925
+      },
+      {
+        "date": "2026-10-19",
+        "price": 81918.1984864816
+      },
+      {
+        "date": "2026-10-20",
+        "price": 82898.9101560549
+      },
+      {
+        "date": "2026-10-21",
+        "price": 84176.0796455874
+      },
+      {
+        "date": "2026-10-22",
+        "price": 81257.0175825248
+      },
+      {
+        "date": "2026-10-23",
+        "price": 80924.1837657744
+      },
+      {
+        "date": "2026-10-24",
+        "price": 80699.3131272238
+      },
+      {
+        "date": "2026-10-25",
+        "price": 80038.9058032613
+      },
+      {
+        "date": "2026-10-26",
+        "price": 79949.9343292344
+      },
+      {
+        "date": "2026-10-27",
+        "price": 80800.5373719316
+      },
+      {
+        "date": "2026-10-28",
+        "price": 81237.4378259731
+      },
+      {
+        "date": "2026-10-29",
+        "price": 78193.4264043074
+      },
+      {
+        "date": "2026-10-30",
+        "price": 77109.5907473057
+      },
+      {
+        "date": "2026-10-31",
+        "price": 77401.0172870368
+      },
+      {
+        "date": "2026-11-01",
+        "price": 78135.0802893045
+      },
+      {
+        "date": "2026-11-02",
+        "price": 76680.7491297195
+      },
+      {
+        "date": "2026-11-03",
+        "price": 77655.7376776739
+      },
+      {
+        "date": "2026-11-04",
+        "price": 80487.5875787084
+      },
+      {
+        "date": "2026-11-05",
+        "price": 75803.1273068206
+      },
+      {
+        "date": "2026-11-06",
+        "price": 75826.5258667446
+      },
+      {
+        "date": "2026-11-07",
+        "price": 75724.4061539509
+      },
+      {
+        "date": "2026-11-08",
+        "price": 74967.2590324372
+      },
+      {
+        "date": "2026-11-09",
+        "price": 75161.1324418469
+      },
+      {
+        "date": "2026-11-10",
+        "price": 73661.004978235
+      },
+      {
+        "date": "2026-11-11",
+        "price": 73805.5216852425
+      },
+      {
+        "date": "2026-11-12",
+        "price": 71280.4157896201
+      },
+      {
+        "date": "2026-11-13",
+        "price": 68096.3125055991
+      },
+      {
+        "date": "2026-11-14",
+        "price": 63820.7313198889
+      },
+      {
+        "date": "2026-11-15",
+        "price": 65189.110705488
+      },
+      {
+        "date": "2026-11-16",
+        "price": 64942.5103492928
+      },
+      {
+        "date": "2026-11-17",
+        "price": 64908.1763721888
+      },
+      {
+        "date": "2026-11-18",
+        "price": 62896.9341901052
+      },
+      {
+        "date": "2026-11-19",
+        "price": 61881.1587162069
+      },
+      {
+        "date": "2026-11-20",
+        "price": 58851.0193890006
+      },
+      {
+        "date": "2026-11-21",
+        "price": 60122.6111387551
+      },
+      {
+        "date": "2026-11-22",
+        "price": 61103.7072912858
+      },
+      {
+        "date": "2026-11-23",
+        "price": 61253.2168786616
+      },
+      {
+        "date": "2026-11-24",
+        "price": 59790.6555823933
+      },
+      {
+        "date": "2026-11-25",
+        "price": 60267.6252996026
+      },
+      {
+        "date": "2026-11-26",
+        "price": 60415.3987339626
+      },
+      {
+        "date": "2026-11-27",
+        "price": 59804.1151065809
+      },
+      {
+        "date": "2026-11-28",
+        "price": 59332.5983634833
+      },
+      {
+        "date": "2026-11-29",
+        "price": 59675.0793783752
+      },
+      {
+        "date": "2026-11-30",
+        "price": 59584.4169920164
+      },
+      {
+        "date": "2026-12-01",
+        "price": 59596.6386637873
+      },
+      {
+        "date": "2026-12-02",
+        "price": 58913.2470236148
+      },
+      {
+        "date": "2026-12-03",
+        "price": 52984.7371098889
+      },
+      {
+        "date": "2026-12-04",
+        "price": 45168.2680973817
+      },
+      {
+        "date": "2026-12-05",
+        "price": 42835.4427263764
+      }
+    ],
+    "eventLibrary": {
+      "cases": [
+        {
+          "id": "2026-01-fed-repricing",
+          "title": "偏鹰预期重估与资金撤离",
+          "kind": "monetary-tightening",
+          "publishedAt": "2026-01-30T23:59:59Z",
+          "anchorDate": "2026-01-29",
+          "anchorPrice": 84520.3973106371,
+          "preEventDailyVolatility": 0.020817590010577237,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-01-30",
+              "status": "observed",
+              "actualPrice": 84017.0340292227,
+              "returnPct": -0.595552431638946,
+              "noEventPrice": 84376.61962076389,
+              "residualLogReturn": -0.0042707801666378485,
+              "standardizedMove": -0.2051524775186706,
+              "level": 1,
+              "direction": -1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-01-31",
+              "status": "observed",
+              "actualPrice": 78702.38550263,
+              "returnPct": -6.883559463905742,
+              "noEventPrice": 84233.08651119035,
+              "residualLogReturn": -0.06791432919623537,
+              "standardizedMove": -2.3068319959223738,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-02-01",
+              "status": "observed",
+              "actualPrice": 76911.0523772648,
+              "returnPct": -9.00296872174623,
+              "noEventPrice": 84089.79756586088,
+              "residualLogReturn": -0.08923565628504639,
+              "standardizedMove": -2.4748412352874403,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-02-02",
+              "status": "observed",
+              "actualPrice": 78716.6018088837,
+              "returnPct": -6.866739492980322,
+              "noEventPrice": 83946.75236942752,
+              "residualLogReturn": -0.06432861374554803,
+              "standardizedMove": -1.5450542957389213,
+              "level": 3,
+              "direction": -1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-02-03",
+              "status": "observed",
+              "actualPrice": 75684.7660277616,
+              "returnPct": -10.453844946329326,
+              "noEventPrice": 83803.9505072489,
+              "residualLogReturn": -0.10190324965351287,
+              "standardizedMove": -2.189135180754464,
+              "level": 4,
+              "direction": -1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        },
+        {
+          "id": "2026-04-ceasefire",
+          "title": "停火消息与机构资金回流",
+          "kind": "geopolitical-easing",
+          "publishedAt": "2026-04-08T23:59:59Z",
+          "anchorDate": "2026-04-07",
+          "anchorPrice": 72057.1243614845,
+          "preEventDailyVolatility": 0.02404035243948642,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-04-08",
+              "status": "observed",
+              "actualPrice": 71085.0583702513,
+              "returnPct": -1.3490213491683334,
+              "noEventPrice": 72169.66501097531,
+              "residualLogReturn": -0.015142640187062404,
+              "standardizedMove": -0.6298842841501162,
+              "level": 2,
+              "direction": -1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-04-09",
+              "status": "observed",
+              "actualPrice": 71788.6797825833,
+              "returnPct": -0.37254411868353765,
+              "noEventPrice": 72282.3814293148,
+              "residualLogReturn": -0.006853612031309747,
+              "standardizedMove": -0.2015875414122823,
+              "level": 1,
+              "direction": -1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-04-10",
+              "status": "observed",
+              "actualPrice": 72945.0707241379,
+              "returnPct": 1.2322811526572996,
+              "noEventPrice": 72395.27389102323,
+              "residualLogReturn": 0.007565682564993962,
+              "standardizedMove": 0.1816965402856564,
+              "level": 1,
+              "direction": 1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-04-11",
+              "status": "observed",
+              "actualPrice": 73119.1091168907,
+              "returnPct": 1.473809515459723,
+              "noEventPrice": 72508.3426710496,
+              "residualLogReturn": 0.008388116656453719,
+              "standardizedMove": 0.1744591032425171,
+              "level": 1,
+              "direction": 1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-04-12",
+              "status": "observed",
+              "actualPrice": 70685.3697019287,
+              "returnPct": -1.903704417448293,
+              "noEventPrice": 72621.58804477235,
+              "residualLogReturn": -0.02702361703834648,
+              "standardizedMove": -0.5027101399429831,
+              "level": 2,
+              "direction": -1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        },
+        {
+          "id": "2026-06-redemptions",
+          "title": "连续赎回与企业买盘预期变化",
+          "kind": "fund-outflow",
+          "publishedAt": "2026-06-01T23:59:59Z",
+          "anchorDate": "2026-05-31",
+          "anchorPrice": 73599.5607413209,
+          "preEventDailyVolatility": 0.01716465422709897,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-06-01",
+              "status": "observed",
+              "actualPrice": 71328.7312172998,
+              "returnPct": -3.085384615272835,
+              "noEventPrice": 73487.1879974554,
+              "residualLogReturn": -0.029811869437542687,
+              "standardizedMove": -1.7368173598555063,
+              "level": 3,
+              "direction": -1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-06-02",
+              "status": "observed",
+              "actualPrice": 66540.6926785798,
+              "returnPct": -9.590910586478618,
+              "noEventPrice": 73374.98682572208,
+              "residualLogReturn": -0.0977694181072517,
+              "standardizedMove": -4.027661590010653,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-06-03",
+              "status": "observed",
+              "actualPrice": 64232.5802701052,
+              "returnPct": -12.726951597085845,
+              "noEventPrice": 73262.95696416244,
+              "residualLogReturn": -0.13154455632347914,
+              "standardizedMove": -4.424632386936615,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-06-04",
+              "status": "observed",
+              "actualPrice": 63639.2504696786,
+              "returnPct": -13.533111028542189,
+              "noEventPrice": 73151.09815121791,
+              "residualLogReturn": -0.13929671393396886,
+              "standardizedMove": -4.057661520325063,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-06-05",
+              "status": "observed",
+              "actualPrice": 60907.6055536879,
+              "returnPct": -17.24460725009107,
+              "noEventPrice": 73039.4101257293,
+              "residualLogReturn": -0.18164110735257205,
+              "standardizedMove": -4.732537669269836,
+              "level": 4,
+              "direction": -1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        },
+        {
+          "id": "2026-08-liquidity",
+          "title": "流动性与监管预期改善",
+          "kind": "liquidity-support",
+          "publishedAt": "2026-08-19T23:59:59Z",
+          "anchorDate": "2026-08-18",
+          "anchorPrice": 64696.1814053185,
+          "preEventDailyVolatility": 0.014800312497207672,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-08-19",
+              "status": "observed",
+              "actualPrice": 69267.8268869083,
+              "returnPct": 7.066329700278073,
+              "noEventPrice": 64714.63076463807,
+              "residualLogReturn": 0.06799323159094295,
+              "standardizedMove": 4.594040267985626,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-08-20",
+              "status": "observed",
+              "actualPrice": 73070.9310248627,
+              "returnPct": 12.944735589689271,
+              "noEventPrice": 64733.08538514695,
+              "residualLogReturn": 0.12115819038903525,
+              "standardizedMove": 5.788511427481077,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-08-21",
+              "status": "observed",
+              "actualPrice": 78359.170712256,
+              "returnPct": 21.11869512257536,
+              "noEventPrice": 64751.54526834549,
+              "residualLogReturn": 0.19074544452795644,
+              "standardizedMove": 7.440851925639258,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-08-22",
+              "status": "observed",
+              "actualPrice": 77020.1308082058,
+              "returnPct": 19.048959513820975,
+              "noEventPrice": 64770.010415734454,
+              "residualLogReturn": 0.17322413274614873,
+              "standardizedMove": 5.852043082834581,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-08-23",
+              "status": "observed",
+              "actualPrice": 77593.0280291116,
+              "returnPct": 19.93447888832105,
+              "noEventPrice": 64788.480828815016,
+              "residualLogReturn": 0.18034975559845706,
+              "standardizedMove": 5.449537816444183,
+              "level": 4,
+              "direction": 1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        }
+      ]
+    }
+  },
+  "forecast": {
+    "schema": 1,
+    "id": "daily-five-2026-12-06",
+    "modelVersion": "event-scenarios-1to5-v1",
+    "issuedAt": "2026-12-06T21:57:51.752Z",
+    "analysisCutoffAt": "2026-12-06T21:57:51.752Z",
+    "author": "Codex agent · 纽约 12 月 3 日事件复核",
+    "updateMode": "agent-triggered-free",
+    "anchor": {
+      "date": "2026-12-05",
+      "price": 42835.4427263764
+    },
+    "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+    "sourceFetchedAt": "2026-12-06T21:57:51.188Z",
+    "inputFingerprint": "fd2cb9b3d141e4861b65f651b39529c8d9b05e7fccfbd8be8544813621522ee3",
+    "analysisFingerprint": "df00d18395abf4d9161b4ddd110077d368189a37f708fc1432512715fc397ece",
+    "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+    "summary": "每日行情更新，沿用最近一次已核查 agent 判断",
+    "coverageGaps": [
+      "纽约日期为 12 月 3 日，实际签发已是 12 月 4 日 UTC。日线截至 12 月 3 日，获取于 02:40:17 UTC；小时行情截至 02:00 UTC，来自 Kraken BTC/USD。目标日沿用 UTC，未回填错过的签发日。",
+      "12 月 3 日 ETF 尚缺 IBIT、BRRR；已报部分净流出 2.952 亿美元，不视为全市场最终值。最近五个完整交易日为 11 月 25、27、30 日及 12 月 1、2 日；感恩节休市和周末不补零。",
+      "美联储已公布会议日程，尚未公布 12 月决议。25 个基点等于 0.25 个百分点，若实施，目标区间由 3.75%—4.00% 升至 4.00%—4.25%。ABN AMRO 的 25 基点判断是机构预测；本轮未取得 CME 官方实时概率数值，不给出伪精确概率。",
+      "ONCD、NSA、CISA 明确表示近期技术进展尚不构成立即且广泛的威胁；未核实到 Bitcoin 签名体系已被实用攻破的证据。该事件为风险担忧，不写成已经发生的 Bitcoin 攻击。没有同类历史案例，安全渠道数值贡献为零，不代表风险为零。",
+      "54,000 美元旧支撑已被本次日收盘跌破；Glassnode 12 月 1 日的判断以该区间守住为条件，不能沿用为今天仍有效的看多结论，也不能把日线跌破直接写成周线确认。",
+      "技术区间由已完成小时的低点、反弹高点、24 小时 VWAP 与此前日收盘整理区判断；并非订单簿、全市场筹码集中区或守住概率。50,000 是整数观察位，49,600 是波动压力测试值，不是已验证支撑。",
+      "现有四个事后精选案例、宏观和资金流类别各一个可比案例，不能识别“加息 25 基点导致 BTC 跌多少”的因果系数。事件参数保持既有保守评分，模型公式不变，主要数值仍受价格趋势和历史波动驱动。",
+      "小时数据已纳入本期冻结输入和 agent 研判，但尚无训练得到的小时系数；五日预测使用同一研判及日线，不伪称另行训练了分时模型。最新 24 小时分时实现波动约 9.37%，明显高于平滑日线估计，尾部可能被低估。",
+      "截至本次核算有五个七日事件目标到期，绝对误差约 16.71%、15.88%、2.86%、0.32%、2.02%；平均约 7.56%，样本少且重叠。旧预测、原 Ridge 14 份留档及实际首次记录均保留。偏强、偏弱范围不是置信区间。"
+    ],
+    "events": [
+      {
+        "id": "cryptography-risk-2026-12-02",
+        "title": "加密技术安全担忧与放量急跌，尚无 BTC 已被攻破证据",
+        "category": "security",
+        "kind": "cryptography-risk",
+        "eventDate": "2026-12-02",
+        "publishedAt": "2026-12-04T02:44:07.962Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "publicationTimeNote": "官方页面标示 12 月 2 日，未给可核实分钟和时区；以本轮实际核查时刻作为系统首次可用时间，原事件日期单独保留，不回填过去预测。",
+        "sourceName": "ONCD / NSA / CISA 联合声明",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "additionalSources": [
+          {
+            "title": "Kraken 已完成小时行情",
+            "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+          },
+          {
+            "title": "Glassnode 12 月 1 日条件性支撑分析",
+            "url": "https://research.glassnode.com/the-week-onchain-week-48-2026/"
+          }
+        ],
+        "fact": "官方确认 AI 企业披露了影响部分现有密码系统安全的发现，并推动安全迁移；同时明确当前评估为尚无立即、广泛威胁。Kraken 最近 24 小时价格跌约 11.80%，低点 50,731.90，成交量为此前七日平均日量的 5.26 倍；午后反弹曾触及 55,000，随后回落。",
+        "inference": "安全不确定性可能放大抛售和去风险，但没有反事实证据把全部跌幅归因于该公告。放量、超卖和反弹并存，当前仍需观察低点是否守住、价格能否收复成交均价。",
+        "direction": -1,
+        "similarity": 0,
+        "confidence": 0.7,
+        "novelty": 0.6,
+        "rationale": "新型系统性密码风险与交易所单点安全事件不同，不强行借用不相似案例。历史匹配为待积累，量化修正为零；通过情景条件明确风险，而非捏造加密安全价格系数。",
+        "observations": {
+          "observedAt": "2026-12-04T02:44:07.962Z",
+          "hourlyThrough": "2026-12-04T02:00:00.000Z",
+          "hourlySourceFetchedAt": "2026-12-04T02:40:17.495Z",
+          "hourlyFeatures": {
+            "through": "2026-12-04T02:00:00.000Z",
+            "price": 52438.3,
+            "return1hPct": -0.6479690339009081,
+            "return6hPct": 2.2679491530051443,
+            "return24hPct": -11.795319483202038,
+            "realizedVolatility24hPct": 9.365313790775321,
+            "low24h": 50731.9,
+            "high24h": 59557.2,
+            "belowHigh24hPct": -11.953046818856484,
+            "vwap24h": 53717.27846390125,
+            "volume24hBTC": 21866.798210489997,
+            "volumeRatio": 5.259016530945161,
+            "continuousHours": 994
+          },
+          "indicators": {
+            "date": "2026-12-03",
+            "ahr999": 0.21298733870770267,
+            "rsi": 17.01553994498819,
+            "mvrv": 1.0106494025130808,
+            "nupl": 0.010537187759276367,
+            "puell": 0.6701808840370143,
+            "mayer": 0.7444333422511801,
+            "realizedPrice": 52426.4269865861
+          },
+          "technicalZones": {
+            "status": "agent-interpretation-not-order-book",
+            "currency": "USD",
+            "support": [
+              {
+                "low": 50700,
+                "high": 51100,
+                "basis": "已完成小时低点 50,731.90、51,083.90、51,149.30"
+              },
+              {
+                "low": 50000,
+                "high": 50000,
+                "basis": "整数观察位，尚无买盘确认"
+              }
+            ],
+            "resistance": [
+              {
+                "low": 53500,
+                "high": 54200,
+                "basis": "24 小时 VWAP 53,717.28 与反弹小时高点附近"
+              },
+              {
+                "low": 54700,
+                "high": 55000,
+                "basis": "反弹高点 54,729.60、54,741.60、55,000"
+              },
+              {
+                "low": 58500,
+                "high": 60400,
+                "basis": "此前日收盘整理区"
+              }
+            ]
+          },
+          "securityBreachConfirmed": false
+        },
+        "ageDays": 2.801201273148148,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 2,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 3,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 4,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 5,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          }
+        ]
+      },
+      {
+        "id": "fed-rates-2026-12-03",
+        "title": "议息在 12 月 9 日，25 基点是预期而非正式决定",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "eventDate": "2026-12-03",
+        "publishedAt": "2026-12-03T21:15:00Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "sourceName": "Federal Reserve · H.15 与会议日程",
+        "url": "https://www.federalreserve.gov/releases/h15/",
+        "additionalSources": [
+          {
+            "title": "12 月官方会议日程",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          },
+          {
+            "title": "10 月 28 日现行利率决议",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+          },
+          {
+            "title": "ABN AMRO 12 月 2 日会议前瞻（机构预测）",
+            "url": "https://assets.ctfassets.net/1u811bvgvthc/QxjZ2waJuxgLDlxZ7qt0x/8a2d2ff7e576f0851bb0b8c5aa3d4bf1/2026_12_02_FOMC_Preview_ENG.pdf"
+          }
+        ],
+        "fact": "12 月 8—9 日召开 FOMC，9 日纽约 14:00 发布决议、14:30 发布会；当前利率区间仍为 3.75%—4.00%。ABN AMRO 12 月 2 日预测本次加息 25 个基点至 4.00%—4.25%。12 月 3 日 H.15 发布的 12 月 2 日观测：两年国债 4.86%、十年国债 5.07%、十年实际收益率 2.91%。",
+        "inference": "较高名义和实际收益率仍约束风险资产；25 基点已是主要预期，边际冲击取决于实际结果和未来路径相对预期的差异。不能在已下跌价格上再机械扣除一次“加息跌幅”。",
+        "direction": -1,
+        "similarity": 0.35,
+        "confidence": 0.6,
+        "novelty": 0.2,
+        "rationale": "沿用上一期宏观评分，替换为最新已发布利率观测；不对尚未发生的 FOMC 结果提前打成已发生事件。相似度和新颖度保持低值，宏观渠道内部取平均避免重复计数。",
+        "observations": {
+          "ratesAsOf": "2026-12-02",
+          "ratesPublishedAt": "2026-12-03T21:15:00Z",
+          "unit": "percent",
+          "effectiveFederalFunds": 3.89,
+          "treasury2y": 4.86,
+          "treasury10y": 5.07,
+          "realTreasury10y": 2.91,
+          "currentTarget": [
+            3.75,
+            4
+          ],
+          "meetingDecisionAt": "2026-12-09T19:00:00Z",
+          "pressConferenceAt": "2026-12-09T19:30:00Z",
+          "expectedChangeBasisPoints": 25,
+          "expectationType": "institutional-forecast-not-FOMC-announcement",
+          "officialRealtimeProbability": null,
+          "expectedTargetIfImplemented": [
+            4,
+            4.25
+          ],
+          "stressTest": {
+            "label": "volatility-sensitivity-not-causal-rate-estimate",
+            "dailyLogReturnSigma": 0.027653477332530832,
+            "referenceAt": "2026-12-04T02:00:00.000Z",
+            "formula": "P * exp(+/- n * dailyLogReturnSigma)",
+            "values": [
+              {
+                "dailySigmaUnits": 1,
+                "referencePrice": 52438.3,
+                "down": 51008.06528355985,
+                "up": 53908.637616496046,
+                "downPct": -2.7274620200123834,
+                "upPct": 2.803938374234183
+              },
+              {
+                "dailySigmaUnits": 2,
+                "referencePrice": 52438.3,
+                "down": 49616.839675807634,
+                "up": 55420.20259365181,
+                "downPct": -5.380533549318667,
+                "upPct": 5.686497452533379
+              }
+            ],
+            "limitation": "无加息冲击回归或概率校准；不是 25 基点对应的价格效应，事件冲击可能超过两倍历史日波动。"
+          }
+        },
+        "ageDays": 3.0297656481481483,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 1,
+            "level": 1,
+            "label": "L1",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 1,
+                "direction": -1,
+                "standardizedMove": -0.2051524775186706,
+                "returnPct": -0.595552431638946,
+                "targetDate": "2026-01-30"
+              }
+            ],
+            "contribution": -0.0012964182706235849
+          },
+          {
+            "horizon": 2,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.3068319959223738,
+                "returnPct": -6.883559463905742,
+                "targetDate": "2026-01-31"
+              }
+            ],
+            "contribution": -0.0051856730824943395
+          },
+          {
+            "horizon": 3,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.4748412352874403,
+                "returnPct": -9.00296872174623,
+                "targetDate": "2026-02-01"
+              }
+            ],
+            "contribution": -0.0051856730824943395
+          },
+          {
+            "horizon": 4,
+            "count": 1,
+            "level": 3,
+            "label": "L3",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 3,
+                "direction": -1,
+                "standardizedMove": -1.5450542957389213,
+                "returnPct": -6.866739492980322,
+                "targetDate": "2026-02-02"
+              }
+            ],
+            "contribution": -0.003889254811870755
+          },
+          {
+            "horizon": 5,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.189135180754464,
+                "returnPct": -10.453844946329326,
+                "targetDate": "2026-02-03"
+              }
+            ],
+            "contribution": -0.0051856730824943395
+          }
+        ]
+      },
+      {
+        "id": "pce-2026-11-25",
+        "title": "正式 PCE 数据显示通胀仍高于目标",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "eventDate": "2026-11-25",
+        "publishedAt": "2026-11-25T13:30:00Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "sourceName": "BEA",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+        "fact": "11 月 25 日正式发布的 10 月 PCE 价格指数环比上涨 0.3%、同比上涨 3.8%；核心 PCE 环比上涨 0.3%、同比上涨 3.3%。",
+        "inference": "通胀仍高于 2% 目标，支持政策维持偏紧的判断；未取得一致预期，不标为超预期，也不把它当成今天新公布的数据。",
+        "direction": -1,
+        "similarity": 0.4,
+        "confidence": 0.5,
+        "novelty": 0.3,
+        "rationale": "以正式 PCE 替换已老化的 PPI 条目，保留同一通胀渠道的保守评分并按原始发布时间衰减，与利率条目组内取平均。",
+        "ageDays": 11.352682314814814,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 1,
+            "level": 1,
+            "label": "L1",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 1,
+                "direction": -1,
+                "standardizedMove": -0.2051524775186706,
+                "returnPct": -0.595552431638946,
+                "targetDate": "2026-01-30"
+              }
+            ],
+            "contribution": -0.000812317897172429
+          },
+          {
+            "horizon": 2,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.3068319959223738,
+                "returnPct": -6.883559463905742,
+                "targetDate": "2026-01-31"
+              }
+            ],
+            "contribution": -0.003249271588689716
+          },
+          {
+            "horizon": 3,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.4748412352874403,
+                "returnPct": -9.00296872174623,
+                "targetDate": "2026-02-01"
+              }
+            ],
+            "contribution": -0.003249271588689716
+          },
+          {
+            "horizon": 4,
+            "count": 1,
+            "level": 3,
+            "label": "L3",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 3,
+                "direction": -1,
+                "standardizedMove": -1.5450542957389213,
+                "returnPct": -6.866739492980322,
+                "targetDate": "2026-02-02"
+              }
+            ],
+            "contribution": -0.002436953691517287
+          },
+          {
+            "horizon": 5,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.189135180754464,
+                "returnPct": -10.453844946329326,
+                "targetDate": "2026-02-03"
+              }
+            ],
+            "contribution": -0.003249271588689716
+          }
+        ]
+      },
+      {
+        "id": "etf-2026-12-02",
+        "title": "ETF 单日回流，五个完整交易日仍净流出",
+        "category": "flows",
+        "kind": "fund-outflow",
+        "eventDate": "2026-12-02",
+        "publishedAt": "2026-12-04T02:44:07.962Z",
+        "verifiedAt": "2026-12-04T02:44:07.962Z",
+        "sourceName": "Farside Investors · 资金流汇总",
+        "url": "https://farside.co.uk/btc/",
+        "publicationTimeNote": "动态表未提供每行首次公开时刻；本轮核查时间作为系统可用时间，交易日期另存。缺报为未知，不计为零。",
+        "fact": "12 月 2 日美国现货 BTC ETF 净流入 1.902 亿美元，结束此前连续流出；最近五个完整交易日累计仍净流出 13.897 亿美元。12 月 3 日已报部分净流出 2.952 亿美元，尚缺 IBIT 与 BRRR，不计入完整汇总。",
+        "inference": "单日流入是改善信号，但尚不足以判定持续资金需求已经逆转。ETF 流出也可能含套利平仓，不能等同所有机构一致看空或认定资金流领先价格。",
+        "direction": -1,
+        "similarity": 0.75,
+        "confidence": 0.6,
+        "novelty": 0.4,
+        "rationale": "沿用先前资金流评分，按完整五日窗口负值保持谨慎，同时明确记录 12 月 2 日流入这一反证。历史参考为广义投资产品赎回，和美国现货 ETF 的口径不完全相同。",
+        "observations": {
+          "unit": "USD million",
+          "observedAt": "2026-12-04T02:44:07.962Z",
+          "originalPublishedAt": null,
+          "completeTotals": [
+            [
+              "2026-11-16",
+              7.9
+            ],
+            [
+              "2026-11-17",
+              -239.9
+            ],
+            [
+              "2026-11-18",
+              -306.5
+            ],
+            [
+              "2026-11-19",
+              -582.3
+            ],
+            [
+              "2026-11-20",
+              -669.2
+            ],
+            [
+              "2026-11-23",
+              -569.7
+            ],
+            [
+              "2026-11-24",
+              -231.4
+            ],
+            [
+              "2026-11-25",
+              -453
+            ],
+            [
+              "2026-11-27",
+              -389
+            ],
+            [
+              "2026-11-30",
+              -423.5
+            ],
+            [
+              "2026-12-01",
+              -314.4
+            ],
+            [
+              "2026-12-02",
+              190.2
+            ]
+          ],
+          "lastFiveCompleteSum": -1389.7,
+          "completeDay": "2026-12-02",
+          "completeDayFunds": {
+            "IBIT": 221.5,
+            "FBTC": -16.9,
+            "BITB": -6.5,
+            "ARKB": 0,
+            "BTCO": 0,
+            "EZBC": 0,
+            "BRRR": 0,
+            "HODL": 0,
+            "BTCW": 0,
+            "MSBT": 0,
+            "GBTC": 0,
+            "BTC": -7.9
+          },
+          "partialDay": "2026-12-03",
+          "partialReportedTotal": -295.2,
+          "partialReportedFunds": {
+            "FBTC": -203.6,
+            "BITB": -17.8,
+            "ARKB": -4.8,
+            "BTCO": 0,
+            "EZBC": -3,
+            "HODL": 0,
+            "BTCW": 0,
+            "MSBT": 4.5,
+            "GBTC": -59.4,
+            "BTC": -11.1
+          },
+          "missingFunds": [
+            "IBIT",
+            "BRRR"
+          ],
+          "partialUsedAsDailyTotal": false
+        },
+        "ageDays": 2.801201273148148,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 1,
+            "level": 3,
+            "label": "L3",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 3,
+                "direction": -1,
+                "standardizedMove": -1.7368173598555063,
+                "returnPct": -3.085384615272835,
+                "targetDate": "2026-06-01"
+              }
+            ],
+            "contribution": -0.017049783158753964
+          },
+          {
+            "horizon": 2,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.027661590010653,
+                "returnPct": -9.590910586478618,
+                "targetDate": "2026-06-02"
+              }
+            ],
+            "contribution": -0.022733044211671955
+          },
+          {
+            "horizon": 3,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.424632386936615,
+                "returnPct": -12.726951597085845,
+                "targetDate": "2026-06-03"
+              }
+            ],
+            "contribution": -0.022733044211671955
+          },
+          {
+            "horizon": 4,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.057661520325063,
+                "returnPct": -13.533111028542189,
+                "targetDate": "2026-06-04"
+              }
+            ],
+            "contribution": -0.022733044211671955
+          },
+          {
+            "horizon": 5,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.732537669269836,
+                "returnPct": -17.24460725009107,
+                "targetDate": "2026-06-05"
+              }
+            ],
+            "contribution": -0.022733044211671955
+          }
+        ]
+      }
+    ],
+    "parameters": {
+      "lookback": 60,
+      "trendShrinkage": 0.35,
+      "halfLifeDays": 7,
+      "sampleShrinkage": 5,
+      "maxEventSigma": 0.5,
+      "rangeSigma": 1,
+      "dailyVolatility": 0.03940318776503431,
+      "dailyTrend": -0.01170566692174044
+    },
+    "features": {
+      "return7dPct": -27.804539312507504,
+      "return28dPct": -43.43244813397394,
+      "annualVolatilityPct": 75.27968452424535
+    },
+    "horizons": [
+      {
+        "horizon": 1,
+        "targetDate": "2026-12-07",
+        "elapsedFromAnchor": 2,
+        "noEvents": 41844.25565338512,
+        "unchanged": 42835.4427263764,
+        "base": 41823.153788065334,
+        "weak": 39556.324067952926,
+        "strong": 44219.887312463434,
+        "trendLogReturn": -0.02341133384348088,
+        "eventLogAdjustment": -0.0005044225919766688,
+        "eventAdjustmentPct": -0.05042953922893556,
+        "eventScore": -0.01810415124265197,
+        "channelScores": {
+          "security": 0,
+          "macro": -0.001054368083898007,
+          "flows": -0.017049783158753964
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 2,
+        "targetDate": "2026-12-08",
+        "elapsedFromAnchor": 3,
+        "noEvents": 41357.29638597043,
+        "unchanged": 42835.4427263764,
+        "base": 41319.27906263172,
+        "weak": 38593.3844026083,
+        "strong": 44237.70676458867,
+        "trendLogReturn": -0.03511700076522132,
+        "eventLogAdjustment": -0.0009196637817169901,
+        "eventAdjustmentPct": -0.09192410205905999,
+        "eventScore": -0.026950516547263985,
+        "channelScores": {
+          "security": 0,
+          "macro": -0.004217472335592028,
+          "flows": -0.022733044211671955
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 3,
+        "targetDate": "2026-12-09",
+        "elapsedFromAnchor": 4,
+        "noEvents": 40876.004069118455,
+        "unchanged": 42835.4427263764,
+        "base": 40832.619398029965,
+        "weak": 37738.27688994297,
+        "strong": 44180.68190465525,
+        "trendLogReturn": -0.04682266768696176,
+        "eventLogAdjustment": -0.001061936263876507,
+        "eventAdjustmentPct": -0.10613726091016629,
+        "eventScore": -0.026950516547263985,
+        "channelScores": {
+          "security": 0,
+          "macro": -0.004217472335592028,
+          "flows": -0.022733044211671955
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 4,
+        "targetDate": "2026-12-10",
+        "elapsedFromAnchor": 5,
+        "noEvents": 40400.31275413321,
+        "unchanged": 42835.4427263764,
+        "base": 40354.24908127607,
+        "weak": 36950.84398505166,
+        "strong": 44071.129189159015,
+        "trendLogReturn": -0.058528334608702194,
+        "eventLogAdjustment": -0.00114083159653552,
+        "eventAdjustmentPct": -0.1140181095563908,
+        "eventScore": -0.025896148463365975,
+        "channelScores": {
+          "security": 0,
+          "macro": -0.003163104251694021,
+          "flows": -0.022733044211671955
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 5,
+        "targetDate": "2026-12-11",
+        "elapsedFromAnchor": 6,
+        "noEvents": 39930.15725979153,
+        "unchanged": 42835.4427263764,
+        "base": 39878.25781516223,
+        "weak": 36209.211732104704,
+        "strong": 43919.08495932647,
+        "trendLogReturn": -0.07023400153044264,
+        "eventLogAdjustment": -0.001300600992927497,
+        "eventAdjustmentPct": -0.1299755578011652,
+        "eventScore": -0.026950516547263985,
+        "channelScores": {
+          "security": 0,
+          "macro": -0.004217472335592028,
+          "flows": -0.022733044211671955
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      }
+    ]
+  }
+}

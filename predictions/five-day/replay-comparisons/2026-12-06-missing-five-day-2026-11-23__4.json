@@ -1,0 +1,10 @@
+{
+  "replayId": "2026-12-06-missing-five-day",
+  "forecastId": "2026-12-06-missing-five-day-2026-11-23",
+  "horizon": 4,
+  "targetDate": "2026-11-27",
+  "actualPrice": 59804.1151065809,
+  "actualObservedAt": "2026-11-28T21:48:06.986Z",
+  "actualSourceFetchedAt": "2026-11-28T21:48:06.976Z",
+  "status": "settled"
+}

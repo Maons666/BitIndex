@@ -1,0 +1,2035 @@
+{
+  "schema": 1,
+  "id": "2026-12-06-missing-five-day",
+  "kind": "missing-origin-replay",
+  "mode": "retrospective-missing-days",
+  "modelVersion": "event-scenarios-1to5-v1",
+  "reconstructedAt": "2026-12-07T01:30:29.736Z",
+  "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+  "sourceFetchedAt": "2026-12-07T01:21:33.388Z",
+  "inputFingerprint": "423e73b0ff3f2341d6051bd08e9c5c49d01a52bbc382fd3729f657d46d81d511",
+  "originStart": "2026-11-23",
+  "originEnd": "2026-12-03",
+  "targetStart": "2026-11-28",
+  "targetEnd": "2026-12-08",
+  "protocol": {
+    "horizons": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "cutoffTimeUTC": "16:00",
+    "priceLagDays": 2,
+    "parameterTuning": false,
+    "agentMaxAgeDays": 7,
+    "expiredAnalysis": "price-only-no-invented-agent",
+    "actualVintage": "first-recorded-actuals-in-separate-comparisons"
+  },
+  "limitations": [
+    "事后补算，不是真实签发，也不是盲测；与真实预测分开统计。",
+    "行情使用当前下载的历史版本，保守滞后2天，仍无法还原所有数据修订。",
+    "只沿用截止前实际已签发的agent判断；过期或缺失时没有事件调整。模型与案例本身仍有事后选择偏差。"
+  ],
+  "issues": [
+    {
+      "id": "2026-12-06-missing-five-day-2026-11-23",
+      "mode": "retrospective",
+      "asOf": "2026-11-23T16:00:00.000Z",
+      "anchor": {
+        "date": "2026-11-21",
+        "price": 60122.6111387551
+      },
+      "inputFingerprint": "14efb1f1d34b46543dda40a4127548ba1c3942bb39ab36b0dd719294464e1856",
+      "analysisFingerprint": "8e8600cc4c8e80a6dac3c7b0442cd518eace22d7515393e31b4ba425900a736a",
+      "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+      "agentSource": {
+        "id": "2026-11-22-event-scenarios-v1",
+        "issuedAt": "2026-11-22T16:20:48.130Z",
+        "analysisCutoffAt": "2026-11-22T16:20:48.130Z",
+        "status": "historical-frozen-analysis"
+      },
+      "updateMode": "historical-frozen-agent-analysis",
+      "events": [
+        {
+          "id": "fed-cook-2026-11-20",
+          "title": "Cook 讲话延续偏紧立场，名义收益率略降",
+          "category": "macro",
+          "kind": "monetary-tightening",
+          "eventDate": "2026-11-20",
+          "publishedAt": "2026-11-20T17:15:00Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "sourceName": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+          "additionalSources": [
+            {
+              "title": "Cook 官方讲话 PDF",
+              "url": "https://www.federalreserve.gov/newsevents/speech/files/cook20261120a.pdf"
+            },
+            {
+              "title": "此前 FOMC 会议纪要",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+            },
+            {
+              "title": "H.15 利率数据",
+              "url": "https://www.federalreserve.gov/releases/h15/"
+            },
+            {
+              "title": "此前初领失业金发布",
+              "url": "https://www.dol.gov/ui/data.pdf"
+            },
+            {
+              "title": "BEA PCE 正式数据与发布日程",
+              "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+            }
+          ],
+          "verificationMethod": "核对官方讲话、发布时刻及 H.15 数据；旧纪要和初领失业金只作背景，原始日期保留。",
+          "fact": "Cook 在 11 月 20 日讲话中认为金融条件过于宽松，解释其在 10 月支持加息 25 个基点的立场，并强调延迟必要政策调整的代价。这是个人观点，当前目标利率仍为 3.75%—4.00%。H.15 于 11 月 20 日发布的最新观测截至 19 日：两年国债 4.76%、十年国债 5.04%、十年实际收益率 2.88%；较前日分别变化 −4、−3、0 个基点。",
+          "inference": "进一步紧缩的风险仍约束风险偏好；名义收益率回落提供部分缓冲，但实际长端利率没有同步下降，不能判断已经转向宽松。",
+          "direction": -1,
+          "similarity": 0.35,
+          "confidence": 0.6,
+          "novelty": 0.2,
+          "rationale": "以新增个人讲话替换宏观政策条目，不同时叠加旧纪要分数。保留上一期方向、相似度、置信度、新颖度；按讲话真实公开时间衰减，并与 PPI 在同一宏观渠道取平均。",
+          "observations": {
+            "ratesSource": "https://www.federalreserve.gov/releases/h15/",
+            "ratesPublishedAt": "2026-11-20T21:15:00Z",
+            "ratesAsOf": "2026-11-19",
+            "unit": "percent",
+            "effectiveFederalFunds": 3.88,
+            "treasury2y": 4.76,
+            "treasury10y": 5.04,
+            "realTreasury10y": 2.88,
+            "comparisonDate": "2026-11-18",
+            "changesBasisPoints": {
+              "treasury2y": -4,
+              "treasury10y": -3,
+              "realTreasury10y": 0
+            },
+            "joblessClaims": {
+              "source": "https://www.dol.gov/ui/data.pdf",
+              "publishedAt": "2026-11-19T13:30:00Z",
+              "verifiedAt": "2026-11-22T16:20:48.130Z",
+              "seasonallyAdjusted": true,
+              "initialWeekEnding": "2026-11-14",
+              "initial": 203000,
+              "initialPriorRevised": 202000,
+              "initialChange": 1000,
+              "initialFourWeekAverage": 197750,
+              "continuedWeekEnding": "2026-11-07",
+              "continued": 1763000,
+              "continuedChange": 70000,
+              "scoring": "context-only-no-separate-weight"
+            },
+            "policyStatementType": "individual-governor-speech-not-FOMC-decision",
+            "speechPceFiguresStatus": "estimates-not-an-official-BEA-release"
+          },
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 2.9479166666666665,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 1,
+              "level": 1,
+              "label": "L1",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 1,
+                  "direction": -1,
+                  "standardizedMove": -0.2051524775186706,
+                  "returnPct": -0.595552431638946,
+                  "targetDate": "2026-01-30"
+                }
+              ],
+              "contribution": -0.0013069681370405655
+            },
+            {
+              "horizon": 2,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.3068319959223738,
+                  "returnPct": -6.883559463905742,
+                  "targetDate": "2026-01-31"
+                }
+              ],
+              "contribution": -0.005227872548162262
+            },
+            {
+              "horizon": 3,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.4748412352874403,
+                  "returnPct": -9.00296872174623,
+                  "targetDate": "2026-02-01"
+                }
+              ],
+              "contribution": -0.005227872548162262
+            },
+            {
+              "horizon": 4,
+              "count": 1,
+              "level": 3,
+              "label": "L3",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 3,
+                  "direction": -1,
+                  "standardizedMove": -1.5450542957389213,
+                  "returnPct": -6.866739492980322,
+                  "targetDate": "2026-02-02"
+                }
+              ],
+              "contribution": -0.003920904411121697
+            },
+            {
+              "horizon": 5,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.189135180754464,
+                  "returnPct": -10.453844946329326,
+                  "targetDate": "2026-02-03"
+                }
+              ],
+              "contribution": -0.005227872548162262
+            }
+          ]
+        },
+        {
+          "id": "ppi-2026-11-13",
+          "title": "沿用 11 月 13 日 PPI：通胀压力仍在",
+          "category": "macro",
+          "kind": "monetary-tightening",
+          "eventDate": "2026-11-13",
+          "publishedAt": "2026-11-13T13:30:00Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "sourceName": "BLS",
+          "url": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+          "fact": "11 月 13 日发布的 10 月最终需求 PPI 环比上涨 0.3%，同比上涨 6.5%；剔除食品、能源和贸易服务后环比上涨 0.5%、同比上涨 4.9%。本轮没有更新的 PPI 发布。",
+          "inference": "总体环比回落与基础价格压力并存，可能限制宽松预期；没有一致预期来源，不能称超预期或低于预期。",
+          "direction": -1,
+          "similarity": 0.4,
+          "confidence": 0.5,
+          "novelty": 0.3,
+          "rationale": "保留上一期原始发布时间与评分参数，继续按时间衰减，不将旧通胀消息重新标为今日数据；与 Fed 纪要同属宏观渠道，组内取平均。",
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 10.104166666666666,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 1,
+              "level": 1,
+              "label": "L1",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 1,
+                  "direction": -1,
+                  "standardizedMove": -0.2051524775186706,
+                  "returnPct": -0.595552431638946,
+                  "targetDate": "2026-01-30"
+                }
+              ],
+              "contribution": -0.0009192159355658752
+            },
+            {
+              "horizon": 2,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.3068319959223738,
+                  "returnPct": -6.883559463905742,
+                  "targetDate": "2026-01-31"
+                }
+              ],
+              "contribution": -0.003676863742263501
+            },
+            {
+              "horizon": 3,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.4748412352874403,
+                  "returnPct": -9.00296872174623,
+                  "targetDate": "2026-02-01"
+                }
+              ],
+              "contribution": -0.003676863742263501
+            },
+            {
+              "horizon": 4,
+              "count": 1,
+              "level": 3,
+              "label": "L3",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 3,
+                  "direction": -1,
+                  "standardizedMove": -1.5450542957389213,
+                  "returnPct": -6.866739492980322,
+                  "targetDate": "2026-02-02"
+                }
+              ],
+              "contribution": -0.0027576478066976256
+            },
+            {
+              "horizon": 5,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.189135180754464,
+                  "returnPct": -10.453844946329326,
+                  "targetDate": "2026-02-03"
+                }
+              ],
+              "contribution": -0.003676863742263501
+            }
+          ]
+        },
+        {
+          "id": "etf-2026-11-19",
+          "title": "ETF 19 日完整净流出 5.823 亿美元",
+          "category": "flows",
+          "kind": "fund-outflow",
+          "eventDate": "2026-11-19",
+          "publishedAt": "2026-11-22T16:20:48.130Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "publicationTimeNote": "动态表没有逐行首次发布时间；用本次实际核查时刻作为新获得完整数据的可用时间，交易日另存。20 日缺 IBIT，周末不补零。",
+          "sourceName": "Farside Investors · 数据汇总",
+          "url": "https://farside.co.uk/btc/",
+          "fact": "11 月 19 日美国现货 BTC ETF 完整日报净流出 5.823 亿美元，含 IBIT 净流出 5.411 亿美元。最近五个完整交易日合计净流出 13.062 亿美元，11 月 2—19 日累计净流出 34.678 亿美元。20 日已报部分净流出 1.245 亿美元，尚缺 IBIT。",
+          "inference": "新增完整数据继续显示需求压力，单日价格反弹不代表资金趋势逆转；不能用 20 日部分结果判断全市场流出已显著缓和。",
+          "direction": -1,
+          "similarity": 0.75,
+          "confidence": 0.6,
+          "novelty": 0.4,
+          "rationale": "沿用上一期评分参数，只补入 19 日完整结果。仍参考 6 月资金赎回案例，保留美国现货 ETF 与更广投资产品统计口径不同的限制。",
+          "observations": {
+            "unit": "USD million",
+            "originalPublishedAt": null,
+            "observedAt": "2026-11-22T16:20:48.130Z",
+            "windowStart": "2026-10-26",
+            "windowEnd": "2026-11-22",
+            "completeTotals": [
+              [
+                "2026-10-26",
+                110.3
+              ],
+              [
+                "2026-10-27",
+                176
+              ],
+              [
+                "2026-10-28",
+                137.3
+              ],
+              [
+                "2026-10-29",
+                17.2
+              ],
+              [
+                "2026-10-30",
+                -643.2
+              ],
+              [
+                "2026-11-02",
+                -398.6
+              ],
+              [
+                "2026-11-03",
+                -115.6
+              ],
+              [
+                "2026-11-04",
+                74.6
+              ],
+              [
+                "2026-11-05",
+                -430.2
+              ],
+              [
+                "2026-11-06",
+                -411.9
+              ],
+              [
+                "2026-11-09",
+                -201
+              ],
+              [
+                "2026-11-10",
+                -95
+              ],
+              [
+                "2026-11-11",
+                -299.8
+              ],
+              [
+                "2026-11-12",
+                -284.1
+              ],
+              [
+                "2026-11-13",
+                -185.4
+              ],
+              [
+                "2026-11-16",
+                7.9
+              ],
+              [
+                "2026-11-17",
+                -239.9
+              ],
+              [
+                "2026-11-18",
+                -306.5
+              ],
+              [
+                "2026-11-19",
+                -582.3
+              ]
+            ],
+            "completeSum": -3670.2,
+            "novemberCompleteSum": -3467.8,
+            "lastFiveCompleteSum": -1306.2,
+            "newCompleteSincePriorIssue": -582.3,
+            "completeDay": "2026-11-19",
+            "completeDayFunds": {
+              "IBIT": -541.1,
+              "FBTC": -45.9,
+              "BITB": 0,
+              "ARKB": -31.3,
+              "BTCO": 0,
+              "EZBC": 0,
+              "BRRR": 0,
+              "HODL": 0,
+              "BTCW": 0.3,
+              "MSBT": 49.6,
+              "GBTC": -13.9,
+              "BTC": 0
+            },
+            "partialDay": "2026-11-20",
+            "partialReportedTotal": -124.5,
+            "partialReportedFunds": {
+              "FBTC": -72.4,
+              "BITB": -7,
+              "ARKB": 0,
+              "BTCO": 0,
+              "EZBC": -1.7,
+              "BRRR": 0,
+              "HODL": 0,
+              "BTCW": 0,
+              "MSBT": 2.3,
+              "GBTC": -32.8,
+              "BTC": -12.9
+            },
+            "missingFunds": [
+              "IBIT"
+            ],
+            "partialUsedAsDailyTotal": false
+          },
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 0.985554050925926,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 1,
+              "level": 3,
+              "label": "L3",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 3,
+                  "direction": -1,
+                  "standardizedMove": -1.7368173598555063,
+                  "returnPct": -3.085384615272835,
+                  "targetDate": "2026-06-01"
+                }
+              ],
+              "contribution": -0.020407954189652043
+            },
+            {
+              "horizon": 2,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.027661590010653,
+                  "returnPct": -9.590910586478618,
+                  "targetDate": "2026-06-02"
+                }
+              ],
+              "contribution": -0.027210605586202724
+            },
+            {
+              "horizon": 3,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.424632386936615,
+                  "returnPct": -12.726951597085845,
+                  "targetDate": "2026-06-03"
+                }
+              ],
+              "contribution": -0.027210605586202724
+            },
+            {
+              "horizon": 4,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.057661520325063,
+                  "returnPct": -13.533111028542189,
+                  "targetDate": "2026-06-04"
+                }
+              ],
+              "contribution": -0.027210605586202724
+            },
+            {
+              "horizon": 5,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.732537669269836,
+                  "returnPct": -17.24460725009107,
+                  "targetDate": "2026-06-05"
+                }
+              ],
+              "contribution": -0.027210605586202724
+            }
+          ]
+        },
+        {
+          "id": "binance-coverage-update",
+          "title": "沿用储备证明生成确认，全面提款恢复待核实",
+          "category": "security",
+          "kind": "security-breach",
+          "eventDate": "2026-11-19",
+          "publishedAt": "2026-11-20T04:42:44.618Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "publicationTimeNote": "原公告新增 Updated on 2026-11-19 08:20，未标时区；用本次真实核查时间作为新增确认的可用时间。生成发生日期为 11 月 14 日，但不把本次得知的信息倒写到该日。",
+          "sourceName": "Binance 官方公告",
+          "url": "https://www.binance.com/en/support/announcement/detail/0729ad59cde74700b4eaa96c33441e71",
+          "additionalSources": [
+            {
+              "title": "11 月 14 日分批恢复提款公告",
+              "url": "https://www.binance.com/en/support/announcement/detail/432646a7f7c34c2a85b69db99af32c16"
+            },
+            {
+              "title": "官方储备证明页",
+              "url": "https://www.binance.com/en/proof-of-reserves"
+            }
+          ],
+          "fact": "官方原公告仍为 11 月 19 日更新，称 ZK 证明已于 11 月 14 日生成，对应 11 月 12 日 00:00 UTC、198 个代币快照。本轮未核实到更新的全面提款恢复公告；87 个网络恢复仍来自 11 月 14 日披露。本次未独立执行证明验证。",
+          "inference": "已公开的修复信息提供部分缓冲，但没有新增全面恢复确认；不把未核实写成未完成，也不把官方说明当成独立偿付审计。",
+          "direction": 1,
+          "similarity": 0,
+          "confidence": 0.4,
+          "novelty": 0.4,
+          "rationale": "保留原事件可用时间和主观参数，继续随时间衰减，没有同类可比案例时量化修正仍为零。",
+          "observations": {
+            "officialUpdatedAtLocal": "2026-11-19 08:20",
+            "officialTimezone": null,
+            "observedAt": "2026-11-20T04:42:44.618Z",
+            "proofGeneratedDateClaimed": "2026-11-14",
+            "snapshotAt": "2026-11-12T00:00:00Z",
+            "tokenCount": 198,
+            "independentlyVerified": false,
+            "withdrawalsDisclosureDate": "2026-11-14",
+            "networksReportedRestored": 87,
+            "fullWithdrawalRestorationVerified": false,
+            "lastCheckedAt": "2026-11-22T16:20:48.130Z"
+          },
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 3.470316921296296,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 2,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 3,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 4,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 5,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "horizon": 1,
+          "targetDate": "2026-11-24",
+          "elapsedFromAnchor": 3,
+          "noEvents": 59524.627739326446,
+          "unchanged": 60122.6111387551,
+          "base": 59496.8075168999,
+          "weak": 56967.35776364422,
+          "strong": 62138.569238016025,
+          "trendLogReturn": -0.009995857557515858,
+          "eventLogAdjustment": -0.0004674825651918437,
+          "eventAdjustmentPct": -0.046737331224278034,
+          "eventScore": -0.021521046225955263,
+          "channelScores": {
+            "macro": -0.0011130920363032204,
+            "flows": -0.020407954189652043,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 2,
+          "targetDate": "2026-11-25",
+          "elapsedFromAnchor": 4,
+          "noEvents": 59326.624557761825,
+          "unchanged": 60122.6111387551,
+          "base": 59279.526792341574,
+          "weak": 56379.123018933824,
+          "strong": 62329.14079816058,
+          "trendLogReturn": -0.013327810076687811,
+          "eventLogAdjustment": -0.00079418760932116,
+          "eventAdjustmentPct": -0.07938723258120728,
+          "eventScore": -0.031662973731415606,
+          "channelScores": {
+            "macro": -0.004452368145212882,
+            "flows": -0.027210605586202724,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 3,
+          "targetDate": "2026-11-26",
+          "elapsedFromAnchor": 5,
+          "noEvents": 59129.280015510005,
+          "unchanged": 60122.6111387551,
+          "base": 59076.80073074998,
+          "weak": 55854.60940945417,
+          "strong": 62484.87674483673,
+          "trendLogReturn": -0.016659762595859766,
+          "eventLogAdjustment": -0.0008879287406650797,
+          "eventAdjustmentPct": -0.08875346485913704,
+          "eventScore": -0.031662973731415606,
+          "channelScores": {
+            "macro": -0.004452368145212882,
+            "flows": -0.027210605586202724,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 4,
+          "targetDate": "2026-11-27",
+          "elapsedFromAnchor": 6,
+          "noEvents": 58932.59192166811,
+          "unchanged": 60122.6111387551,
+          "base": 58877.31061015209,
+          "weak": 55368.807202383105,
+          "strong": 62608.13407111154,
+          "trendLogReturn": -0.019991715115031717,
+          "eventLogAdjustment": -0.0009384833428329084,
+          "eventAdjustmentPct": -0.09380431050698412,
+          "eventScore": -0.030549881695112385,
+          "channelScores": {
+            "macro": -0.003339276108909661,
+            "flows": -0.027210605586202724,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 5,
+          "targetDate": "2026-11-28",
+          "elapsedFromAnchor": 7,
+          "noEvents": 58736.55809262106,
+          "unchanged": 60122.6111387551,
+          "base": 58674.88119680279,
+          "weak": 54907.47908210745,
+          "strong": 62700.77849159164,
+          "trendLogReturn": -0.023323667634203668,
+          "eventLogAdjustment": -0.0010506114542963559,
+          "eventAdjustmentPct": -0.10500597553063651,
+          "eventScore": -0.031662973731415606,
+          "channelScores": {
+            "macro": -0.004452368145212882,
+            "flows": -0.027210605586202724,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-missing-five-day-2026-11-29",
+      "mode": "retrospective",
+      "asOf": "2026-11-29T16:00:00.000Z",
+      "anchor": {
+        "date": "2026-11-27",
+        "price": 59804.1151065809
+      },
+      "inputFingerprint": "ed87cf71426cc55ee4b7c1f9a687a88e403b004fa0646c84a265628a3d85bcf9",
+      "analysisFingerprint": "73b1bae1d8e19444d59d3e40f6e5e0edd441e340c10593378ed0be946f29c5dc",
+      "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+      "agentSource": {
+        "id": "2026-11-22-event-scenarios-v1",
+        "issuedAt": "2026-11-22T16:20:48.130Z",
+        "analysisCutoffAt": "2026-11-22T16:20:48.130Z",
+        "status": "historical-frozen-analysis"
+      },
+      "updateMode": "historical-frozen-agent-analysis",
+      "events": [
+        {
+          "id": "fed-cook-2026-11-20",
+          "title": "Cook 讲话延续偏紧立场，名义收益率略降",
+          "category": "macro",
+          "kind": "monetary-tightening",
+          "eventDate": "2026-11-20",
+          "publishedAt": "2026-11-20T17:15:00Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "sourceName": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+          "additionalSources": [
+            {
+              "title": "Cook 官方讲话 PDF",
+              "url": "https://www.federalreserve.gov/newsevents/speech/files/cook20261120a.pdf"
+            },
+            {
+              "title": "此前 FOMC 会议纪要",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+            },
+            {
+              "title": "H.15 利率数据",
+              "url": "https://www.federalreserve.gov/releases/h15/"
+            },
+            {
+              "title": "此前初领失业金发布",
+              "url": "https://www.dol.gov/ui/data.pdf"
+            },
+            {
+              "title": "BEA PCE 正式数据与发布日程",
+              "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+            }
+          ],
+          "verificationMethod": "核对官方讲话、发布时刻及 H.15 数据；旧纪要和初领失业金只作背景，原始日期保留。",
+          "fact": "Cook 在 11 月 20 日讲话中认为金融条件过于宽松，解释其在 10 月支持加息 25 个基点的立场，并强调延迟必要政策调整的代价。这是个人观点，当前目标利率仍为 3.75%—4.00%。H.15 于 11 月 20 日发布的最新观测截至 19 日：两年国债 4.76%、十年国债 5.04%、十年实际收益率 2.88%；较前日分别变化 −4、−3、0 个基点。",
+          "inference": "进一步紧缩的风险仍约束风险偏好；名义收益率回落提供部分缓冲，但实际长端利率没有同步下降，不能判断已经转向宽松。",
+          "direction": -1,
+          "similarity": 0.35,
+          "confidence": 0.6,
+          "novelty": 0.2,
+          "rationale": "以新增个人讲话替换宏观政策条目，不同时叠加旧纪要分数。保留上一期方向、相似度、置信度、新颖度；按讲话真实公开时间衰减，并与 PPI 在同一宏观渠道取平均。",
+          "observations": {
+            "ratesSource": "https://www.federalreserve.gov/releases/h15/",
+            "ratesPublishedAt": "2026-11-20T21:15:00Z",
+            "ratesAsOf": "2026-11-19",
+            "unit": "percent",
+            "effectiveFederalFunds": 3.88,
+            "treasury2y": 4.76,
+            "treasury10y": 5.04,
+            "realTreasury10y": 2.88,
+            "comparisonDate": "2026-11-18",
+            "changesBasisPoints": {
+              "treasury2y": -4,
+              "treasury10y": -3,
+              "realTreasury10y": 0
+            },
+            "joblessClaims": {
+              "source": "https://www.dol.gov/ui/data.pdf",
+              "publishedAt": "2026-11-19T13:30:00Z",
+              "verifiedAt": "2026-11-22T16:20:48.130Z",
+              "seasonallyAdjusted": true,
+              "initialWeekEnding": "2026-11-14",
+              "initial": 203000,
+              "initialPriorRevised": 202000,
+              "initialChange": 1000,
+              "initialFourWeekAverage": 197750,
+              "continuedWeekEnding": "2026-11-07",
+              "continued": 1763000,
+              "continuedChange": 70000,
+              "scoring": "context-only-no-separate-weight"
+            },
+            "policyStatementType": "individual-governor-speech-not-FOMC-decision",
+            "speechPceFiguresStatus": "estimates-not-an-official-BEA-release"
+          },
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 8.947916666666666,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 1,
+              "level": 1,
+              "label": "L1",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 1,
+                  "direction": -1,
+                  "standardizedMove": -0.2051524775186706,
+                  "returnPct": -0.595552431638946,
+                  "targetDate": "2026-01-30"
+                }
+              ],
+              "contribution": -0.0007215049074061433
+            },
+            {
+              "horizon": 2,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.3068319959223738,
+                  "returnPct": -6.883559463905742,
+                  "targetDate": "2026-01-31"
+                }
+              ],
+              "contribution": -0.002886019629624573
+            },
+            {
+              "horizon": 3,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.4748412352874403,
+                  "returnPct": -9.00296872174623,
+                  "targetDate": "2026-02-01"
+                }
+              ],
+              "contribution": -0.002886019629624573
+            },
+            {
+              "horizon": 4,
+              "count": 1,
+              "level": 3,
+              "label": "L3",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 3,
+                  "direction": -1,
+                  "standardizedMove": -1.5450542957389213,
+                  "returnPct": -6.866739492980322,
+                  "targetDate": "2026-02-02"
+                }
+              ],
+              "contribution": -0.0021645147222184302
+            },
+            {
+              "horizon": 5,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.189135180754464,
+                  "returnPct": -10.453844946329326,
+                  "targetDate": "2026-02-03"
+                }
+              ],
+              "contribution": -0.002886019629624573
+            }
+          ]
+        },
+        {
+          "id": "ppi-2026-11-13",
+          "title": "沿用 11 月 13 日 PPI：通胀压力仍在",
+          "category": "macro",
+          "kind": "monetary-tightening",
+          "eventDate": "2026-11-13",
+          "publishedAt": "2026-11-13T13:30:00Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "sourceName": "BLS",
+          "url": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+          "fact": "11 月 13 日发布的 10 月最终需求 PPI 环比上涨 0.3%，同比上涨 6.5%；剔除食品、能源和贸易服务后环比上涨 0.5%、同比上涨 4.9%。本轮没有更新的 PPI 发布。",
+          "inference": "总体环比回落与基础价格压力并存，可能限制宽松预期；没有一致预期来源，不能称超预期或低于预期。",
+          "direction": -1,
+          "similarity": 0.4,
+          "confidence": 0.5,
+          "novelty": 0.3,
+          "rationale": "保留上一期原始发布时间与评分参数，继续按时间衰减，不将旧通胀消息重新标为今日数据；与 Fed 纪要同属宏观渠道，组内取平均。",
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 16.104166666666668,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 1,
+              "level": 1,
+              "label": "L1",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 1,
+                  "direction": -1,
+                  "standardizedMove": -0.2051524775186706,
+                  "returnPct": -0.595552431638946,
+                  "targetDate": "2026-01-30"
+                }
+              ],
+              "contribution": -0.0005074483376300727
+            },
+            {
+              "horizon": 2,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.3068319959223738,
+                  "returnPct": -6.883559463905742,
+                  "targetDate": "2026-01-31"
+                }
+              ],
+              "contribution": -0.002029793350520291
+            },
+            {
+              "horizon": 3,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.4748412352874403,
+                  "returnPct": -9.00296872174623,
+                  "targetDate": "2026-02-01"
+                }
+              ],
+              "contribution": -0.002029793350520291
+            },
+            {
+              "horizon": 4,
+              "count": 1,
+              "level": 3,
+              "label": "L3",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 3,
+                  "direction": -1,
+                  "standardizedMove": -1.5450542957389213,
+                  "returnPct": -6.866739492980322,
+                  "targetDate": "2026-02-02"
+                }
+              ],
+              "contribution": -0.001522345012890218
+            },
+            {
+              "horizon": 5,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-01-fed-repricing",
+                  "title": "偏鹰预期重估与资金撤离",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -2.189135180754464,
+                  "returnPct": -10.453844946329326,
+                  "targetDate": "2026-02-03"
+                }
+              ],
+              "contribution": -0.002029793350520291
+            }
+          ]
+        },
+        {
+          "id": "etf-2026-11-19",
+          "title": "ETF 19 日完整净流出 5.823 亿美元",
+          "category": "flows",
+          "kind": "fund-outflow",
+          "eventDate": "2026-11-19",
+          "publishedAt": "2026-11-22T16:20:48.130Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "publicationTimeNote": "动态表没有逐行首次发布时间；用本次实际核查时刻作为新获得完整数据的可用时间，交易日另存。20 日缺 IBIT，周末不补零。",
+          "sourceName": "Farside Investors · 数据汇总",
+          "url": "https://farside.co.uk/btc/",
+          "fact": "11 月 19 日美国现货 BTC ETF 完整日报净流出 5.823 亿美元，含 IBIT 净流出 5.411 亿美元。最近五个完整交易日合计净流出 13.062 亿美元，11 月 2—19 日累计净流出 34.678 亿美元。20 日已报部分净流出 1.245 亿美元，尚缺 IBIT。",
+          "inference": "新增完整数据继续显示需求压力，单日价格反弹不代表资金趋势逆转；不能用 20 日部分结果判断全市场流出已显著缓和。",
+          "direction": -1,
+          "similarity": 0.75,
+          "confidence": 0.6,
+          "novelty": 0.4,
+          "rationale": "沿用上一期评分参数，只补入 19 日完整结果。仍参考 6 月资金赎回案例，保留美国现货 ETF 与更广投资产品统计口径不同的限制。",
+          "observations": {
+            "unit": "USD million",
+            "originalPublishedAt": null,
+            "observedAt": "2026-11-22T16:20:48.130Z",
+            "windowStart": "2026-10-26",
+            "windowEnd": "2026-11-22",
+            "completeTotals": [
+              [
+                "2026-10-26",
+                110.3
+              ],
+              [
+                "2026-10-27",
+                176
+              ],
+              [
+                "2026-10-28",
+                137.3
+              ],
+              [
+                "2026-10-29",
+                17.2
+              ],
+              [
+                "2026-10-30",
+                -643.2
+              ],
+              [
+                "2026-11-02",
+                -398.6
+              ],
+              [
+                "2026-11-03",
+                -115.6
+              ],
+              [
+                "2026-11-04",
+                74.6
+              ],
+              [
+                "2026-11-05",
+                -430.2
+              ],
+              [
+                "2026-11-06",
+                -411.9
+              ],
+              [
+                "2026-11-09",
+                -201
+              ],
+              [
+                "2026-11-10",
+                -95
+              ],
+              [
+                "2026-11-11",
+                -299.8
+              ],
+              [
+                "2026-11-12",
+                -284.1
+              ],
+              [
+                "2026-11-13",
+                -185.4
+              ],
+              [
+                "2026-11-16",
+                7.9
+              ],
+              [
+                "2026-11-17",
+                -239.9
+              ],
+              [
+                "2026-11-18",
+                -306.5
+              ],
+              [
+                "2026-11-19",
+                -582.3
+              ]
+            ],
+            "completeSum": -3670.2,
+            "novemberCompleteSum": -3467.8,
+            "lastFiveCompleteSum": -1306.2,
+            "newCompleteSincePriorIssue": -582.3,
+            "completeDay": "2026-11-19",
+            "completeDayFunds": {
+              "IBIT": -541.1,
+              "FBTC": -45.9,
+              "BITB": 0,
+              "ARKB": -31.3,
+              "BTCO": 0,
+              "EZBC": 0,
+              "BRRR": 0,
+              "HODL": 0,
+              "BTCW": 0.3,
+              "MSBT": 49.6,
+              "GBTC": -13.9,
+              "BTC": 0
+            },
+            "partialDay": "2026-11-20",
+            "partialReportedTotal": -124.5,
+            "partialReportedFunds": {
+              "FBTC": -72.4,
+              "BITB": -7,
+              "ARKB": 0,
+              "BTCO": 0,
+              "EZBC": -1.7,
+              "BRRR": 0,
+              "HODL": 0,
+              "BTCW": 0,
+              "MSBT": 2.3,
+              "GBTC": -32.8,
+              "BTC": -12.9
+            },
+            "missingFunds": [
+              "IBIT"
+            ],
+            "partialUsedAsDailyTotal": false
+          },
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 6.985554050925926,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 1,
+              "level": 3,
+              "label": "L3",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 3,
+                  "direction": -1,
+                  "standardizedMove": -1.7368173598555063,
+                  "returnPct": -3.085384615272835,
+                  "targetDate": "2026-06-01"
+                }
+              ],
+              "contribution": -0.011266104108165182
+            },
+            {
+              "horizon": 2,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.027661590010653,
+                  "returnPct": -9.590910586478618,
+                  "targetDate": "2026-06-02"
+                }
+              ],
+              "contribution": -0.015021472144220244
+            },
+            {
+              "horizon": 3,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.424632386936615,
+                  "returnPct": -12.726951597085845,
+                  "targetDate": "2026-06-03"
+                }
+              ],
+              "contribution": -0.015021472144220244
+            },
+            {
+              "horizon": 4,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.057661520325063,
+                  "returnPct": -13.533111028542189,
+                  "targetDate": "2026-06-04"
+                }
+              ],
+              "contribution": -0.015021472144220244
+            },
+            {
+              "horizon": 5,
+              "count": 1,
+              "level": 4,
+              "label": "L4",
+              "historicalDirection": -1,
+              "reliability": 0.16666666666666666,
+              "matches": [
+                {
+                  "id": "2026-06-redemptions",
+                  "title": "连续赎回与企业买盘预期变化",
+                  "level": 4,
+                  "direction": -1,
+                  "standardizedMove": -4.732537669269836,
+                  "returnPct": -17.24460725009107,
+                  "targetDate": "2026-06-05"
+                }
+              ],
+              "contribution": -0.015021472144220244
+            }
+          ]
+        },
+        {
+          "id": "binance-coverage-update",
+          "title": "沿用储备证明生成确认，全面提款恢复待核实",
+          "category": "security",
+          "kind": "security-breach",
+          "eventDate": "2026-11-19",
+          "publishedAt": "2026-11-20T04:42:44.618Z",
+          "verifiedAt": "2026-11-22T16:20:48.130Z",
+          "publicationTimeNote": "原公告新增 Updated on 2026-11-19 08:20，未标时区；用本次真实核查时间作为新增确认的可用时间。生成发生日期为 11 月 14 日，但不把本次得知的信息倒写到该日。",
+          "sourceName": "Binance 官方公告",
+          "url": "https://www.binance.com/en/support/announcement/detail/0729ad59cde74700b4eaa96c33441e71",
+          "additionalSources": [
+            {
+              "title": "11 月 14 日分批恢复提款公告",
+              "url": "https://www.binance.com/en/support/announcement/detail/432646a7f7c34c2a85b69db99af32c16"
+            },
+            {
+              "title": "官方储备证明页",
+              "url": "https://www.binance.com/en/proof-of-reserves"
+            }
+          ],
+          "fact": "官方原公告仍为 11 月 19 日更新，称 ZK 证明已于 11 月 14 日生成，对应 11 月 12 日 00:00 UTC、198 个代币快照。本轮未核实到更新的全面提款恢复公告；87 个网络恢复仍来自 11 月 14 日披露。本次未独立执行证明验证。",
+          "inference": "已公开的修复信息提供部分缓冲，但没有新增全面恢复确认；不把未核实写成未完成，也不把官方说明当成独立偿付审计。",
+          "direction": 1,
+          "similarity": 0,
+          "confidence": 0.4,
+          "novelty": 0.4,
+          "rationale": "保留原事件可用时间和主观参数，继续随时间衰减，没有同类可比案例时量化修正仍为零。",
+          "observations": {
+            "officialUpdatedAtLocal": "2026-11-19 08:20",
+            "officialTimezone": null,
+            "observedAt": "2026-11-20T04:42:44.618Z",
+            "proofGeneratedDateClaimed": "2026-11-14",
+            "snapshotAt": "2026-11-12T00:00:00Z",
+            "tokenCount": 198,
+            "independentlyVerified": false,
+            "withdrawalsDisclosureDate": "2026-11-14",
+            "networksReportedRestored": 87,
+            "fullWithdrawalRestorationVerified": false,
+            "lastCheckedAt": "2026-11-22T16:20:48.130Z"
+          },
+          "availableAt": "2026-11-22T16:20:48.130Z",
+          "ageDays": 9.470316921296297,
+          "classifications": [
+            {
+              "horizon": 1,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 2,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 3,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 4,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            },
+            {
+              "horizon": 5,
+              "count": 0,
+              "level": null,
+              "label": "待积累",
+              "historicalDirection": null,
+              "reliability": 0,
+              "matches": [],
+              "contribution": 0
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "horizon": 1,
+          "targetDate": "2026-11-30",
+          "elapsedFromAnchor": 3,
+          "noEvents": 59591.56275476223,
+          "unchanged": 59804.1151065809,
+          "base": 59576.20910506033,
+          "weak": 57047.12942033894,
+          "strong": 62217.410891571286,
+          "trendLogReturn": -0.003560473547607252,
+          "eventLogAdjustment": -0.00025768124296081065,
+          "eventAdjustmentPct": -0.025764804600081348,
+          "eventScore": -0.01188058073068329,
+          "channelScores": {
+            "macro": -0.000614476622518108,
+            "flows": -0.011266104108165182,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 2,
+          "targetDate": "2026-12-01",
+          "elapsedFromAnchor": 4,
+          "noEvents": 59520.879979467914,
+          "unchanged": 59804.1151065809,
+          "base": 59494.829556280805,
+          "weak": 56588.18194193301,
+          "strong": 62550.77690184567,
+          "trendLogReturn": -0.004747298063476336,
+          "eventLogAdjustment": -0.00043776445487323976,
+          "eventAdjustmentPct": -0.04376686499947269,
+          "eventScore": -0.017479378634292678,
+          "channelScores": {
+            "macro": -0.002457906490072432,
+            "flows": -0.015021472144220244,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 3,
+          "targetDate": "2026-12-02",
+          "elapsedFromAnchor": 5,
+          "noEvents": 59450.28104246365,
+          "unchanged": 59804.1151065809,
+          "base": 59421.19108149245,
+          "weak": 56184.97849492073,
+          "strong": 62843.807083817584,
+          "trendLogReturn": -0.00593412257934542,
+          "eventLogAdjustment": -0.0004894355396148516,
+          "eventAdjustmentPct": -0.0489315785579203,
+          "eventScore": -0.017479378634292678,
+          "channelScores": {
+            "macro": -0.002457906490072432,
+            "flows": -0.015021472144220244,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 4,
+          "targetDate": "2026-12-03",
+          "elapsedFromAnchor": 6,
+          "noEvents": 59379.765844307134,
+          "unchanged": 59804.1151065809,
+          "base": 59349.05653053525,
+          "weak": 55817.62479934858,
+          "strong": 63103.91249585696,
+          "trendLogReturn": -0.007120947095214504,
+          "eventLogAdjustment": -0.0005173017611468769,
+          "eventAdjustmentPct": -0.05171679836596388,
+          "eventScore": -0.01686490201177457,
+          "channelScores": {
+            "macro": -0.0018434298675543241,
+            "flows": -0.015021472144220244,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 5,
+          "targetDate": "2026-12-04",
+          "elapsedFromAnchor": 7,
+          "noEvents": 59309.334285674,
+          "unchanged": 59804.1151065809,
+          "base": 59274.99772250844,
+          "weak": 55474.627184753066,
+          "strong": 63335.71820684639,
+          "trendLogReturn": -0.008307771611083588,
+          "eventLogAdjustment": -0.0005791079402091751,
+          "eventAdjustmentPct": -0.05789402895701734,
+          "eventScore": -0.017479378634292678,
+          "channelScores": {
+            "macro": -0.002457906490072432,
+            "flows": -0.015021472144220244,
+            "security": 0
+          },
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-missing-five-day-2026-11-30",
+      "mode": "retrospective",
+      "asOf": "2026-11-30T16:00:00.000Z",
+      "anchor": {
+        "date": "2026-11-28",
+        "price": 59332.5983634833
+      },
+      "inputFingerprint": "35861c3330bcc5cd58ce5a1042912c3791f144b65e9de747fb64703c53dc15dd",
+      "analysisFingerprint": "5f81d32a60c7b3d90071f0f9560c4daed1d92bfaa033ca87868df01078abe54b",
+      "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+      "agentSource": {
+        "id": "2026-11-22-event-scenarios-v1",
+        "issuedAt": "2026-11-22T16:20:48.130Z",
+        "analysisCutoffAt": "2026-11-22T16:20:48.130Z",
+        "status": "expired-price-only"
+      },
+      "updateMode": "price-only-no-current-agent",
+      "events": [],
+      "targets": [
+        {
+          "horizon": 1,
+          "targetDate": "2026-12-01",
+          "elapsedFromAnchor": 3,
+          "noEvents": 58979.05144583013,
+          "unchanged": 59332.5983634833,
+          "base": 58979.05144583013,
+          "weak": 56487.55051240444,
+          "strong": 61580.4452113038,
+          "trendLogReturn": -0.005976553798209751,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 2,
+          "targetDate": "2026-12-02",
+          "elapsedFromAnchor": 4,
+          "noEvents": 58861.67124818489,
+          "unchanged": 59332.5983634833,
+          "base": 58861.67124818489,
+          "weak": 55999.95525580741,
+          "strong": 61869.626972069644,
+          "trendLogReturn": -0.007968738397613001,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 3,
+          "targetDate": "2026-12-03",
+          "elapsedFromAnchor": 5,
+          "noEvents": 58744.524660787036,
+          "unchanged": 59332.5983634833,
+          "base": 58744.524660787036,
+          "weak": 55560.69252896319,
+          "strong": 62110.8020894968,
+          "trendLogReturn": -0.009960922997016251,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 4,
+          "targetDate": "2026-12-04",
+          "elapsedFromAnchor": 6,
+          "noEvents": 58627.611218705104,
+          "unchanged": 59332.5983634833,
+          "base": 58627.611218705104,
+          "weak": 55155.99305066383,
+          "strong": 62317.7393262484,
+          "trendLogReturn": -0.011953107596419502,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 5,
+          "targetDate": "2026-12-05",
+          "elapsedFromAnchor": 7,
+          "noEvents": 58510.93045793294,
+          "unchanged": 59332.5983634833,
+          "base": 58510.93045793294,
+          "weak": 54777.66069350614,
+          "strong": 62498.634291970084,
+          "trendLogReturn": -0.013945292195822752,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-missing-five-day-2026-12-01",
+      "mode": "retrospective",
+      "asOf": "2026-12-01T16:00:00.000Z",
+      "anchor": {
+        "date": "2026-11-29",
+        "price": 59675.0793783752
+      },
+      "inputFingerprint": "c526c8e1a248a8b277c9e2c5568bd2e616a57fc42843b4f3b146c294d6b07254",
+      "analysisFingerprint": "6fc8b7ad631fbb862f969d46668fe506042b4f58b703d0511b3268a2ee11088e",
+      "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+      "agentSource": {
+        "id": "2026-11-22-event-scenarios-v1",
+        "issuedAt": "2026-11-22T16:20:48.130Z",
+        "analysisCutoffAt": "2026-11-22T16:20:48.130Z",
+        "status": "expired-price-only"
+      },
+      "updateMode": "price-only-no-current-agent",
+      "events": [],
+      "targets": [
+        {
+          "horizon": 1,
+          "targetDate": "2026-12-02",
+          "elapsedFromAnchor": 3,
+          "noEvents": 59269.00943190472,
+          "unchanged": 59675.0793783752,
+          "base": 59269.00943190472,
+          "weak": 56774.51332501743,
+          "strong": 61873.10596445579,
+          "trendLogReturn": -0.0068279395493855075,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 2,
+          "targetDate": "2026-12-03",
+          "elapsedFromAnchor": 4,
+          "noEvents": 59134.26775355724,
+          "unchanged": 59675.0793783752,
+          "base": 59134.26775355724,
+          "weak": 56269.888977231574,
+          "strong": 62144.4556992876,
+          "trendLogReturn": -0.009103919399180677,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 3,
+          "targetDate": "2026-12-04",
+          "elapsedFromAnchor": 5,
+          "noEvents": 58999.83239583259,
+          "unchanged": 59675.0793783752,
+          "base": 58999.83239583259,
+          "weak": 55813.90725612225,
+          "strong": 62367.61398485513,
+          "trendLogReturn": -0.011379899248975846,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 4,
+          "targetDate": "2026-12-05",
+          "elapsedFromAnchor": 6,
+          "noEvents": 58865.702662343996,
+          "unchanged": 59675.0793783752,
+          "base": 58865.702662343996,
+          "weak": 55392.753836265685,
+          "strong": 62556.39429254811,
+          "trendLogReturn": -0.013655879098771015,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 5,
+          "targetDate": "2026-12-06",
+          "elapsedFromAnchor": 7,
+          "noEvents": 58731.87785828783,
+          "unchanged": 59675.0793783752,
+          "base": 58731.87785828783,
+          "weak": 54998.20313294376,
+          "strong": 62719.021354620214,
+          "trendLogReturn": -0.015931858948566184,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-missing-five-day-2026-12-02",
+      "mode": "retrospective",
+      "asOf": "2026-12-02T16:00:00.000Z",
+      "anchor": {
+        "date": "2026-11-30",
+        "price": 59584.4169920164
+      },
+      "inputFingerprint": "92987aa21b419186ad22f5c656951629d6725e5a3c6624bf6504d5a6466bbeda",
+      "analysisFingerprint": "8e34c69db558aa146dcef7f8b09a2949436530b02075b8ce42de1ba4f788f77c",
+      "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+      "agentSource": {
+        "id": "2026-11-22-event-scenarios-v1",
+        "issuedAt": "2026-11-22T16:20:48.130Z",
+        "analysisCutoffAt": "2026-11-22T16:20:48.130Z",
+        "status": "expired-price-only"
+      },
+      "updateMode": "price-only-no-current-agent",
+      "events": [],
+      "targets": [
+        {
+          "horizon": 1,
+          "targetDate": "2026-12-03",
+          "elapsedFromAnchor": 3,
+          "noEvents": 59180.52966433405,
+          "unchanged": 59584.4169920164,
+          "base": 59180.52966433405,
+          "weak": 56691.87544207647,
+          "strong": 61778.43057828536,
+          "trendLogReturn": -0.006801483030868258,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 2,
+          "targetDate": "2026-12-04",
+          "elapsedFromAnchor": 4,
+          "noEvents": 59046.509854559816,
+          "unchanged": 59584.4169920164,
+          "base": 59046.509854559816,
+          "weak": 56188.80586245928,
+          "strong": 62049.55368759694,
+          "trendLogReturn": -0.009068644041157677,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 3,
+          "targetDate": "2026-12-05",
+          "elapsedFromAnchor": 5,
+          "noEvents": 58912.79354510087,
+          "unchanged": 59584.4169920164,
+          "base": 58912.79354510087,
+          "weak": 55734.25649886552,
+          "strong": 62272.603266149716,
+          "trendLogReturn": -0.011335805051447096,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 4,
+          "targetDate": "2026-12-06",
+          "elapsedFromAnchor": 6,
+          "noEvents": 58779.380048652536,
+          "unchanged": 59584.4169920164,
+          "base": 58779.380048652536,
+          "weak": 55314.446540626945,
+          "strong": 62461.35928281081,
+          "trendLogReturn": -0.013602966061736516,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 5,
+          "targetDate": "2026-12-07",
+          "elapsedFromAnchor": 7,
+          "noEvents": 58646.26867946661,
+          "unchanged": 59584.4169920164,
+          "base": 58646.26867946661,
+          "weak": 54921.170439458525,
+          "strong": 62624.02644560419,
+          "trendLogReturn": -0.015870127072025935,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-missing-five-day-2026-12-03",
+      "mode": "retrospective",
+      "asOf": "2026-12-03T16:00:00.000Z",
+      "anchor": {
+        "date": "2026-12-01",
+        "price": 59596.6386637873
+      },
+      "inputFingerprint": "73e0501337a847e0018b3cfd29e27948a5b2f2ddd82a7450f77ae586e2d463f8",
+      "analysisFingerprint": "c56a53c63a1b162eb813e0081d08b01f6bccb6a5807944eb4785a7d20c469c18",
+      "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+      "agentSource": {
+        "id": "2026-11-22-event-scenarios-v1",
+        "issuedAt": "2026-11-22T16:20:48.130Z",
+        "analysisCutoffAt": "2026-11-22T16:20:48.130Z",
+        "status": "expired-price-only"
+      },
+      "updateMode": "price-only-no-current-agent",
+      "events": [],
+      "targets": [
+        {
+          "horizon": 1,
+          "targetDate": "2026-12-04",
+          "elapsedFromAnchor": 3,
+          "noEvents": 59287.147214528624,
+          "unchanged": 59596.6386637873,
+          "base": 59287.147214528624,
+          "weak": 56822.760771069996,
+          "strong": 61858.41337414837,
+          "trendLogReturn": -0.005206633455346747,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 2,
+          "targetDate": "2026-12-05",
+          "elapsedFromAnchor": 4,
+          "noEvents": 59184.340971351754,
+          "unchanged": 59596.6386637873,
+          "base": 59184.340971351754,
+          "weak": 56352.889566480255,
+          "strong": 62158.05867560602,
+          "trendLogReturn": -0.006942177940462329,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 3,
+          "targetDate": "2026-12-06",
+          "elapsedFromAnchor": 5,
+          "noEvents": 59081.7129982407,
+          "unchanged": 59596.6386637873,
+          "base": 59081.7129982407,
+          "weak": 55930.59443201327,
+          "strong": 62410.36495776136,
+          "trendLogReturn": -0.00867772242557791,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 4,
+          "targetDate": "2026-12-07",
+          "elapsedFromAnchor": 6,
+          "noEvents": 58979.26298606816,
+          "unchanged": 59596.6386637873,
+          "base": 58979.26298606816,
+          "weak": 55542.28673588077,
+          "strong": 62628.92053619059,
+          "trendLogReturn": -0.010413266910693494,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        },
+        {
+          "horizon": 5,
+          "targetDate": "2026-12-08",
+          "elapsedFromAnchor": 7,
+          "noEvents": 58876.99062624289,
+          "unchanged": 59596.6386637873,
+          "base": 58876.99062624289,
+          "weak": 55179.880158757085,
+          "strong": 62821.81141440115,
+          "trendLogReturn": -0.012148811395809075,
+          "eventLogAdjustment": 0,
+          "eventAdjustmentPct": 0,
+          "eventScore": 0,
+          "channelScores": {},
+          "rangeKind": "scenario-envelope-not-confidence-interval",
+          "actualPrice": null,
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}

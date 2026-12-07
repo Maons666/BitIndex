@@ -3,9 +3,20 @@ import { join,resolve,dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { writeOnce } from './tracking.mjs';
 import { buildFiveDayReplay, makeDailyFiveDayPacket, verifyDailyFiveDayPacket, agentMaxAgeDays } from './five-day-model.mjs';
+import { buildMissingFiveDayReplay } from './five-day-gap-replay.mjs';
 export const fiveDayRoot=resolve(dirname(fileURLToPath(import.meta.url)),'../event-predictions/five-day');
 const json=async p=>JSON.parse(await readFile(p,'utf8'));
 const files=async p=>{try{return (await readdir(p)).filter(f=>f.endsWith('.json')).sort();}catch(e){if(e.code==='ENOENT')return [];throw e;}};
+async function readFrozenReplays(archiveRoot) {
+  const replays=[];
+  for(const file of (await files(join(archiveRoot,'replays'))).filter(f=>f.endsWith('.input.json'))){
+    const input=await json(join(archiveRoot,'replays',file)),saved=await json(join(archiveRoot,'replays',file.replace('.input.json','.report.json')));
+    const rebuild=input.kind==='missing-origin-replay'?buildMissingFiveDayReplay:buildFiveDayReplay;
+    if(JSON.stringify(saved)!==JSON.stringify(rebuild(input)))throw new Error('五日回放不能复算');
+    replays.push(saved);
+  }
+  return replays.sort((a,b)=>b.reconstructedAt.localeCompare(a.reconstructedAt));
+}
 export async function readFiveDayPackets(trackingRoot,{archiveRoot=fiveDayRoot}={}) {
   const all=new Map();
   for(const folder of [join(archiveRoot,'forecasts'),join(trackingRoot,'five-day','forecasts')]) for(const file of await files(folder)) {
@@ -32,16 +43,22 @@ export async function updateFiveDayComparisons(trackingRoot,{archiveRoot=fiveDay
     const c={forecastId:p.id,horizon:h.horizon,targetDate:h.targetDate,actualPrice:a.price,actualObservedAt:a.observedAt,actualSourceFetchedAt:a.sourceFetchedAt,status:'settled'};
     await writeOnce(join(trackingRoot,'five-day','comparisons',`${p.id}__${h.horizon}.json`),JSON.stringify(c,null,2)+'\n');
   }
+  for(const r of await readFrozenReplays(archiveRoot)) if(r.kind==='missing-origin-replay') for(const issue of r.issues) for(const h of issue.targets) {
+    const a=actuals.get(h.targetDate);if(!a||!Number.isFinite(a.price)||a.price<=0)continue;
+    const c={replayId:r.id,forecastId:issue.id,horizon:h.horizon,targetDate:h.targetDate,actualPrice:a.price,actualObservedAt:a.observedAt,actualSourceFetchedAt:a.sourceFetchedAt,status:'settled'};
+    await writeOnce(join(trackingRoot,'five-day','replay-comparisons',`${issue.id}__${h.horizon}.json`),JSON.stringify(c,null,2)+'\n');
+  }
 }
 export async function readFiveDayData(trackingRoot,{archiveRoot=fiveDayRoot}={}) {
-  const replays=[];for(const file of (await files(join(archiveRoot,'replays'))).filter(f=>f.endsWith('.input.json'))){
-    const input=await json(join(archiveRoot,'replays',file)),saved=await json(join(archiveRoot,'replays',file.replace('.input.json','.report.json')));
-    if(JSON.stringify(saved)!==JSON.stringify(buildFiveDayReplay(input)))throw new Error('五日回放不能复算');replays.push(saved);
+  const replays=await readFrozenReplays(archiveRoot), replayComparisons=[];
+  for(const file of await files(join(trackingRoot,'five-day','replay-comparisons')))replayComparisons.push(await json(join(trackingRoot,'five-day','replay-comparisons',file)));
+  for(const r of replays) if(r.kind==='missing-origin-replay') for(const issue of r.issues) for(const h of issue.targets) {
+    const c=replayComparisons.find(c=>c.replayId===r.id&&c.forecastId===issue.id&&c.horizon===h.horizon&&c.targetDate===h.targetDate);
+    if(c)Object.assign(h,c);
   }
-  replays.sort((a,b)=>b.reconstructedAt.localeCompare(a.reconstructedAt));
   const packets=await readFiveDayPackets(trackingRoot,{archiveRoot}), comparisons=[];
   for(const f of await files(join(trackingRoot,'five-day','comparisons')))comparisons.push(await json(join(trackingRoot,'five-day','comparisons',f)));
   const issues=packets.map(p=>({id:p.id,mode:'live',asOf:p.issuedAt,anchor:p.forecast.anchor,agentSource:p.agentSource,modelVersion:p.forecast.modelVersion,source:p.inputs.source,sourceFetchedAt:p.inputs.fetchedAt,events:p.forecast.events,
     targets:p.forecast.horizons.map(h=>({...h,...(comparisons.find(c=>c.forecastId===p.id&&c.horizon===h.horizon&&c.targetDate===h.targetDate)||{actualPrice:null,status:'pending'})}))}));
-  return {schema:1,policy:{daily:true,agentMaxAgeDays,agentRefresh:'manual-free',noBackfill:true},replays,issues};
+  return {schema:1,policy:{daily:true,agentMaxAgeDays,agentRefresh:'manual-free',noBackfill:true,retrospectiveBackfill:true},replays,issues};
 }

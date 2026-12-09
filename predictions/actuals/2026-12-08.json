@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "price": 47362.3272697195,
+  "observedAt": "2026-12-09T00:50:45.242Z",
+  "sourceFetchedAt": "2026-12-09T00:50:45.232Z",
+  "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics"
+}

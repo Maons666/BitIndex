@@ -89,11 +89,13 @@ export async function recordRun(root, info, now = new Date()) {
   await jsonOnce(join(root, 'runs', day(now), finishedAt.replace(/[:.]/g, '-') + '_' + randomUUID() + '.json'), run);
   return run;
 }
-export async function shouldRunScheduled(root, now = new Date()) {
+export async function shouldRunScheduled(root, now = new Date(), { cloud = false } = {}) {
   const clock = newYorkClock(now);
-  if (clock.hour < 9) return false;
+  // Local polling starts at 09:00 NY. A queued Actions run can arrive the next
+  // morning, so on the server deduplicate by completed UTC candle instead.
+  if (!cloud && clock.hour < 9) return false;
   const runs = await records(join(root, 'runs'));
-  return !runs.some(r => r.scope === 'daily' && r.mode === TRACKING_MODE && r.status === 'success' && r.localDate === clock.date && r.dataThrough >= day(now.getTime() - DAY));
+  return !runs.some(r => r.scope === 'daily' && r.mode === TRACKING_MODE && r.status === 'success' && (cloud || r.localDate === clock.date) && r.dataThrough >= day(now.getTime() - DAY));
 }
 // Production tracking deliberately has no model builder or forecast-writing path.
 export async function updateComparisons(root, snapshot, { now = new Date(), trigger = 'manual' } = {}) {

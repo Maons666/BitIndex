@@ -90,6 +90,16 @@ test('纽约夏令时与每日去重；旧预测任务成功不抑制新的对�
   assert.equal(await shouldRunScheduled(root, new Date('2026-10-18T14:00:00Z')), false);
   assert.equal(await shouldRunScheduled(root, new Date('2026-10-19T13:00:00Z')), true);
 });
+test('云端任务延迟至纽约凌晨仍能补日线，同一根 UTC 日线只获取一次', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'bitindex-cloud-'));
+  const early = new Date('2026-12-15T05:10:00Z'), cloud = { cloud: true };
+  await recordRun(root, { scope:'daily', mode:'comparison-only', status:'success', dataThrough:'2026-12-13' }, new Date('2026-12-14T15:00:00Z'));
+  assert.equal(await shouldRunScheduled(root, early), false);
+  assert.equal(await shouldRunScheduled(root, early, cloud), true);
+  await updateComparisons(root, input([raw('2026-12-14', 45000)], early.toISOString()), { now:early });
+  assert.equal(await shouldRunScheduled(root, new Date('2026-12-15T14:23:00Z'), cloud), false);
+  assert.equal(await shouldRunScheduled(root, new Date('2026-12-16T00:30:00Z'), cloud), true);
+});
 test('独占写入不会留下半文件或覆盖先写内容', async () => {
   const root = await mkdtemp(join(tmpdir(), 'bitindex-once-')), path = join(root, 'record.json');
   const results = await Promise.all([writeOnce(path, 'first'), writeOnce(path, 'second')]);

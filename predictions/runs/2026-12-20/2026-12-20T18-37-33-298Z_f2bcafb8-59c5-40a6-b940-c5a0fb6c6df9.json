@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scope": "daily",
+  "mode": "comparison-only",
+  "archived": false,
+  "trigger": "scheduled",
+  "sourceFetchedAt": "2026-12-20T18:37:33.289Z",
+  "status": "success",
+  "dataThrough": "2026-12-19",
+  "observedPrice": 47070.0743444652,
+  "observationPath": "observations/2026-12-20/2026-12-20T18-37-33-298Z_435f580e-8a36-45ea-8d85-935a9fb348a1.json",
+  "newActuals": 1,
+  "newComparisons": 0,
+  "total": 14,
+  "settled": 14,
+  "error": null,
+  "finishedAt": "2026-12-20T18:37:33.298Z",
+  "localDate": "2026-12-20"
+}

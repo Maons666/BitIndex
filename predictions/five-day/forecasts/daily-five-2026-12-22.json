@@ -1,0 +1,2520 @@
+{
+  "schema": 1,
+  "id": "daily-five-2026-12-22",
+  "mode": "live",
+  "issuedAt": "2026-12-22T20:28:00.244Z",
+  "agentSource": {
+    "id": "2026-12-15-event-scenarios-v1",
+    "issuedAt": "2026-12-16T00:30:55.116Z",
+    "analysisCutoffAt": "2026-12-16T00:30:55.116Z",
+    "summary": "BTC 12 月 15 日收于 44,323 美元，单日下跌 2.89%。先看 43,600—44,000 能否守住，下一道支撑在 42,500—42,900。相似行情推算未来七天的最低收盘价中位数为 43,136 美元。重点观察 12 月 17—22 日能否出现更高的低点，目前尚未确认反转。"
+  },
+  "updateMode": "daily-market-with-frozen-agent-analysis",
+  "analysis": {
+    "id": "daily-five-2026-12-22",
+    "cutoffAt": "2026-12-22T20:28:00.244Z",
+    "author": "Codex agent · 纽约 12 月 15 日市场复核",
+    "summary": "每日行情更新，沿用最近一次已核查 agent 判断",
+    "coverageGaps": [
+      "纽约 12 月 15 日晚签发时已是 UTC 12 月 16 日。日线截至 15 日，Kraken 小时线截至 16 日 00:00 UTC。正式目标自签发日计时，低点试算从最后一根日线起算。12 月 10—15 日缺失的五日预测单列为事后回放。",
+      "12 月 15 日 AHR999 为 0.153，RSI 为 27.95，Mayer 倍数为 0.639。当天 MVRV、NUPL、Puell 和挖矿成本所需的链上数据不全。超卖可以持续。",
+      "低点试算仅看每日收盘。以 7 日和 28 日收益、28 日波动及相对 60 日高点的回撤匹配近十年 20 段下跌行情，样本至少相隔 14 天，排除了当前 60 天的重叠结果。样本低点日期的中间一半落在第 2 到第 7 天，中位数为第 4 天。第 7 天仍在下跌的行情也会入选。",
+      "从 2023 年 1 月 1 日起每隔 14 天取样，限过去 28 天下跌且已有后续 7 天收盘的起点。46 次滚动回放中，最低收盘价估算平均绝对百分比误差为 5.12%，沿用起点价格为 5.54%。仅 23 次落在估算四分位区间内。历史回放有选样偏差。",
+      "下一次议息在两期正式目标之后。利率试算以会前价格为条件，未剔除同期经济数据、美元及仓位影响，也没有按意外程度分组。历史四分位数和模型情景均非保证区间。",
+      "截至本期，真实 7 天预测已结算 7 期，平均绝对百分比误差 7.39%，纯价格模型为 7.40%。30 天仅结算 2 期，误差为 44.50%。事件调整的优势尚未得到证实。"
+    ],
+    "events": [
+      {
+        "id": "fed-rate-path-2026-12-15",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "title": "若 1 月 27 日再加息 25 个基点",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-15T23:59:00Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "sourceName": "PricedNews · Polymarket 定价",
+        "url": "https://pricednews.com/odds/fed-rate-decision",
+        "additionalSources": [
+          {
+            "title": "美联储 12 月决议",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          },
+          {
+            "title": "下次会议日程",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+          },
+          {
+            "title": "历次利率调整",
+            "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+          },
+          {
+            "title": "Kraken 小时行情",
+            "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+          },
+          {
+            "title": "Coin Metrics 日收盘",
+            "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2026-12-08&end_time=2026-12-15"
+          }
+        ],
+        "fact": "美联储 12 月 9 日已加息至 4.00%—4.25%。纽约 15 日 18:59，预测市场对 1 月再加 25 基点的定价为 78.5%。过去 16 次同幅加息，从公告前一天到后一天的 BTC 收盘回报中位数为 +0.25%，中间一半为 −1.87% 至 +1.59%。",
+        "inference": "若 1 月 26 日收盘仍在 44,323 美元，按历史反应折算，28 日收盘中值约 44,436，参考区间 43,493—45,028。若重演上次决议后 24 小时的 6.87% 跌幅，以同一价格为起点约为 41,280。两种时间窗口不同。",
+        "direction": -1,
+        "similarity": 0.55,
+        "confidence": 0.55,
+        "novelty": 0.2,
+        "rationale": "加息预期已较高，近期只给紧缩路径小幅负向调整。公告前一小时收盘 50,894.70，后一小时收盘 49,911.80，24 小时后 47,399.80。期间还公布了 CPI，无法把跌幅全部归因于加息。",
+        "observations": {
+          "decisionTime": "2026-12-09T19:00:00Z",
+          "targetPct": [
+            4,
+            4.25
+          ],
+          "nextDecision": "2027-01-27",
+          "hikeBps": 25,
+          "marketPricePct": 78.5,
+          "priceAsOf": "2026-12-15T23:59:00Z",
+          "kraken": {
+            "pre": 50894.7,
+            "after1h": 49911.8,
+            "after24h": 47399.8
+          },
+          "hikeWindows": {
+            "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+            "asOf": "2026-12-15",
+            "referencePrice": 44323.1705477499,
+            "window": "UTC close D-1 to D+1, where D is announcement day",
+            "samples": [
+              {
+                "decision": "2015-12-16",
+                "before": "2015-12-15",
+                "after": "2015-12-17",
+                "from": 464.617871712449,
+                "to": 456.240134611338,
+                "returnPct": -1.8031456840506443
+              },
+              {
+                "decision": "2016-12-14",
+                "before": "2016-12-13",
+                "after": "2016-12-15",
+                "from": 778.930694564582,
+                "to": 776.176781998831,
+                "returnPct": -0.3535503973547405
+              },
+              {
+                "decision": "2017-03-15",
+                "before": "2017-03-14",
+                "after": "2017-03-16",
+                "from": 1246.53656487434,
+                "to": 1178.02075037989,
+                "returnPct": -5.496494561421628
+              },
+              {
+                "decision": "2017-06-14",
+                "before": "2017-06-13",
+                "after": "2017-06-15",
+                "from": 2707.13782402104,
+                "to": 2409.886764173,
+                "returnPct": -10.980270646380285
+              },
+              {
+                "decision": "2017-12-13",
+                "before": "2017-12-12",
+                "after": "2017-12-14",
+                "from": 17433.9307381648,
+                "to": 16602.8928033314,
+                "returnPct": -4.766784652953593
+              },
+              {
+                "decision": "2018-03-21",
+                "before": "2018-03-20",
+                "after": "2018-03-22",
+                "from": 8895.54717913501,
+                "to": 8710.66493512566,
+                "returnPct": -2.078368427329591
+              },
+              {
+                "decision": "2018-06-13",
+                "before": "2018-06-12",
+                "after": "2018-06-14",
+                "from": 6526.69968001169,
+                "to": 6629.77012419638,
+                "returnPct": 1.5792123008255832
+              },
+              {
+                "decision": "2018-09-26",
+                "before": "2018-09-25",
+                "after": "2018-09-27",
+                "from": 6416.44402162478,
+                "to": 6677.90048860316,
+                "returnPct": 4.074787625314191
+              },
+              {
+                "decision": "2018-12-19",
+                "before": "2018-12-18",
+                "after": "2018-12-20",
+                "from": 3659.52737931035,
+                "to": 4067.73770777323,
+                "returnPct": 11.154728087860576
+              },
+              {
+                "decision": "2022-03-16",
+                "before": "2022-03-15",
+                "after": "2022-03-17",
+                "from": 39356.8139000584,
+                "to": 40966.4169324956,
+                "returnPct": 4.0897696559599295
+              },
+              {
+                "decision": "2023-02-01",
+                "before": "2023-01-31",
+                "after": "2023-02-02",
+                "from": 23130.0519132087,
+                "to": 23505.6048430742,
+                "returnPct": 1.623657963564873
+              },
+              {
+                "decision": "2023-03-22",
+                "before": "2023-03-21",
+                "after": "2023-03-23",
+                "from": 28172.7950558153,
+                "to": 28387.8897495617,
+                "returnPct": 0.7634836845980653
+              },
+              {
+                "decision": "2023-05-03",
+                "before": "2023-05-02",
+                "after": "2023-05-04",
+                "from": 28690.5809959088,
+                "to": 28855.8574465225,
+                "returnPct": 0.5760651923963023
+              },
+              {
+                "decision": "2023-07-26",
+                "before": "2023-07-25",
+                "after": "2023-07-27",
+                "from": 29221.2548533022,
+                "to": 29201.6865175336,
+                "returnPct": -0.06696610349843368
+              },
+              {
+                "decision": "2026-09-16",
+                "before": "2026-09-15",
+                "after": "2026-09-17",
+                "from": 75650.4287918118,
+                "to": 76386.9018813968,
+                "returnPct": 0.9735213684138433
+              },
+              {
+                "decision": "2026-12-09",
+                "before": "2026-12-08",
+                "after": "2026-12-10",
+                "from": 47362.3272697195,
+                "to": 47010.3560088428,
+                "returnPct": -0.7431460427869019
+              }
+            ],
+            "returnQuartilesPct": [
+              -1.8719513698703811,
+              0.2545495444489343,
+              1.5903237165104056
+            ],
+            "priceQuartiles": [
+              43493.462349511305,
+              44435.99497646453,
+              45028.052440880114
+            ]
+          }
+        }
+      },
+      {
+        "id": "liquidity-2026-12-15",
+        "category": "leverage",
+        "kind": "order-book-liquidity",
+        "title": "12 月 19 日前后观察短线低点",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-16T00:30:55.116Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "publicationTimeNote": "研究按日期发布，合并小时行情后以本次核查作为可用时间。",
+        "sourceName": "Glassnode · The Price of Money",
+        "url": "https://research.glassnode.com/the-week-onchain-week-50-2026/",
+        "additionalSources": [
+          {
+            "title": "Kraken 小时行情",
+            "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+          },
+          {
+            "title": "Coin Metrics 日收盘",
+            "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2026-12-08&end_time=2026-12-15"
+          }
+        ],
+        "fact": "Kraken 近 24 小时低点为 43,637。12 月 4 日和 6 日均在 42,500 附近止跌，5 日最低 40,703。Glassnode 报告显示 Binance 和 Coinbase 在 38,000—41,000 之间合计挂买单逾 2.5 亿美元，按 BTC 计的未平仓量仍高。",
+        "inference": "20 段相似行情折算到 12 月 16—22 日，最低日收盘的中间一半为 41,450—45,237，低点日期中位数为 19 日。买单可能撤掉，短期低点也可能出现在持续下跌途中。",
+        "direction": 0,
+        "similarity": 0,
+        "confidence": 0.5,
+        "novelty": 0.4,
+        "rationale": "挂单与杠杆给出相反压力，缺少匹配案例。本项只用于观察支撑和风险，未改动原模型目标价。",
+        "observations": {
+          "sourceFetchedAt": "2026-12-16T00:23:28.446Z",
+          "krakenLows": [
+            [
+              "2026-12-04",
+              42500
+            ],
+            [
+              "2026-12-05",
+              40702.6
+            ],
+            [
+              "2026-12-06",
+              42500.1
+            ],
+            [
+              "2026-12-15",
+              43636.7
+            ]
+          ],
+          "bidBand": [
+            38000,
+            41000
+          ],
+          "bidLowerBoundUSD": 250000000,
+          "lowScenarios": {
+            "asOf": "2026-12-15",
+            "referencePrice": 44323.1705477499,
+            "start": "2026-12-16",
+            "end": "2026-12-22",
+            "featureOrder": [
+              "7d log return",
+              "28d log return",
+              "28d daily log volatility",
+              "log price / 60d high"
+            ],
+            "features": [
+              -0.0663195518439819,
+              -0.38146602242779154,
+              0.04663691173120722,
+              -0.6414032136572175
+            ],
+            "scale": [
+              0.08898414740063997,
+              0.12542116401302278,
+              0.016604155844733858,
+              0.1620395343803655
+            ],
+            "lowQuartiles": [
+              41450.254488209175,
+              43135.71273166442,
+              45236.97786092351
+            ],
+            "lowDayQuartiles": [
+              2,
+              4,
+              7
+            ],
+            "reboundCount": 13,
+            "samples": [
+              {
+                "date": "2022-06-21",
+                "distance": 0.3927136325450526,
+                "features": [
+                  -0.06477278043882274,
+                  -0.3596727710438258,
+                  0.05162349850639926,
+                  -0.6710772693418748
+                ],
+                "price": 20688.4651312098,
+                "low": 20003.1683375219,
+                "offset": 1,
+                "lowReturnPct": -3.3124583643186156,
+                "rebound": true
+              },
+              {
+                "date": "2018-04-06",
+                "distance": 0.724573488141833,
+                "features": [
+                  -0.0329811384046863,
+                  -0.3390028710819891,
+                  0.046470336325045325,
+                  -0.557218516210289
+                ],
+                "price": 6610.49234979544,
+                "low": 6736.89282378726,
+                "offset": 3,
+                "lowReturnPct": 1.912118905874416,
+                "rebound": true
+              },
+              {
+                "date": "2021-06-01",
+                "distance": 0.8098891045511838,
+                "features": [
+                  -0.042936483984631714,
+                  -0.38213802295164206,
+                  0.055068138518898885,
+                  -0.5484596161192477
+                ],
+                "price": 36661.3781184687,
+                "low": 33475.0489234366,
+                "offset": 7,
+                "lowReturnPct": -8.691242278824596,
+                "rebound": true
+              },
+              {
+                "date": "2022-07-05",
+                "distance": 0.9591666168575326,
+                "features": [
+                  -0.0034544168298748347,
+                  -0.4342645463640798,
+                  0.04886441915985227,
+                  -0.5644250618784994
+                ],
+                "price": 20193.3427938048,
+                "low": 19339.1534734074,
+                "offset": 7,
+                "lowReturnPct": -4.2300540783146605,
+                "rebound": true
+              },
+              {
+                "date": "2018-12-12",
+                "distance": 1.0145188078703227,
+                "features": [
+                  -0.08038158617497039,
+                  -0.4876381435229377,
+                  0.05554254905720681,
+                  -0.6414148507262114
+                ],
+                "price": 3423.01291788428,
+                "low": 3185.07404383402,
+                "offset": 3,
+                "lowReturnPct": -6.95115326054121,
+                "rebound": true
+              },
+              {
+                "date": "2018-01-30",
+                "distance": 1.1346720320726291,
+                "features": [
+                  -0.08557747036992137,
+                  -0.39300451064206854,
+                  0.06465961104226933,
+                  -0.6790629076706952
+                ],
+                "price": 9959.54671537113,
+                "low": 6849.54255932203,
+                "offset": 6,
+                "lowReturnPct": -31.226362453315826,
+                "rebound": true
+              },
+              {
+                "date": "2022-05-23",
+                "distance": 1.1525985965314316,
+                "features": [
+                  -0.027176645620811554,
+                  -0.3303192086816472,
+                  0.04161723317818352,
+                  -0.4896310466631012
+                ],
+                "price": 29088.2515419638,
+                "low": 28612.0413103448,
+                "offset": 4,
+                "lowReturnPct": -1.6371222276182595,
+                "rebound": true
+              },
+              {
+                "date": "2018-03-17",
+                "distance": 1.1607009893584221,
+                "features": [
+                  -0.10868454419386951,
+                  -0.34110804051662047,
+                  0.05051552317191952,
+                  -0.4824349424245271
+                ],
+                "price": 7881.66192051432,
+                "low": 8189.01671917008,
+                "offset": 1,
+                "lowReturnPct": 3.8996191635139787,
+                "rebound": true
+              },
+              {
+                "date": "2018-11-28",
+                "distance": 1.2824351844206614,
+                "features": [
+                  -0.07787779980944705,
+                  -0.4044514053091565,
+                  0.05422407923938846,
+                  -0.45067887395095946
+                ],
+                "price": 4208.47526914085,
+                "low": 3709.52085827002,
+                "offset": 7,
+                "lowReturnPct": -11.855942567358612,
+                "rebound": false
+              },
+              {
+                "date": "2026-02-24",
+                "distance": 1.507673864156934,
+                "features": [
+                  -0.0508838026025934,
+                  -0.33074289552980213,
+                  0.040981626039712546,
+                  -0.4143495820096952
+                ],
+                "price": 64123.7510780245,
+                "low": 65733.5212597896,
+                "offset": 5,
+                "lowReturnPct": 2.5104117502520618,
+                "rebound": true
+              },
+              {
+                "date": "2018-06-28",
+                "distance": 1.6827956803180706,
+                "features": [
+                  -0.1372269196897006,
+                  -0.24414780411396245,
+                  0.03639588591136839,
+                  -0.5140497875578571
+                ],
+                "price": 5858.63577819988,
+                "low": 6220.9137150789,
+                "offset": 1,
+                "lowReturnPct": 6.183656922778247,
+                "rebound": true
+              },
+              {
+                "date": "2022-01-24",
+                "distance": 1.7519883670714747,
+                "features": [
+                  -0.14100850942452425,
+                  -0.32614629936603945,
+                  0.031052928937058688,
+                  -0.457396271854863
+                ],
+                "price": 36659.7252206312,
+                "low": 36825.8245993571,
+                "offset": 2,
+                "lowReturnPct": 0.45308407994402167,
+                "rebound": false
+              },
+              {
+                "date": "2021-12-13",
+                "distance": 1.856956841056605,
+                "features": [
+                  -0.07710493382257032,
+                  -0.30945448794714797,
+                  0.03850412954784412,
+                  -0.3671763606460504
+                ],
+                "price": 46785.3278410286,
+                "low": 46334.4837489772,
+                "offset": 4,
+                "lowReturnPct": -0.9636441868769552,
+                "rebound": false
+              },
+              {
+                "date": "2018-12-27",
+                "distance": 1.8574837269677118,
+                "features": [
+                  -0.12620007144892473,
+                  -0.1674497800949436,
+                  0.045608578475638005,
+                  -0.5950490564057972
+                ],
+                "price": 3585.46053594389,
+                "low": 3687.19994009351,
+                "offset": 4,
+                "lowReturnPct": 2.8375547054469763,
+                "rebound": true
+              },
+              {
+                "date": "2021-07-01",
+                "distance": 1.9262616037740692,
+                "features": [
+                  -0.03385956571683097,
+                  -0.15596257479086253,
+                  0.051905925768100915,
+                  -0.5613578863030124
+                ],
+                "price": 33505.0804935126,
+                "low": 32819.6595312098,
+                "offset": 7,
+                "lowReturnPct": -2.0457224761346704,
+                "rebound": false
+              },
+              {
+                "date": "2026-02-10",
+                "distance": 1.9399102617509323,
+                "features": [
+                  -0.09699084079148634,
+                  -0.3274909529319891,
+                  0.04073589042529591,
+                  -0.34557835092171185
+                ],
+                "price": 68688.793113384,
+                "low": 66221.5443115137,
+                "offset": 2,
+                "lowReturnPct": -3.5919233546550133,
+                "rebound": true
+              },
+              {
+                "date": "2019-10-06",
+                "distance": 2.0408358763387042,
+                "features": [
+                  -0.02637211634979414,
+                  -0.28140358636895174,
+                  0.02673171357453928,
+                  -0.41864564523728304
+                ],
+                "price": 7854.60981297487,
+                "low": 8190.1151207481,
+                "offset": 2,
+                "lowReturnPct": 4.271444613569675,
+                "rebound": false
+              },
+              {
+                "date": "2018-01-15",
+                "distance": 2.0545538839227575,
+                "features": [
+                  -0.09441011279381119,
+                  -0.3340334475308407,
+                  0.06432230923300922,
+                  -0.3681354352350983
+                ],
+                "price": 13591.6961966686,
+                "low": 10737.3505774401,
+                "offset": 7,
+                "lowReturnPct": -21.00065788645361,
+                "rebound": false
+              },
+              {
+                "date": "2018-06-12",
+                "distance": 2.170149759908546,
+                "features": [
+                  -0.15371285141116953,
+                  -0.2628065904174841,
+                  0.03234783643919107,
+                  -0.4060651550432051
+                ],
+                "price": 6526.69968001169,
+                "low": 6306.51316803039,
+                "offset": 1,
+                "lowReturnPct": -3.3736271435260146,
+                "rebound": true
+              },
+              {
+                "date": "2021-12-29",
+                "distance": 2.3096307283547466,
+                "features": [
+                  -0.04670291024543188,
+                  -0.20740098904286838,
+                  0.033405283843982204,
+                  -0.373932143614424
+                ],
+                "price": 46470.3215751023,
+                "low": 43530.9440388662,
+                "offset": 7,
+                "lowReturnPct": -6.3252790955743095,
+                "rebound": false
+              }
+            ]
+          },
+          "validation": {
+            "firstAnchor": "2023-01-01",
+            "step": 14,
+            "filter": "28d negative return",
+            "end": "2026-11-29",
+            "n": 46,
+            "mape": 5.116061583131489,
+            "staticMape": 5.541373503702285,
+            "inside": 23
+          }
+        }
+      },
+      {
+        "id": "etf-2026-12-15",
+        "category": "flows",
+        "kind": "fund-outflow",
+        "title": "上周 ETF 净流入，后两天转为赎回",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-16T00:30:55.116Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "publicationTimeNote": "动态表以本次核查时间为准，缺报项保留空值。",
+        "sourceName": "Farside Investors · 美国现货 BTC ETF",
+        "url": "https://farside.co.uk/btc/",
+        "fact": "12 月 7—11 日完整五个交易日合计净流入 5.713 亿美元，其中 10—11 日合计净流出 2.38 亿美元。14 日已报部分净流出 2.89 亿美元，ARKB 缺报。15 日数据尚不完整。",
+        "inference": "周度需求较前一周恢复，最近的赎回仍给反弹带来压力。现有数据无法识别所有大户的买卖方向。",
+        "direction": -1,
+        "similarity": 0.6,
+        "confidence": 0.5,
+        "novelty": 0.35,
+        "rationale": "只将已经确认的两天流出计为小幅利空。最近两个交易日未齐，不能视作零流入或完整连续赎回。",
+        "observations": {
+          "unit": "USD million",
+          "completeTotals": [
+            [
+              "2026-12-07",
+              214
+            ],
+            [
+              "2026-12-08",
+              418.2
+            ],
+            [
+              "2026-12-09",
+              177.1
+            ],
+            [
+              "2026-12-10",
+              -40.8
+            ],
+            [
+              "2026-12-11",
+              -197.2
+            ]
+          ],
+          "lastFiveCompleteSum": 571.3,
+          "lastTwoCompleteSum": -238,
+          "partialDay": "2026-12-14",
+          "reportedSum": -289,
+          "funds": {
+            "IBIT": -153.9,
+            "FBTC": -115.4,
+            "BITB": -3.3,
+            "ARKB": null,
+            "BTCO": 0,
+            "EZBC": 0,
+            "BRRR": 0,
+            "HODL": 0,
+            "BTCW": 0,
+            "MSBT": -5.6,
+            "GBTC": -48,
+            "BTC": 37.2
+          },
+          "incomplete": [
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        }
+      },
+      {
+        "id": "inflation-2026-12-15",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "title": "通胀分化，12 月 23 日再看 PCE",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-15T13:30:00Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "sourceName": "美国劳工统计局 · 11 月 PPI",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "additionalSources": [
+          {
+            "title": "11 月 CPI",
+            "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+          },
+          {
+            "title": "美联储 H.15",
+            "url": "https://www.federalreserve.gov/releases/h15/"
+          },
+          {
+            "title": "BEA 发布日程",
+            "url": "https://www.bea.gov/news/schedule"
+          }
+        ],
+        "fact": "美国 11 月 PPI 环比下降 0.1%，同比上涨 5.7%，剔除食品、能源和贸易服务后环比上涨 0.4%。核心 CPI 同比上涨 2.9%。12 月 14 日十年期实际利率 2.78%，低于 8 日的 2.88%。",
+        "inference": "部分价格压力尚在，实际收益率回落则有利于风险资产。纽约时间 12 月 23 日 08:30 关注 PCE 和利率预期是否同步降温。",
+        "direction": 0,
+        "similarity": 0.35,
+        "confidence": 0.45,
+        "novelty": 0.25,
+        "rationale": "总项与剔除波动项后的方向不同。对同一紧缩渠道保持中性，避免重复扣减。",
+        "observations": {
+          "month": "2026-11",
+          "ppiMom": -0.1,
+          "ppiYoy": 5.7,
+          "ppiExFoodEnergyTradeMom": 0.4,
+          "cpiCoreYoy": 2.9,
+          "realYield10yPct": [
+            [
+              "2026-12-08",
+              2.88
+            ],
+            [
+              "2026-12-14",
+              2.78
+            ]
+          ],
+          "nextPce": "2026-12-23T13:30:00Z"
+        }
+      }
+    ]
+  },
+  "inputs": {
+    "version": 1,
+    "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+    "fetchedAt": "2026-12-22T20:27:59.581Z",
+    "rows": [
+      {
+        "date": "2026-10-22",
+        "price": 81257.0175825248
+      },
+      {
+        "date": "2026-10-23",
+        "price": 80924.1837657744
+      },
+      {
+        "date": "2026-10-24",
+        "price": 80699.3131272238
+      },
+      {
+        "date": "2026-10-25",
+        "price": 80038.9058032613
+      },
+      {
+        "date": "2026-10-26",
+        "price": 79949.9343292344
+      },
+      {
+        "date": "2026-10-27",
+        "price": 80800.5373719316
+      },
+      {
+        "date": "2026-10-28",
+        "price": 81237.4378259731
+      },
+      {
+        "date": "2026-10-29",
+        "price": 78193.4264043074
+      },
+      {
+        "date": "2026-10-30",
+        "price": 77109.5907473057
+      },
+      {
+        "date": "2026-10-31",
+        "price": 77401.0172870368
+      },
+      {
+        "date": "2026-11-01",
+        "price": 78135.0802893045
+      },
+      {
+        "date": "2026-11-02",
+        "price": 76680.7491297195
+      },
+      {
+        "date": "2026-11-03",
+        "price": 77655.7376776739
+      },
+      {
+        "date": "2026-11-04",
+        "price": 80487.5875787084
+      },
+      {
+        "date": "2026-11-05",
+        "price": 75803.1273068206
+      },
+      {
+        "date": "2026-11-06",
+        "price": 75826.5258667446
+      },
+      {
+        "date": "2026-11-07",
+        "price": 75724.4061539509
+      },
+      {
+        "date": "2026-11-08",
+        "price": 74967.2590324372
+      },
+      {
+        "date": "2026-11-09",
+        "price": 75161.1324418469
+      },
+      {
+        "date": "2026-11-10",
+        "price": 73661.004978235
+      },
+      {
+        "date": "2026-11-11",
+        "price": 73805.5216852425
+      },
+      {
+        "date": "2026-11-12",
+        "price": 71280.4157896201
+      },
+      {
+        "date": "2026-11-13",
+        "price": 68096.3125055991
+      },
+      {
+        "date": "2026-11-14",
+        "price": 63820.7313198889
+      },
+      {
+        "date": "2026-11-15",
+        "price": 65189.110705488
+      },
+      {
+        "date": "2026-11-16",
+        "price": 64942.5103492928
+      },
+      {
+        "date": "2026-11-17",
+        "price": 64908.1763721888
+      },
+      {
+        "date": "2026-11-18",
+        "price": 62896.9341901052
+      },
+      {
+        "date": "2026-11-19",
+        "price": 61881.1587162069
+      },
+      {
+        "date": "2026-11-20",
+        "price": 58851.0193890006
+      },
+      {
+        "date": "2026-11-21",
+        "price": 60122.6111387551
+      },
+      {
+        "date": "2026-11-22",
+        "price": 61103.7072912858
+      },
+      {
+        "date": "2026-11-23",
+        "price": 61253.2168786616
+      },
+      {
+        "date": "2026-11-24",
+        "price": 59790.6555823933
+      },
+      {
+        "date": "2026-11-25",
+        "price": 60267.6252996026
+      },
+      {
+        "date": "2026-11-26",
+        "price": 60415.3987339626
+      },
+      {
+        "date": "2026-11-27",
+        "price": 59804.1151065809
+      },
+      {
+        "date": "2026-11-28",
+        "price": 59332.5983634833
+      },
+      {
+        "date": "2026-11-29",
+        "price": 59675.0793783752
+      },
+      {
+        "date": "2026-11-30",
+        "price": 59584.4169920164
+      },
+      {
+        "date": "2026-12-01",
+        "price": 59596.6386637873
+      },
+      {
+        "date": "2026-12-02",
+        "price": 58913.2470236148
+      },
+      {
+        "date": "2026-12-03",
+        "price": 52984.7371098889
+      },
+      {
+        "date": "2026-12-04",
+        "price": 45168.2680973817
+      },
+      {
+        "date": "2026-12-05",
+        "price": 42835.4427263764
+      },
+      {
+        "date": "2026-12-06",
+        "price": 46334.5799772297
+      },
+      {
+        "date": "2026-12-07",
+        "price": 47682.1211546406
+      },
+      {
+        "date": "2026-12-08",
+        "price": 47362.3272697195
+      },
+      {
+        "date": "2026-12-09",
+        "price": 50439.5553206078
+      },
+      {
+        "date": "2026-12-10",
+        "price": 47010.3560088428
+      },
+      {
+        "date": "2026-12-11",
+        "price": 46899.6117272005
+      },
+      {
+        "date": "2026-12-12",
+        "price": 47567.5777922092
+      },
+      {
+        "date": "2026-12-13",
+        "price": 47662.0621015196
+      },
+      {
+        "date": "2026-12-14",
+        "price": 45643.5340316248
+      },
+      {
+        "date": "2026-12-15",
+        "price": 44323.1705477499
+      },
+      {
+        "date": "2026-12-16",
+        "price": 43946.8720338983
+      },
+      {
+        "date": "2026-12-17",
+        "price": 44877.3135677966
+      },
+      {
+        "date": "2026-12-18",
+        "price": 45730.2537749211
+      },
+      {
+        "date": "2026-12-19",
+        "price": 47070.0743444652
+      },
+      {
+        "date": "2026-12-20",
+        "price": 46324.2614836236
+      },
+      {
+        "date": "2026-12-21",
+        "price": 44962.1815489714
+      }
+    ],
+    "eventLibrary": {
+      "cases": [
+        {
+          "id": "2026-01-fed-repricing",
+          "title": "偏鹰预期重估与资金撤离",
+          "kind": "monetary-tightening",
+          "publishedAt": "2026-01-30T23:59:59Z",
+          "anchorDate": "2026-01-29",
+          "anchorPrice": 84520.3973106371,
+          "preEventDailyVolatility": 0.020817590010577237,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-01-30",
+              "status": "observed",
+              "actualPrice": 84017.0340292227,
+              "returnPct": -0.595552431638946,
+              "noEventPrice": 84376.61962076389,
+              "residualLogReturn": -0.0042707801666378485,
+              "standardizedMove": -0.2051524775186706,
+              "level": 1,
+              "direction": -1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-01-31",
+              "status": "observed",
+              "actualPrice": 78702.38550263,
+              "returnPct": -6.883559463905742,
+              "noEventPrice": 84233.08651119035,
+              "residualLogReturn": -0.06791432919623537,
+              "standardizedMove": -2.3068319959223738,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-02-01",
+              "status": "observed",
+              "actualPrice": 76911.0523772648,
+              "returnPct": -9.00296872174623,
+              "noEventPrice": 84089.79756586088,
+              "residualLogReturn": -0.08923565628504639,
+              "standardizedMove": -2.4748412352874403,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-02-02",
+              "status": "observed",
+              "actualPrice": 78716.6018088837,
+              "returnPct": -6.866739492980322,
+              "noEventPrice": 83946.75236942752,
+              "residualLogReturn": -0.06432861374554803,
+              "standardizedMove": -1.5450542957389213,
+              "level": 3,
+              "direction": -1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-02-03",
+              "status": "observed",
+              "actualPrice": 75684.7660277616,
+              "returnPct": -10.453844946329326,
+              "noEventPrice": 83803.9505072489,
+              "residualLogReturn": -0.10190324965351287,
+              "standardizedMove": -2.189135180754464,
+              "level": 4,
+              "direction": -1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        },
+        {
+          "id": "2026-04-ceasefire",
+          "title": "停火消息与机构资金回流",
+          "kind": "geopolitical-easing",
+          "publishedAt": "2026-04-08T23:59:59Z",
+          "anchorDate": "2026-04-07",
+          "anchorPrice": 72057.1243614845,
+          "preEventDailyVolatility": 0.02404035243948642,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-04-08",
+              "status": "observed",
+              "actualPrice": 71085.0583702513,
+              "returnPct": -1.3490213491683334,
+              "noEventPrice": 72169.66501097531,
+              "residualLogReturn": -0.015142640187062404,
+              "standardizedMove": -0.6298842841501162,
+              "level": 2,
+              "direction": -1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-04-09",
+              "status": "observed",
+              "actualPrice": 71788.6797825833,
+              "returnPct": -0.37254411868353765,
+              "noEventPrice": 72282.3814293148,
+              "residualLogReturn": -0.006853612031309747,
+              "standardizedMove": -0.2015875414122823,
+              "level": 1,
+              "direction": -1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-04-10",
+              "status": "observed",
+              "actualPrice": 72945.0707241379,
+              "returnPct": 1.2322811526572996,
+              "noEventPrice": 72395.27389102323,
+              "residualLogReturn": 0.007565682564993962,
+              "standardizedMove": 0.1816965402856564,
+              "level": 1,
+              "direction": 1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-04-11",
+              "status": "observed",
+              "actualPrice": 73119.1091168907,
+              "returnPct": 1.473809515459723,
+              "noEventPrice": 72508.3426710496,
+              "residualLogReturn": 0.008388116656453719,
+              "standardizedMove": 0.1744591032425171,
+              "level": 1,
+              "direction": 1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-04-12",
+              "status": "observed",
+              "actualPrice": 70685.3697019287,
+              "returnPct": -1.903704417448293,
+              "noEventPrice": 72621.58804477235,
+              "residualLogReturn": -0.02702361703834648,
+              "standardizedMove": -0.5027101399429831,
+              "level": 2,
+              "direction": -1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        },
+        {
+          "id": "2026-06-redemptions",
+          "title": "连续赎回与企业买盘预期变化",
+          "kind": "fund-outflow",
+          "publishedAt": "2026-06-01T23:59:59Z",
+          "anchorDate": "2026-05-31",
+          "anchorPrice": 73599.5607413209,
+          "preEventDailyVolatility": 0.01716465422709897,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-06-01",
+              "status": "observed",
+              "actualPrice": 71328.7312172998,
+              "returnPct": -3.085384615272835,
+              "noEventPrice": 73487.1879974554,
+              "residualLogReturn": -0.029811869437542687,
+              "standardizedMove": -1.7368173598555063,
+              "level": 3,
+              "direction": -1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-06-02",
+              "status": "observed",
+              "actualPrice": 66540.6926785798,
+              "returnPct": -9.590910586478618,
+              "noEventPrice": 73374.98682572208,
+              "residualLogReturn": -0.0977694181072517,
+              "standardizedMove": -4.027661590010653,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-06-03",
+              "status": "observed",
+              "actualPrice": 64232.5802701052,
+              "returnPct": -12.726951597085845,
+              "noEventPrice": 73262.95696416244,
+              "residualLogReturn": -0.13154455632347914,
+              "standardizedMove": -4.424632386936615,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-06-04",
+              "status": "observed",
+              "actualPrice": 63639.2504696786,
+              "returnPct": -13.533111028542189,
+              "noEventPrice": 73151.09815121791,
+              "residualLogReturn": -0.13929671393396886,
+              "standardizedMove": -4.057661520325063,
+              "level": 4,
+              "direction": -1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-06-05",
+              "status": "observed",
+              "actualPrice": 60907.6055536879,
+              "returnPct": -17.24460725009107,
+              "noEventPrice": 73039.4101257293,
+              "residualLogReturn": -0.18164110735257205,
+              "standardizedMove": -4.732537669269836,
+              "level": 4,
+              "direction": -1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        },
+        {
+          "id": "2026-08-liquidity",
+          "title": "流动性与监管预期改善",
+          "kind": "liquidity-support",
+          "publishedAt": "2026-08-19T23:59:59Z",
+          "anchorDate": "2026-08-18",
+          "anchorPrice": 64696.1814053185,
+          "preEventDailyVolatility": 0.014800312497207672,
+          "outcomes": [
+            {
+              "horizon": 1,
+              "targetDate": "2026-08-19",
+              "status": "observed",
+              "actualPrice": 69267.8268869083,
+              "returnPct": 7.066329700278073,
+              "noEventPrice": 64714.63076463807,
+              "residualLogReturn": 0.06799323159094295,
+              "standardizedMove": 4.594040267985626,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 2,
+              "targetDate": "2026-08-20",
+              "status": "observed",
+              "actualPrice": 73070.9310248627,
+              "returnPct": 12.944735589689271,
+              "noEventPrice": 64733.08538514695,
+              "residualLogReturn": 0.12115819038903525,
+              "standardizedMove": 5.788511427481077,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 3,
+              "targetDate": "2026-08-21",
+              "status": "observed",
+              "actualPrice": 78359.170712256,
+              "returnPct": 21.11869512257536,
+              "noEventPrice": 64751.54526834549,
+              "residualLogReturn": 0.19074544452795644,
+              "standardizedMove": 7.440851925639258,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 4,
+              "targetDate": "2026-08-22",
+              "status": "observed",
+              "actualPrice": 77020.1308082058,
+              "returnPct": 19.048959513820975,
+              "noEventPrice": 64770.010415734454,
+              "residualLogReturn": 0.17322413274614873,
+              "standardizedMove": 5.852043082834581,
+              "level": 4,
+              "direction": 1
+            },
+            {
+              "horizon": 5,
+              "targetDate": "2026-08-23",
+              "status": "observed",
+              "actualPrice": 77593.0280291116,
+              "returnPct": 19.93447888832105,
+              "noEventPrice": 64788.480828815016,
+              "residualLogReturn": 0.18034975559845706,
+              "standardizedMove": 5.449537816444183,
+              "level": 4,
+              "direction": 1
+            }
+          ],
+          "causalStatus": "candidate-not-proven"
+        }
+      ]
+    }
+  },
+  "forecast": {
+    "schema": 1,
+    "id": "daily-five-2026-12-22",
+    "modelVersion": "event-scenarios-1to5-v1",
+    "issuedAt": "2026-12-22T20:28:00.244Z",
+    "analysisCutoffAt": "2026-12-22T20:28:00.244Z",
+    "author": "Codex agent · 纽约 12 月 15 日市场复核",
+    "updateMode": "agent-triggered-free",
+    "anchor": {
+      "date": "2026-12-21",
+      "price": 44962.1815489714
+    },
+    "source": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+    "sourceFetchedAt": "2026-12-22T20:27:59.581Z",
+    "inputFingerprint": "2d4fac1f2a795c1e7c3161872a713e1598c50fd75207fee8db928ffca09bbdb8",
+    "analysisFingerprint": "5bf714db4ef9c46f5fcf33c7a276e4d9b5b1856940115f9a5e936c2ec15a9afd",
+    "libraryFingerprint": "beb8c4b410650623d2c76b3ae1003582aff8bdf80735fa534749f51eebfe872a",
+    "summary": "每日行情更新，沿用最近一次已核查 agent 判断",
+    "coverageGaps": [
+      "纽约 12 月 15 日晚签发时已是 UTC 12 月 16 日。日线截至 15 日，Kraken 小时线截至 16 日 00:00 UTC。正式目标自签发日计时，低点试算从最后一根日线起算。12 月 10—15 日缺失的五日预测单列为事后回放。",
+      "12 月 15 日 AHR999 为 0.153，RSI 为 27.95，Mayer 倍数为 0.639。当天 MVRV、NUPL、Puell 和挖矿成本所需的链上数据不全。超卖可以持续。",
+      "低点试算仅看每日收盘。以 7 日和 28 日收益、28 日波动及相对 60 日高点的回撤匹配近十年 20 段下跌行情，样本至少相隔 14 天，排除了当前 60 天的重叠结果。样本低点日期的中间一半落在第 2 到第 7 天，中位数为第 4 天。第 7 天仍在下跌的行情也会入选。",
+      "从 2023 年 1 月 1 日起每隔 14 天取样，限过去 28 天下跌且已有后续 7 天收盘的起点。46 次滚动回放中，最低收盘价估算平均绝对百分比误差为 5.12%，沿用起点价格为 5.54%。仅 23 次落在估算四分位区间内。历史回放有选样偏差。",
+      "下一次议息在两期正式目标之后。利率试算以会前价格为条件，未剔除同期经济数据、美元及仓位影响，也没有按意外程度分组。历史四分位数和模型情景均非保证区间。",
+      "截至本期，真实 7 天预测已结算 7 期，平均绝对百分比误差 7.39%，纯价格模型为 7.40%。30 天仅结算 2 期，误差为 44.50%。事件调整的优势尚未得到证实。"
+    ],
+    "events": [
+      {
+        "id": "fed-rate-path-2026-12-15",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "title": "若 1 月 27 日再加息 25 个基点",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-15T23:59:00Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "sourceName": "PricedNews · Polymarket 定价",
+        "url": "https://pricednews.com/odds/fed-rate-decision",
+        "additionalSources": [
+          {
+            "title": "美联储 12 月决议",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          },
+          {
+            "title": "下次会议日程",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+          },
+          {
+            "title": "历次利率调整",
+            "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+          },
+          {
+            "title": "Kraken 小时行情",
+            "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+          },
+          {
+            "title": "Coin Metrics 日收盘",
+            "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2026-12-08&end_time=2026-12-15"
+          }
+        ],
+        "fact": "美联储 12 月 9 日已加息至 4.00%—4.25%。纽约 15 日 18:59，预测市场对 1 月再加 25 基点的定价为 78.5%。过去 16 次同幅加息，从公告前一天到后一天的 BTC 收盘回报中位数为 +0.25%，中间一半为 −1.87% 至 +1.59%。",
+        "inference": "若 1 月 26 日收盘仍在 44,323 美元，按历史反应折算，28 日收盘中值约 44,436，参考区间 43,493—45,028。若重演上次决议后 24 小时的 6.87% 跌幅，以同一价格为起点约为 41,280。两种时间窗口不同。",
+        "direction": -1,
+        "similarity": 0.55,
+        "confidence": 0.55,
+        "novelty": 0.2,
+        "rationale": "加息预期已较高，近期只给紧缩路径小幅负向调整。公告前一小时收盘 50,894.70，后一小时收盘 49,911.80，24 小时后 47,399.80。期间还公布了 CPI，无法把跌幅全部归因于加息。",
+        "observations": {
+          "decisionTime": "2026-12-09T19:00:00Z",
+          "targetPct": [
+            4,
+            4.25
+          ],
+          "nextDecision": "2027-01-27",
+          "hikeBps": 25,
+          "marketPricePct": 78.5,
+          "priceAsOf": "2026-12-15T23:59:00Z",
+          "kraken": {
+            "pre": 50894.7,
+            "after1h": 49911.8,
+            "after24h": 47399.8
+          },
+          "hikeWindows": {
+            "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+            "asOf": "2026-12-15",
+            "referencePrice": 44323.1705477499,
+            "window": "UTC close D-1 to D+1, where D is announcement day",
+            "samples": [
+              {
+                "decision": "2015-12-16",
+                "before": "2015-12-15",
+                "after": "2015-12-17",
+                "from": 464.617871712449,
+                "to": 456.240134611338,
+                "returnPct": -1.8031456840506443
+              },
+              {
+                "decision": "2016-12-14",
+                "before": "2016-12-13",
+                "after": "2016-12-15",
+                "from": 778.930694564582,
+                "to": 776.176781998831,
+                "returnPct": -0.3535503973547405
+              },
+              {
+                "decision": "2017-03-15",
+                "before": "2017-03-14",
+                "after": "2017-03-16",
+                "from": 1246.53656487434,
+                "to": 1178.02075037989,
+                "returnPct": -5.496494561421628
+              },
+              {
+                "decision": "2017-06-14",
+                "before": "2017-06-13",
+                "after": "2017-06-15",
+                "from": 2707.13782402104,
+                "to": 2409.886764173,
+                "returnPct": -10.980270646380285
+              },
+              {
+                "decision": "2017-12-13",
+                "before": "2017-12-12",
+                "after": "2017-12-14",
+                "from": 17433.9307381648,
+                "to": 16602.8928033314,
+                "returnPct": -4.766784652953593
+              },
+              {
+                "decision": "2018-03-21",
+                "before": "2018-03-20",
+                "after": "2018-03-22",
+                "from": 8895.54717913501,
+                "to": 8710.66493512566,
+                "returnPct": -2.078368427329591
+              },
+              {
+                "decision": "2018-06-13",
+                "before": "2018-06-12",
+                "after": "2018-06-14",
+                "from": 6526.69968001169,
+                "to": 6629.77012419638,
+                "returnPct": 1.5792123008255832
+              },
+              {
+                "decision": "2018-09-26",
+                "before": "2018-09-25",
+                "after": "2018-09-27",
+                "from": 6416.44402162478,
+                "to": 6677.90048860316,
+                "returnPct": 4.074787625314191
+              },
+              {
+                "decision": "2018-12-19",
+                "before": "2018-12-18",
+                "after": "2018-12-20",
+                "from": 3659.52737931035,
+                "to": 4067.73770777323,
+                "returnPct": 11.154728087860576
+              },
+              {
+                "decision": "2022-03-16",
+                "before": "2022-03-15",
+                "after": "2022-03-17",
+                "from": 39356.8139000584,
+                "to": 40966.4169324956,
+                "returnPct": 4.0897696559599295
+              },
+              {
+                "decision": "2023-02-01",
+                "before": "2023-01-31",
+                "after": "2023-02-02",
+                "from": 23130.0519132087,
+                "to": 23505.6048430742,
+                "returnPct": 1.623657963564873
+              },
+              {
+                "decision": "2023-03-22",
+                "before": "2023-03-21",
+                "after": "2023-03-23",
+                "from": 28172.7950558153,
+                "to": 28387.8897495617,
+                "returnPct": 0.7634836845980653
+              },
+              {
+                "decision": "2023-05-03",
+                "before": "2023-05-02",
+                "after": "2023-05-04",
+                "from": 28690.5809959088,
+                "to": 28855.8574465225,
+                "returnPct": 0.5760651923963023
+              },
+              {
+                "decision": "2023-07-26",
+                "before": "2023-07-25",
+                "after": "2023-07-27",
+                "from": 29221.2548533022,
+                "to": 29201.6865175336,
+                "returnPct": -0.06696610349843368
+              },
+              {
+                "decision": "2026-09-16",
+                "before": "2026-09-15",
+                "after": "2026-09-17",
+                "from": 75650.4287918118,
+                "to": 76386.9018813968,
+                "returnPct": 0.9735213684138433
+              },
+              {
+                "decision": "2026-12-09",
+                "before": "2026-12-08",
+                "after": "2026-12-10",
+                "from": 47362.3272697195,
+                "to": 47010.3560088428,
+                "returnPct": -0.7431460427869019
+              }
+            ],
+            "returnQuartilesPct": [
+              -1.8719513698703811,
+              0.2545495444489343,
+              1.5903237165104056
+            ],
+            "priceQuartiles": [
+              43493.462349511305,
+              44435.99497646453,
+              45028.052440880114
+            ]
+          }
+        },
+        "ageDays": 6.853475046296296,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 1,
+            "level": 1,
+            "label": "L1",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 1,
+                "direction": -1,
+                "standardizedMove": -0.2051524775186706,
+                "returnPct": -0.595552431638946,
+                "targetDate": "2026-01-30"
+              }
+            ],
+            "contribution": -0.0012788374273734297
+          },
+          {
+            "horizon": 2,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.3068319959223738,
+                "returnPct": -6.883559463905742,
+                "targetDate": "2026-01-31"
+              }
+            ],
+            "contribution": -0.005115349709493719
+          },
+          {
+            "horizon": 3,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.4748412352874403,
+                "returnPct": -9.00296872174623,
+                "targetDate": "2026-02-01"
+              }
+            ],
+            "contribution": -0.005115349709493719
+          },
+          {
+            "horizon": 4,
+            "count": 1,
+            "level": 3,
+            "label": "L3",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 3,
+                "direction": -1,
+                "standardizedMove": -1.5450542957389213,
+                "returnPct": -6.866739492980322,
+                "targetDate": "2026-02-02"
+              }
+            ],
+            "contribution": -0.0038365122821202896
+          },
+          {
+            "horizon": 5,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.189135180754464,
+                "returnPct": -10.453844946329326,
+                "targetDate": "2026-02-03"
+              }
+            ],
+            "contribution": -0.005115349709493719
+          }
+        ]
+      },
+      {
+        "id": "liquidity-2026-12-15",
+        "category": "leverage",
+        "kind": "order-book-liquidity",
+        "title": "12 月 19 日前后观察短线低点",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-16T00:30:55.116Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "publicationTimeNote": "研究按日期发布，合并小时行情后以本次核查作为可用时间。",
+        "sourceName": "Glassnode · The Price of Money",
+        "url": "https://research.glassnode.com/the-week-onchain-week-50-2026/",
+        "additionalSources": [
+          {
+            "title": "Kraken 小时行情",
+            "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+          },
+          {
+            "title": "Coin Metrics 日收盘",
+            "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2026-12-08&end_time=2026-12-15"
+          }
+        ],
+        "fact": "Kraken 近 24 小时低点为 43,637。12 月 4 日和 6 日均在 42,500 附近止跌，5 日最低 40,703。Glassnode 报告显示 Binance 和 Coinbase 在 38,000—41,000 之间合计挂买单逾 2.5 亿美元，按 BTC 计的未平仓量仍高。",
+        "inference": "20 段相似行情折算到 12 月 16—22 日，最低日收盘的中间一半为 41,450—45,237，低点日期中位数为 19 日。买单可能撤掉，短期低点也可能出现在持续下跌途中。",
+        "direction": 0,
+        "similarity": 0,
+        "confidence": 0.5,
+        "novelty": 0.4,
+        "rationale": "挂单与杠杆给出相反压力，缺少匹配案例。本项只用于观察支撑和风险，未改动原模型目标价。",
+        "observations": {
+          "sourceFetchedAt": "2026-12-16T00:23:28.446Z",
+          "krakenLows": [
+            [
+              "2026-12-04",
+              42500
+            ],
+            [
+              "2026-12-05",
+              40702.6
+            ],
+            [
+              "2026-12-06",
+              42500.1
+            ],
+            [
+              "2026-12-15",
+              43636.7
+            ]
+          ],
+          "bidBand": [
+            38000,
+            41000
+          ],
+          "bidLowerBoundUSD": 250000000,
+          "lowScenarios": {
+            "asOf": "2026-12-15",
+            "referencePrice": 44323.1705477499,
+            "start": "2026-12-16",
+            "end": "2026-12-22",
+            "featureOrder": [
+              "7d log return",
+              "28d log return",
+              "28d daily log volatility",
+              "log price / 60d high"
+            ],
+            "features": [
+              -0.0663195518439819,
+              -0.38146602242779154,
+              0.04663691173120722,
+              -0.6414032136572175
+            ],
+            "scale": [
+              0.08898414740063997,
+              0.12542116401302278,
+              0.016604155844733858,
+              0.1620395343803655
+            ],
+            "lowQuartiles": [
+              41450.254488209175,
+              43135.71273166442,
+              45236.97786092351
+            ],
+            "lowDayQuartiles": [
+              2,
+              4,
+              7
+            ],
+            "reboundCount": 13,
+            "samples": [
+              {
+                "date": "2022-06-21",
+                "distance": 0.3927136325450526,
+                "features": [
+                  -0.06477278043882274,
+                  -0.3596727710438258,
+                  0.05162349850639926,
+                  -0.6710772693418748
+                ],
+                "price": 20688.4651312098,
+                "low": 20003.1683375219,
+                "offset": 1,
+                "lowReturnPct": -3.3124583643186156,
+                "rebound": true
+              },
+              {
+                "date": "2018-04-06",
+                "distance": 0.724573488141833,
+                "features": [
+                  -0.0329811384046863,
+                  -0.3390028710819891,
+                  0.046470336325045325,
+                  -0.557218516210289
+                ],
+                "price": 6610.49234979544,
+                "low": 6736.89282378726,
+                "offset": 3,
+                "lowReturnPct": 1.912118905874416,
+                "rebound": true
+              },
+              {
+                "date": "2021-06-01",
+                "distance": 0.8098891045511838,
+                "features": [
+                  -0.042936483984631714,
+                  -0.38213802295164206,
+                  0.055068138518898885,
+                  -0.5484596161192477
+                ],
+                "price": 36661.3781184687,
+                "low": 33475.0489234366,
+                "offset": 7,
+                "lowReturnPct": -8.691242278824596,
+                "rebound": true
+              },
+              {
+                "date": "2022-07-05",
+                "distance": 0.9591666168575326,
+                "features": [
+                  -0.0034544168298748347,
+                  -0.4342645463640798,
+                  0.04886441915985227,
+                  -0.5644250618784994
+                ],
+                "price": 20193.3427938048,
+                "low": 19339.1534734074,
+                "offset": 7,
+                "lowReturnPct": -4.2300540783146605,
+                "rebound": true
+              },
+              {
+                "date": "2018-12-12",
+                "distance": 1.0145188078703227,
+                "features": [
+                  -0.08038158617497039,
+                  -0.4876381435229377,
+                  0.05554254905720681,
+                  -0.6414148507262114
+                ],
+                "price": 3423.01291788428,
+                "low": 3185.07404383402,
+                "offset": 3,
+                "lowReturnPct": -6.95115326054121,
+                "rebound": true
+              },
+              {
+                "date": "2018-01-30",
+                "distance": 1.1346720320726291,
+                "features": [
+                  -0.08557747036992137,
+                  -0.39300451064206854,
+                  0.06465961104226933,
+                  -0.6790629076706952
+                ],
+                "price": 9959.54671537113,
+                "low": 6849.54255932203,
+                "offset": 6,
+                "lowReturnPct": -31.226362453315826,
+                "rebound": true
+              },
+              {
+                "date": "2022-05-23",
+                "distance": 1.1525985965314316,
+                "features": [
+                  -0.027176645620811554,
+                  -0.3303192086816472,
+                  0.04161723317818352,
+                  -0.4896310466631012
+                ],
+                "price": 29088.2515419638,
+                "low": 28612.0413103448,
+                "offset": 4,
+                "lowReturnPct": -1.6371222276182595,
+                "rebound": true
+              },
+              {
+                "date": "2018-03-17",
+                "distance": 1.1607009893584221,
+                "features": [
+                  -0.10868454419386951,
+                  -0.34110804051662047,
+                  0.05051552317191952,
+                  -0.4824349424245271
+                ],
+                "price": 7881.66192051432,
+                "low": 8189.01671917008,
+                "offset": 1,
+                "lowReturnPct": 3.8996191635139787,
+                "rebound": true
+              },
+              {
+                "date": "2018-11-28",
+                "distance": 1.2824351844206614,
+                "features": [
+                  -0.07787779980944705,
+                  -0.4044514053091565,
+                  0.05422407923938846,
+                  -0.45067887395095946
+                ],
+                "price": 4208.47526914085,
+                "low": 3709.52085827002,
+                "offset": 7,
+                "lowReturnPct": -11.855942567358612,
+                "rebound": false
+              },
+              {
+                "date": "2026-02-24",
+                "distance": 1.507673864156934,
+                "features": [
+                  -0.0508838026025934,
+                  -0.33074289552980213,
+                  0.040981626039712546,
+                  -0.4143495820096952
+                ],
+                "price": 64123.7510780245,
+                "low": 65733.5212597896,
+                "offset": 5,
+                "lowReturnPct": 2.5104117502520618,
+                "rebound": true
+              },
+              {
+                "date": "2018-06-28",
+                "distance": 1.6827956803180706,
+                "features": [
+                  -0.1372269196897006,
+                  -0.24414780411396245,
+                  0.03639588591136839,
+                  -0.5140497875578571
+                ],
+                "price": 5858.63577819988,
+                "low": 6220.9137150789,
+                "offset": 1,
+                "lowReturnPct": 6.183656922778247,
+                "rebound": true
+              },
+              {
+                "date": "2022-01-24",
+                "distance": 1.7519883670714747,
+                "features": [
+                  -0.14100850942452425,
+                  -0.32614629936603945,
+                  0.031052928937058688,
+                  -0.457396271854863
+                ],
+                "price": 36659.7252206312,
+                "low": 36825.8245993571,
+                "offset": 2,
+                "lowReturnPct": 0.45308407994402167,
+                "rebound": false
+              },
+              {
+                "date": "2021-12-13",
+                "distance": 1.856956841056605,
+                "features": [
+                  -0.07710493382257032,
+                  -0.30945448794714797,
+                  0.03850412954784412,
+                  -0.3671763606460504
+                ],
+                "price": 46785.3278410286,
+                "low": 46334.4837489772,
+                "offset": 4,
+                "lowReturnPct": -0.9636441868769552,
+                "rebound": false
+              },
+              {
+                "date": "2018-12-27",
+                "distance": 1.8574837269677118,
+                "features": [
+                  -0.12620007144892473,
+                  -0.1674497800949436,
+                  0.045608578475638005,
+                  -0.5950490564057972
+                ],
+                "price": 3585.46053594389,
+                "low": 3687.19994009351,
+                "offset": 4,
+                "lowReturnPct": 2.8375547054469763,
+                "rebound": true
+              },
+              {
+                "date": "2021-07-01",
+                "distance": 1.9262616037740692,
+                "features": [
+                  -0.03385956571683097,
+                  -0.15596257479086253,
+                  0.051905925768100915,
+                  -0.5613578863030124
+                ],
+                "price": 33505.0804935126,
+                "low": 32819.6595312098,
+                "offset": 7,
+                "lowReturnPct": -2.0457224761346704,
+                "rebound": false
+              },
+              {
+                "date": "2026-02-10",
+                "distance": 1.9399102617509323,
+                "features": [
+                  -0.09699084079148634,
+                  -0.3274909529319891,
+                  0.04073589042529591,
+                  -0.34557835092171185
+                ],
+                "price": 68688.793113384,
+                "low": 66221.5443115137,
+                "offset": 2,
+                "lowReturnPct": -3.5919233546550133,
+                "rebound": true
+              },
+              {
+                "date": "2019-10-06",
+                "distance": 2.0408358763387042,
+                "features": [
+                  -0.02637211634979414,
+                  -0.28140358636895174,
+                  0.02673171357453928,
+                  -0.41864564523728304
+                ],
+                "price": 7854.60981297487,
+                "low": 8190.1151207481,
+                "offset": 2,
+                "lowReturnPct": 4.271444613569675,
+                "rebound": false
+              },
+              {
+                "date": "2018-01-15",
+                "distance": 2.0545538839227575,
+                "features": [
+                  -0.09441011279381119,
+                  -0.3340334475308407,
+                  0.06432230923300922,
+                  -0.3681354352350983
+                ],
+                "price": 13591.6961966686,
+                "low": 10737.3505774401,
+                "offset": 7,
+                "lowReturnPct": -21.00065788645361,
+                "rebound": false
+              },
+              {
+                "date": "2018-06-12",
+                "distance": 2.170149759908546,
+                "features": [
+                  -0.15371285141116953,
+                  -0.2628065904174841,
+                  0.03234783643919107,
+                  -0.4060651550432051
+                ],
+                "price": 6526.69968001169,
+                "low": 6306.51316803039,
+                "offset": 1,
+                "lowReturnPct": -3.3736271435260146,
+                "rebound": true
+              },
+              {
+                "date": "2021-12-29",
+                "distance": 2.3096307283547466,
+                "features": [
+                  -0.04670291024543188,
+                  -0.20740098904286838,
+                  0.033405283843982204,
+                  -0.373932143614424
+                ],
+                "price": 46470.3215751023,
+                "low": 43530.9440388662,
+                "offset": 7,
+                "lowReturnPct": -6.3252790955743095,
+                "rebound": false
+              }
+            ]
+          },
+          "validation": {
+            "firstAnchor": "2023-01-01",
+            "step": 14,
+            "filter": "28d negative return",
+            "end": "2026-11-29",
+            "n": 46,
+            "mape": 5.116061583131489,
+            "staticMape": 5.541373503702285,
+            "inside": 23
+          }
+        },
+        "ageDays": 6.831309351851852,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 2,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 3,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 4,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          },
+          {
+            "horizon": 5,
+            "count": 0,
+            "level": null,
+            "label": "待积累",
+            "historicalDirection": null,
+            "reliability": 0,
+            "matches": [],
+            "contribution": 0
+          }
+        ]
+      },
+      {
+        "id": "etf-2026-12-15",
+        "category": "flows",
+        "kind": "fund-outflow",
+        "title": "上周 ETF 净流入，后两天转为赎回",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-16T00:30:55.116Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "publicationTimeNote": "动态表以本次核查时间为准，缺报项保留空值。",
+        "sourceName": "Farside Investors · 美国现货 BTC ETF",
+        "url": "https://farside.co.uk/btc/",
+        "fact": "12 月 7—11 日完整五个交易日合计净流入 5.713 亿美元，其中 10—11 日合计净流出 2.38 亿美元。14 日已报部分净流出 2.89 亿美元，ARKB 缺报。15 日数据尚不完整。",
+        "inference": "周度需求较前一周恢复，最近的赎回仍给反弹带来压力。现有数据无法识别所有大户的买卖方向。",
+        "direction": -1,
+        "similarity": 0.6,
+        "confidence": 0.5,
+        "novelty": 0.35,
+        "rationale": "只将已经确认的两天流出计为小幅利空。最近两个交易日未齐，不能视作零流入或完整连续赎回。",
+        "observations": {
+          "unit": "USD million",
+          "completeTotals": [
+            [
+              "2026-12-07",
+              214
+            ],
+            [
+              "2026-12-08",
+              418.2
+            ],
+            [
+              "2026-12-09",
+              177.1
+            ],
+            [
+              "2026-12-10",
+              -40.8
+            ],
+            [
+              "2026-12-11",
+              -197.2
+            ]
+          ],
+          "lastFiveCompleteSum": 571.3,
+          "lastTwoCompleteSum": -238,
+          "partialDay": "2026-12-14",
+          "reportedSum": -289,
+          "funds": {
+            "IBIT": -153.9,
+            "FBTC": -115.4,
+            "BITB": -3.3,
+            "ARKB": null,
+            "BTCO": 0,
+            "EZBC": 0,
+            "BRRR": 0,
+            "HODL": 0,
+            "BTCW": 0,
+            "MSBT": -5.6,
+            "GBTC": -48,
+            "BTC": 37.2
+          },
+          "incomplete": [
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        "ageDays": 6.831309351851852,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 1,
+            "level": 3,
+            "label": "L3",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 3,
+                "direction": -1,
+                "standardizedMove": -1.7368173598555063,
+                "returnPct": -3.085384615272835,
+                "targetDate": "2026-06-01"
+              }
+            ],
+            "contribution": -0.006673040138334521
+          },
+          {
+            "horizon": 2,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.027661590010653,
+                "returnPct": -9.590910586478618,
+                "targetDate": "2026-06-02"
+              }
+            ],
+            "contribution": -0.008897386851112694
+          },
+          {
+            "horizon": 3,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.424632386936615,
+                "returnPct": -12.726951597085845,
+                "targetDate": "2026-06-03"
+              }
+            ],
+            "contribution": -0.008897386851112694
+          },
+          {
+            "horizon": 4,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.057661520325063,
+                "returnPct": -13.533111028542189,
+                "targetDate": "2026-06-04"
+              }
+            ],
+            "contribution": -0.008897386851112694
+          },
+          {
+            "horizon": 5,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-06-redemptions",
+                "title": "连续赎回与企业买盘预期变化",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -4.732537669269836,
+                "returnPct": -17.24460725009107,
+                "targetDate": "2026-06-05"
+              }
+            ],
+            "contribution": -0.008897386851112694
+          }
+        ]
+      },
+      {
+        "id": "inflation-2026-12-15",
+        "category": "macro",
+        "kind": "monetary-tightening",
+        "title": "通胀分化，12 月 23 日再看 PCE",
+        "eventDate": "2026-12-15",
+        "publishedAt": "2026-12-15T13:30:00Z",
+        "verifiedAt": "2026-12-16T00:30:55.116Z",
+        "sourceName": "美国劳工统计局 · 11 月 PPI",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+        "additionalSources": [
+          {
+            "title": "11 月 CPI",
+            "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+          },
+          {
+            "title": "美联储 H.15",
+            "url": "https://www.federalreserve.gov/releases/h15/"
+          },
+          {
+            "title": "BEA 发布日程",
+            "url": "https://www.bea.gov/news/schedule"
+          }
+        ],
+        "fact": "美国 11 月 PPI 环比下降 0.1%，同比上涨 5.7%，剔除食品、能源和贸易服务后环比上涨 0.4%。核心 CPI 同比上涨 2.9%。12 月 14 日十年期实际利率 2.78%，低于 8 日的 2.88%。",
+        "inference": "部分价格压力尚在，实际收益率回落则有利于风险资产。纽约时间 12 月 23 日 08:30 关注 PCE 和利率预期是否同步降温。",
+        "direction": 0,
+        "similarity": 0.35,
+        "confidence": 0.45,
+        "novelty": 0.25,
+        "rationale": "总项与剔除波动项后的方向不同。对同一紧缩渠道保持中性，避免重复扣减。",
+        "observations": {
+          "month": "2026-11",
+          "ppiMom": -0.1,
+          "ppiYoy": 5.7,
+          "ppiExFoodEnergyTradeMom": 0.4,
+          "cpiCoreYoy": 2.9,
+          "realYield10yPct": [
+            [
+              "2026-12-08",
+              2.88
+            ],
+            [
+              "2026-12-14",
+              2.78
+            ]
+          ],
+          "nextPce": "2026-12-23T13:30:00Z"
+        },
+        "ageDays": 7.290280601851852,
+        "classifications": [
+          {
+            "horizon": 1,
+            "count": 1,
+            "level": 1,
+            "label": "L1",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 1,
+                "direction": -1,
+                "standardizedMove": -0.2051524775186706,
+                "returnPct": -0.595552431638946,
+                "targetDate": "2026-01-30"
+              }
+            ],
+            "contribution": 0
+          },
+          {
+            "horizon": 2,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.3068319959223738,
+                "returnPct": -6.883559463905742,
+                "targetDate": "2026-01-31"
+              }
+            ],
+            "contribution": 0
+          },
+          {
+            "horizon": 3,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.4748412352874403,
+                "returnPct": -9.00296872174623,
+                "targetDate": "2026-02-01"
+              }
+            ],
+            "contribution": 0
+          },
+          {
+            "horizon": 4,
+            "count": 1,
+            "level": 3,
+            "label": "L3",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 3,
+                "direction": -1,
+                "standardizedMove": -1.5450542957389213,
+                "returnPct": -6.866739492980322,
+                "targetDate": "2026-02-02"
+              }
+            ],
+            "contribution": 0
+          },
+          {
+            "horizon": 5,
+            "count": 1,
+            "level": 4,
+            "label": "L4",
+            "historicalDirection": -1,
+            "reliability": 0.16666666666666666,
+            "matches": [
+              {
+                "id": "2026-01-fed-repricing",
+                "title": "偏鹰预期重估与资金撤离",
+                "level": 4,
+                "direction": -1,
+                "standardizedMove": -2.189135180754464,
+                "returnPct": -10.453844946329326,
+                "targetDate": "2026-02-03"
+              }
+            ],
+            "contribution": 0
+          }
+        ]
+      }
+    ],
+    "parameters": {
+      "lookback": 60,
+      "trendShrinkage": 0.35,
+      "halfLifeDays": 7,
+      "sampleShrinkage": 5,
+      "maxEventSigma": 0.5,
+      "rangeSigma": 1,
+      "dailyVolatility": 0.046687301863201074,
+      "dailyTrend": -0.002308472222208575
+    },
+    "features": {
+      "return7dPct": -1.492768903874342,
+      "return28dPct": -26.596211856042796,
+      "annualVolatilityPct": 89.19596496882386
+    },
+    "horizons": [
+      {
+        "horizon": 1,
+        "targetDate": "2026-12-23",
+        "elapsedFromAnchor": 2,
+        "noEvents": 44755.07212890146,
+        "unchanged": 44962.1815489714,
+        "base": 44744.269311000855,
+        "weak": 41885.41019604554,
+        "strong": 47798.25783738868,
+        "trendLogReturn": -0.00461694444441715,
+        "eventLogAdjustment": -0.00024140552945459948,
+        "eventAdjustmentPct": -0.024137639348431605,
+        "eventScore": -0.007312458852021236,
+        "channelScores": {
+          "macro": -0.0006394187136867149,
+          "leverage": 0,
+          "flows": -0.006673040138334521
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 2,
+        "targetDate": "2026-12-24",
+        "elapsedFromAnchor": 3,
+        "noEvents": 44651.875447253755,
+        "unchanged": 44962.1815489714,
+        "base": 44631.19947330419,
+        "weak": 41164.17648498123,
+        "strong": 48390.22996494609,
+        "trendLogReturn": -0.006925416666625725,
+        "eventLogAdjustment": -0.0004631555160385727,
+        "eventAdjustmentPct": -0.04630482760794585,
+        "eventScore": -0.011455061705859554,
+        "channelScores": {
+          "macro": -0.0025576748547468595,
+          "leverage": 0,
+          "flows": -0.008897386851112694
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 3,
+        "targetDate": "2026-12-25",
+        "elapsedFromAnchor": 4,
+        "noEvents": 44548.9167175207,
+        "unchanged": 44962.1815489714,
+        "base": 44525.09806271127,
+        "weak": 40555.78476078178,
+        "strong": 48882.89966986794,
+        "trendLogReturn": -0.0092338888888343,
+        "eventLogAdjustment": -0.00053480592372306,
+        "eventAdjustmentPct": -0.05346629405256209,
+        "eventScore": -0.011455061705859554,
+        "channelScores": {
+          "macro": -0.0025576748547468595,
+          "leverage": 0,
+          "flows": -0.008897386851112694
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 4,
+        "targetDate": "2026-12-26",
+        "elapsedFromAnchor": 5,
+        "noEvents": 44446.19539103044,
+        "unchanged": 44962.1815489714,
+        "base": 44421.110158484786,
+        "weak": 40017.5788895677,
+        "strong": 49309.205665779264,
+        "trendLogReturn": -0.011542361111042876,
+        "eventLogAdjustment": -0.0005645548282758279,
+        "eventAdjustmentPct": -0.05643954971839005,
+        "eventScore": -0.010815642992172839,
+        "channelScores": {
+          "macro": -0.0019182561410601448,
+          "leverage": 0,
+          "flows": -0.008897386851112694
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      },
+      {
+        "horizon": 5,
+        "targetDate": "2026-12-27",
+        "elapsedFromAnchor": 6,
+        "noEvents": 44343.71092037626,
+        "unchanged": 44962.1815489714,
+        "base": 44314.67526393173,
+        "weak": 39525.88703521231,
+        "strong": 49683.65269065932,
+        "trendLogReturn": -0.01385083333325145,
+        "eventLogAdjustment": -0.0006550008122696591,
+        "eventAdjustmentPct": -0.06547863460653058,
+        "eventScore": -0.011455061705859554,
+        "channelScores": {
+          "macro": -0.0025576748547468595,
+          "leverage": 0,
+          "flows": -0.008897386851112694
+        },
+        "rangeKind": "scenario-envelope-not-confidence-interval"
+      }
+    ]
+  }
+}

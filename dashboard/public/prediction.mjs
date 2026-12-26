@@ -58,7 +58,13 @@ function render() {
     const detail = el('details'), summary = el('summary', '', '量化假设与来源');
     const p = el('p', '', `方向 ${e.direction} / 相似度 ${e.similarity} / 影响把握 ${e.confidence} / 未消化比例 ${e.novelty} / 衰减后贡献 ${number(classification.contribution, 4)}。${e.rationale}`);
     detail.append(summary, p, el('p', 'muted', `公开时间 ${e.publishedAt} · 核查 ${time(e.verifiedAt)}${e.publicationTimeNote ? ' · ' + e.publicationTimeNote : ''}`), link(e.url, e.sourceName || '查看来源'));
-    for (const s of e.additionalSources || []) detail.append(document.createTextNode(' · '), link(s.url, s.title));
+    for (const s of e.additionalSources || []) {
+      // The archived citation used a restricted series. Display the public
+      // issuance field actually used by data.mjs, preserving the signed JSON.
+      const corrected = s.url === 'https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD,HashRate,IssContNtv&frequency=1d&start_time=2026-12-12&end_time=2026-12-25';
+      const url = corrected ? s.url.replace('IssContNtv', 'IssTotNtv') : s.url;
+      detail.append(document.createTextNode(' · '), link(url, corrected ? 'Coin Metrics 日线、算力与总发行量（链接已更正）' : s.title));
+    }
     for (const m of classification.matches) detail.append(el('p', 'muted', `参考案例：${m.title} · ${state.horizon} 天 ${pct(m.returnPct)} · L${m.level} · 标准化偏离 ${number(m.standardizedMove, 2)}。`));
     article.append(detail); return article;
   }));

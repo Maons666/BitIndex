@@ -99,6 +99,10 @@ try {
   await click('[data-event-horizon="30"]');
   check('30 天情景切换取自已签发目标', await evaluate(`document.querySelector('#event-chart').dataset.targetDate===${JSON.stringify(issue.horizons[1].targetDate)} && Number(document.querySelector('#event-chart [data-scenario="base"]').dataset.price)===${issue.horizons[1].base}`));
   check('事件库、来源和待核查行情可见', await evaluate(`document.querySelectorAll('#library-body tr').length===4 && document.querySelectorAll('#event-evidence article').length===4 && document.querySelectorAll('#event-research article').length===4 && document.querySelectorAll('#library-queue li').length>0 && document.querySelector('#event-evidence').textContent.includes('待积累')`));
+  if (issue.events.some(e=>e.kind==='mining-economics')) {
+    const links=await evaluate(`Array.from(document.querySelectorAll('#event-evidence a'), a=>a.href)`);
+    check('挖矿成本公开来源与采集的发行量字段一致',links.some(url=>url.includes('HashRate,IssTotNtv&')) && !links.some(url=>url.includes('HashRate,IssContNtv&')));
+  }
   const replay=events.replays[0];
   check('历史回放与真实留档分开标识，30个目标日来自冻结回放', await evaluate(`document.querySelector('#evaluation-chart').dataset.mode==='retrospective' && Number(document.querySelector('#evaluation-chart').dataset.count)===${replay.rows.length} && document.querySelector('#evaluation-status').textContent.includes('事后回放') && document.querySelectorAll('#evaluation-body tr').length===${replay.rows.length}`));
   check('预测与实际逐点一致，实线虚线分别绘制', JSON.stringify(await evaluate(`Array.from(document.querySelectorAll('#evaluation-chart [data-series-point="base"]')).map(n=>Number(n.dataset.value))`))===JSON.stringify(replay.rows.map(r=>r.base)) && await evaluate(`document.querySelector('#evaluation-chart [data-series="actualPrice"]').getAttribute('stroke-dasharray')==='none' && document.querySelector('#evaluation-chart [data-series="base"]').getAttribute('stroke-dasharray')==='7 5'`));

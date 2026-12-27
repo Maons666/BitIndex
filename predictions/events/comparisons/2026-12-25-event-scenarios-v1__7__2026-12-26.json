@@ -1,0 +1,22 @@
+{
+  "forecastId": "2026-12-25-event-scenarios-v1",
+  "modelVersion": "event-scenarios-v1",
+  "issuedAt": "2026-12-26T04:19:45.308Z",
+  "horizon": 7,
+  "targetDate": "2027-01-02",
+  "date": "2026-12-26",
+  "actualPrice": 49267.2603144535,
+  "actualObservedAt": "2026-12-27T18:57:51.454Z",
+  "actualSourceFetchedAt": "2026-12-27T18:57:51.441Z",
+  "base": 50274.120216044845,
+  "weak": 43635.17398080748,
+  "strong": 57923.1599857725,
+  "noEvents": 50309.917691294235,
+  "unchanged": 49891.2868672297,
+  "status": "tracking",
+  "targetGapPct": 2.0436693560083263,
+  "absoluteErrorPct": null,
+  "noEventsErrorPct": null,
+  "unchangedErrorPct": null,
+  "envelopeHit": null
+}

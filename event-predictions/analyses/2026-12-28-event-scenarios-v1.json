@@ -1,0 +1,403 @@
+{
+  "id": "2026-12-28-event-scenarios-v1",
+  "author": "Codex agent · 纽约 12 月 28 日市场复核",
+  "cutoffAt": "2026-12-29T00:51:50.292Z",
+  "summary": "BTC 12 月 28 日收于 48,939 美元，单日下跌 0.45%，近七天上涨 8.84%。盘中跌破 48,700 后收复，交易量仍偏低。短线先看 47,650—49,430 区间，若能放量站稳 50,350，再看 51,340。12 月 30 日关注美联储会议纪要。",
+  "conditions": {
+    "base": "最新小时收于 48,968，高于近 24 小时成交均价 48,510。买盘有所恢复，但成交量仅为前七天日均的 78%。先观察 48,500—48,700 的回踩。",
+    "weak": "若跌破日内低点 47,647 后无法收回，先看 46,100—46,900 的前期低点。若期货多头集中平仓，进一步观察 44,400—45,000。",
+    "strong": "若放量突破 49,430 并站稳 50,000—50,350，且 ETF 资金继续流入，再看 51,340。日线突破并回踩守住该价位，更支持反弹延续。"
+  },
+  "coverageGaps": [
+    "纽约 12 月 28 日晚签发，UTC 日期已是 29 日。日线截至 28 日，小时线截至 29 日 00:00 UTC。五日目标为 12 月 30 日至 1 月 3 日。7 天和 30 天目标分别为 1 月 5 日和 28 日，后者涵盖下次议息。",
+    "28 日 AHR999 为 0.189，RSI 为 46.79，Mayer 倍数为 0.717。Coin Metrics 当日链上数据尚未齐备。最近完整值为 27 日 MVRV 0.995、Puell 0.724、NUPL −0.0054。未用旧值补齐 28 日。",
+    "对 28 日收盘，27 日 UTC 签发的一天预测为 49,261 美元，高估 0.66%。26 日 UTC 签发的两天预测为 50,026 美元，高估 2.22%。原始签发和回放分开统计。",
+    "上期 7 天与 30 天目标尚未到期。已结算的真实 7 天预测有 8 期，平均绝对百分比误差 7.57%，30 天有 5 期，误差 28.09%。偏强和偏弱仅表示波动情景。",
+    "矿工电费按 25 J/TH、每度 0.05 美元、配套设施用电系数 1.1 估算。调难后即时电费取 26 日完整电费乘新旧难度之比。27 日跨越两个难度阶段，当日日均电费为 67,329 美元。未计折旧、融资、税费和交易手续费收入。"
+  ],
+  "events": [
+    {
+      "id": "market-pulse-2026-12-28",
+      "category": "leverage",
+      "kind": "spot-futures-positioning",
+      "title": "主动买盘回升，持仓仍重",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-29T00:51:50.292Z",
+      "verifiedAt": "2026-12-29T00:51:50.292Z",
+      "publicationTimeNote": "研究按日发布，用本次核查时刻记录可用时间。",
+      "sourceName": "Glassnode · BTC Market Pulse 第 53 周",
+      "url": "https://research.glassnode.com/btc-market-pulse-week-53-2026/",
+      "additionalSources": [
+        {
+          "title": "Kraken · 小时线",
+          "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=60"
+        },
+        {
+          "title": "Coin Metrics · 日线和发行量",
+          "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD,HashRate,IssTotNtv&frequency=1d&start_time=2026-12-14&end_time=2026-12-28"
+        }
+      ],
+      "fact": "Glassnode 周报显示，现货主动买卖差额从负 5,010 万美元转为正 6,860 万美元，现货成交量却下降 5.9%。以 BTC 计的期货未平仓量升至 53.9 万枚。Kraken 近 24 小时最低 47,647，最高 49,426。",
+      "inference": "有主动买家承接，成交量还不足以确认持续突破。高杠杆可能放大双向波动。前一轮 51,340 的高点仍是确认反弹的重要位置。",
+      "direction": 0,
+      "similarity": 0,
+      "confidence": 0.55,
+      "novelty": 0.4,
+      "rationale": "现货和期货信号存在分歧，事件库缺少同类样本。小时线用于确认突破和回踩，不叠加趋势权重。",
+      "observations": {
+        "weeklySpotCvdUSD": 68600000,
+        "previousSpotCvdUSD": -50100000,
+        "weeklySpotVolumeChangePct": -5.9,
+        "openInterestBTC": 539000,
+        "monthlyRealizedCapChangePct": -6.6,
+        "hourly": {
+          "through": "2026-12-29T00:00:00.000Z",
+          "price": 48968.4,
+          "return1hPct": 0.6174501057164994,
+          "return6hPct": 0.8312622130889347,
+          "return24hPct": -0.5598640243196562,
+          "realizedVolatility24hPct": 1.8798121283294629,
+          "low24h": 47647.3,
+          "high24h": 49425.5,
+          "belowHigh24hPct": -0.9248262536544871,
+          "vwap24h": 48509.67389324765,
+          "volume24hBTC": 4242.62279385,
+          "volumeRatio": 0.7800708705522207,
+          "continuousHours": 1592
+        },
+        "ahr999": 0.188619002200714,
+        "rsi": 46.78751284865203,
+        "mayer": 0.7171188768167521,
+        "latestOnChain": {
+          "date": "2026-12-27",
+          "mvrv": 0.9945831856230829,
+          "puell": 0.724375513902218,
+          "nupl": -0.005446316060052414
+        },
+        "comparison": [
+          {
+            "id": "daily-five-2026-12-26",
+            "date": "2026-12-27",
+            "base": 49991.16874819347,
+            "actual": 49161.3674623904,
+            "errorPct": 1.6879133527721413
+          },
+          {
+            "id": "daily-five-2026-12-26",
+            "date": "2026-12-28",
+            "base": 50026.0534341633,
+            "actual": 48938.5986289363,
+            "errorPct": 2.222079985314518
+          },
+          {
+            "id": "daily-five-2026-12-27",
+            "date": "2026-12-28",
+            "base": 49261.42222908999,
+            "actual": 48938.5986289363,
+            "errorPct": 0.6596502744212529
+          }
+        ]
+      }
+    },
+    {
+      "id": "fed-path-2026-12-28",
+      "category": "macro",
+      "kind": "monetary-tightening",
+      "title": "12 月 30 日看会议纪要，1 月 27 日看利率决议",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-29T00:15:00Z",
+      "verifiedAt": "2026-12-29T00:51:50.292Z",
+      "sourceName": "PricedNews · Polymarket 定价",
+      "url": "https://pricednews.com/odds/fed-rate-decision",
+      "additionalSources": [
+        {
+          "title": "ForecastEx 定价",
+          "url": "https://luminamarkets.com/odds/fed-rate"
+        },
+        {
+          "title": "美联储 12 月日历",
+          "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        },
+        {
+          "title": "2027 年议息日程",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        },
+        {
+          "title": "美联储 H.15",
+          "url": "https://www.federalreserve.gov/releases/h15/"
+        }
+      ],
+      "fact": "纽约 28 日晚，Polymarket 和 ForecastEx 对 1 月 27 日加息 25 个基点的定价分别为 88.5% 和 89%。美联储 28 日发布的利率表显示，24 日十年期美债收益率为 5.04%。纽约 30 日 14:00 将公布上次会议纪要。",
+      "inference": "市场对加息已有较强预期。若纪要显示后续紧缩更持久，风险资产可能承压。若政策路径温和且收益率回落，则有利于测试上方压力。",
+      "direction": -1,
+      "similarity": 0.55,
+      "confidence": 0.55,
+      "novelty": 0.15,
+      "rationale": "与 25 日相比，主要市场定价变化有限，只给紧缩预期小幅负向调整。预测市场报价不是美联储的决定。",
+      "observations": {
+        "nextDecision": "2027-01-27",
+        "minutesDue": "2026-12-30T19:00:00Z",
+        "assumptionBps": 25,
+        "forecastExPct": 89,
+        "forecastExTime": "2026-12-28T23:08:00Z",
+        "polymarketPct": 88.5,
+        "polymarketTime": "2026-12-29T00:15:00Z",
+        "us10yPct": 5.04,
+        "us10yDate": "2026-12-24"
+      }
+    },
+    {
+      "id": "etf-flows-2026-12-28",
+      "category": "flows",
+      "kind": "fund-inflow",
+      "title": "上周最后两个交易日 ETF 净流入，周一数据待齐",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-29T00:51:50.292Z",
+      "verifiedAt": "2026-12-29T00:51:50.292Z",
+      "publicationTimeNote": "动态表以本次查阅时刻为准，按美国交易日记录。",
+      "sourceName": "Farside Investors · 美国现货比特币 ETF",
+      "url": "https://farside.co.uk/btc/",
+      "fact": "12 月 23—24 日合计净流入 3.015 亿美元，抵消此前两天的流出后，上周四个交易日合计净流入 760 万美元。28 日仅三只基金报数，已报部分净流入 210 万美元。",
+      "inference": "上周需求有所恢复，今天全市场净额仍未知。需等其余基金披露后再判断流入能否延续。",
+      "direction": 0,
+      "similarity": 0,
+      "confidence": 0.35,
+      "novelty": 0.1,
+      "rationale": "连续两个交易日回流已体现在上期分析，本期不重复增加事件权重。未报的基金不按零处理。",
+      "observations": {
+        "unit": "USD million",
+        "lastWeek": [
+          [
+            "2026-12-21",
+            -216.6
+          ],
+          [
+            "2026-12-22",
+            -77.3
+          ],
+          [
+            "2026-12-23",
+            19.8
+          ],
+          [
+            "2026-12-24",
+            281.7
+          ]
+        ],
+        "sum": 7.6,
+        "partialDate": "2026-12-28",
+        "partialFunds": {
+          "MSBT": 0,
+          "GBTC": 0,
+          "BTC": 2.1
+        },
+        "completeTotal": null
+      }
+    },
+    {
+      "id": "difficulty-reset-2026-12-27",
+      "category": "flows",
+      "kind": "mining-economics",
+      "title": "挖矿难度下调 5.94%，默认电费降至约 66,494 美元",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-27T05:08:47.000Z",
+      "verifiedAt": "2026-12-29T00:51:50.292Z",
+      "sourceName": "mempool.space · 难度历史",
+      "url": "https://mempool.space/api/v1/mining/hashrate/1m",
+      "additionalSources": [
+        {
+          "title": "Coin Metrics · 日线和发行量",
+          "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD,HashRate,IssTotNtv&frequency=1d&start_time=2026-12-14&end_time=2026-12-28"
+        },
+        {
+          "title": "当前调难进度",
+          "url": "https://mempool.space/api/v1/difficulty-adjustment"
+        },
+        {
+          "title": "矿机 S21 Pro 规格",
+          "url": "https://support.bitmain.com/hc/en-us/articles/31321354157593-S21-Pro-Specification"
+        }
+      ],
+      "fact": "区块 981,792 起，挖矿难度从 134.68 T 降至 126.67 T。按相同设备和电价，调难后每枚 BTC 理论电费约 66,494 美元，比上期估算的 65,885 高 609 美元。若能效 15 J/TH、每度 0.04 美元，则约 31,917 美元。",
+      "inference": "电费下降缓解了部分经营压力，各矿场盈亏仍差异很大。按截至 27 日的 14 天平均算力 881.71 EH/s，假设后续调难使每日新增回到 450 BTC，1 月 28 日默认电费约 64,659 美元。",
+      "direction": 0,
+      "similarity": 0,
+      "confidence": 0.5,
+      "novelty": 0.45,
+      "rationale": "电费与理论产出有关，不能据此确定矿工卖出量或币价底部。下一调难周期仅完成约 15%，暂不将即时预估幅度再乘入 1 月成本。",
+      "observations": {
+        "mempool": [
+          {
+            "url": "https://mempool.space/api/blocks/tip/height",
+            "observedAt": "2026-12-29T00:49:12.279Z",
+            "data": 982085
+          },
+          {
+            "url": "https://mempool.space/api/v1/difficulty-adjustment",
+            "observedAt": "2026-12-29T00:49:12.281Z",
+            "data": {
+              "progressPercent": 14.53373015873016,
+              "difficultyChange": 9.393780704442435,
+              "estimatedRetargetDate": 1799452254941,
+              "remainingBlocks": 1723,
+              "remainingTime": 946903941,
+              "previousRetarget": -5.9446802082045735,
+              "previousTime": 1798348127,
+              "nextRetargetHeight": 983808,
+              "timeAvg": 536600,
+              "adjustedTimeAvg": 549567,
+              "timeOffset": 0,
+              "expectedBlocks": 262.04
+            }
+          },
+          {
+            "url": "https://mempool.space/api/v1/mining/hashrate/1m",
+            "observedAt": "2026-12-29T00:49:12.282Z",
+            "data": {
+              "hashrates": [
+                {
+                  "timestamp": 1798329600,
+                  "avgHashrate": 952336556918108700000
+                },
+                {
+                  "timestamp": 1798416000,
+                  "avgHashrate": 961467900735516300000
+                },
+                {
+                  "timestamp": 1798502400,
+                  "avgHashrate": 1.078943079474508e+21
+                }
+              ],
+              "difficulty": [
+                {
+                  "time": 1797059800,
+                  "height": 979776,
+                  "difficulty": 134676186573113.9,
+                  "adjustment": 0.9282320141792297
+                },
+                {
+                  "time": 1798348127,
+                  "height": 981792,
+                  "difficulty": 126670117964737.3,
+                  "adjustment": 0.9405530095100403
+                }
+              ],
+              "currentHashrate": 897364159732242700000,
+              "currentDifficulty": 126670117964737.3
+            }
+          }
+        ],
+        "preAdjustment": {
+          "date": "2026-12-26",
+          "power": 70696.9776188523
+        },
+        "impliedAfter": 66494.26838254555,
+        "efficientAfter": 31917.24882362186,
+        "priorProjection": 65885.10102667597,
+        "projectionDate": "2027-01-28",
+        "forecastCost": {
+          "asOf": "2026-12-27",
+          "profile": {
+            "electricity": 0.05,
+            "efficiency": 25,
+            "pue": 1.1
+          },
+          "currentHashTH": 962757177.2803879,
+          "currentIssuance": 471.875,
+          "current": 67329.24365616486,
+          "afterNextRetarget": null,
+          "days": 14,
+          "meanHashTH": 881707099.4708366,
+          "targetIssuance": 450,
+          "projected": 64658.520627861355,
+          "sensitivity": [
+            {
+              "changePct": -10,
+              "usdPerBTC": 58192.66856507522
+            },
+            {
+              "changePct": 0,
+              "usdPerBTC": 64658.520627861355
+            },
+            {
+              "changePct": 10,
+              "usdPerBTC": 71124.37269064749
+            }
+          ]
+        },
+        "inputs": [
+          {
+            "date": "2026-12-14",
+            "hashrate": 970744480.0651052,
+            "issuance": 453.125
+          },
+          {
+            "date": "2026-12-15",
+            "hashrate": 917186169.0430185,
+            "issuance": 428.125
+          },
+          {
+            "date": "2026-12-16",
+            "hashrate": 950660114.6368848,
+            "issuance": 443.75
+          },
+          {
+            "date": "2026-12-17",
+            "hashrate": 850238268.2147889,
+            "issuance": 396.875
+          },
+          {
+            "date": "2026-12-18",
+            "hashrate": 789985162.2896308,
+            "issuance": 368.75
+          },
+          {
+            "date": "2026-12-19",
+            "hashrate": 890407008.7117267,
+            "issuance": 415.625
+          },
+          {
+            "date": "2026-12-20",
+            "hashrate": 910491374.139947,
+            "issuance": 425
+          },
+          {
+            "date": "2026-12-21",
+            "hashrate": 789985162.2896308,
+            "issuance": 368.75
+          },
+          {
+            "date": "2026-12-22",
+            "hashrate": 890407008.7117267,
+            "issuance": 415.625
+          },
+          {
+            "date": "2026-12-23",
+            "hashrate": 783290377.0270562,
+            "issuance": 365.625
+          },
+          {
+            "date": "2026-12-24",
+            "hashrate": 836848697.6896399,
+            "issuance": 390.625
+          },
+          {
+            "date": "2026-12-25",
+            "hashrate": 836848697.6896399,
+            "issuance": 390.625
+          },
+          {
+            "date": "2026-12-26",
+            "hashrate": 964049694.8025308,
+            "issuance": 450
+          },
+          {
+            "date": "2026-12-27",
+            "hashrate": 962757177.2803879,
+            "issuance": 471.875
+          }
+        ]
+      }
+    }
+  ]
+}
